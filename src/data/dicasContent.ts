@@ -316,6 +316,29 @@ Orçamento e Venda aceitam leitor de código de barras USB ou a câmera do próp
       descricao: 'Contas a pagar e receber merecem atenção diária — dicas para manter o fluxo de caixa sob controle.',
       dicas: [
         {
+          slug: 'boleto-pix-quatro-bancos',
+          titulo: 'Boleto com Pix em quatro bancos, sem sair do sistema',
+          resumo: 'Emitir o boleto no site do banco e depois dar baixa à mão no sistema dobra o trabalho. Veja como emitir, baixar e cancelar boletos do Inter, Cora, Sicoob e Asaas direto do Financeiro.',
+          data: 'Novembro de 2026',
+          tempoLeitura: '3 min de leitura',
+          imagem: '/komtec_boleto_baixa_automatica.webp',
+          conteudo: `## O retrabalho de dois lugares
+
+Quando o boleto é emitido no site do banco, alguém precisa copiar o valor e o vencimento da conta a receber. Depois, quando o cliente paga, precisa voltar ao sistema para dar a baixa. São dois lugares para manter iguais, e qualquer diferença vira cobrança errada.
+
+## Boleto com Pix junto recebe mais rápido
+
+Muitos clientes preferem pagar pelo Pix. Com o QR Code impresso no próprio boleto, ele escolhe como pagar, e o dinheiro costuma entrar no mesmo dia.
+
+## Como o KomTec Pro ajuda
+
+- Você liga a conta da empresa no Banco Inter, no Cora, no Sicoob ou no Asaas. Cada banco tem um passo a passo em PDF na tela da conta bancária.
+- O boleto sai da própria conta a receber, com a razão social do cliente e o QR Code do Pix. Dá para baixar o PDF e copiar a linha digitável com um clique.
+- Quando o boleto é atualizado, a baixa usa o dia em que o cliente pagou e o valor que o banco recebeu. Quem pagou em dia não é cobrado de multa nem de juros.
+- Precisou mudar valor ou vencimento? Cancele, ajuste e emita de novo, tudo pelo sistema.`,
+          publicado: true,
+        },
+        {
           slug: 'importancia-contas-a-pagar-receber',
           titulo: 'Por que contas a pagar e receber merecem atenção todo dia, não só no fim do mês',
           resumo: 'Fluxo de caixa não é um relatório de fim de mês — é uma decisão de todo dia. Veja por que acompanhar contas a pagar e receber diariamente evita os maiores sustos financeiros de uma empresa.',
@@ -664,6 +687,27 @@ Os relatórios de vendas, estoque e financeiro do módulo de Dashboard e Relató
       descricao: 'Um cadastro completo e organizado é a base de qualquer venda, compra ou atendimento bem feito.',
       dicas: [
         {
+          slug: 'rascunho-cadastro-listas-maiores',
+          titulo: 'Saiu do cadastro sem salvar? O que foi digitado fica guardado',
+          resumo: 'Um telefone toca, alguém chama no balcão, a aba fecha sem querer. Veja como o rascunho automático e as listas com letra maior deixam o cadastro mais tranquilo no dia a dia.',
+          data: 'Novembro de 2026',
+          tempoLeitura: '2 min de leitura',
+          imagem: '/komtec_parceiros.webp',
+          conteudo: `## Cadastro pela metade é trabalho perdido
+
+Preencher um cadastro completo de cliente ou fornecedor leva alguns minutos. Se no meio do caminho a pessoa clica em outro menu, volta uma tela ou fecha a aba, tudo some e precisa ser digitado de novo. No balcão, isso acontece toda semana.
+
+## Como o KomTec Pro ajuda
+
+- Em todos os cadastros, se você sair sem salvar (pelo menu, voltando ou fechando a aba), o que foi digitado fica guardado. Ao voltar, o sistema pergunta se você quer recuperar.
+- Clicou em Cancelar de propósito? Aí nada fica guardado, para não atrapalhar o próximo cadastro.
+
+## Listas mais fáceis de ler
+
+As listas de orçamentos, notas, produtos, clientes e as demais ganharam letra maior, e o menu acompanhou. Os quadros de totais e a barra de filtros cresceram na mesma proporção, e cada filtro continua no mesmo lugar. Em telas menores, as colunas menos usadas se escondem para tudo caber sem rolar para o lado. Cada lista mostra sozinha as linhas que cabem na tela, no celular, no notebook ou na TV.`,
+          publicado: true,
+        },
+        {
           slug: 'consulta-automatica-cnpj-cadastro',
           titulo: 'Consulta automática de CNPJ: cadastro completo sem digitar tudo à mão',
           resumo: 'Cadastrar uma empresa nova digitando razão social, endereço e inscrição estadual à mão é onde mais aparece erro de digitação. Veja por que a consulta automática de CNPJ resolve isso.',
@@ -744,6 +788,57 @@ O módulo de Clientes e Fornecedores permite cadastrar endereço de entrega sepa
       imagem: '/komtec_nfe.webp',
       descricao: 'Emitir nota fiscal não deveria ser a parte mais estressante do fechamento da venda.',
       dicas: [
+        {
+          slug: 'nota-recusada-mostra-campo-exato',
+          titulo: 'Nota recusada pela SEFAZ: o sistema mostra qual campo corrigir',
+          resumo: 'A mensagem "falha no schema" não diz onde está o erro. Veja como o sistema aponta o campo fora do padrão e já deixa a tela pronta para corrigir e transmitir de novo.',
+          data: 'Novembro de 2026',
+          tempoLeitura: '3 min de leitura',
+          imagem: '/komtec_nfe.webp',
+          conteudo: `## A rejeição que ninguém entende
+
+Quando a SEFAZ recusa uma nota com a mensagem "falha no schema do XML", ela não diz qual informação está errada. Começa então a caça: conferir o cadastro do cliente, os produtos, o endereço, os valores, um por um, até achar o que passou do limite. Enquanto isso, a mercadoria espera e o cliente também.
+
+## O erro quase sempre é um detalhe de tamanho ou formato
+
+Na maioria das vezes o problema é pequeno: um endereço com letras demais, um complemento comprido, um telefone com dígitos sobrando, um campo com caractere que o padrão não aceita. A nota tem centenas de campos, e cada um tem o seu limite.
+
+## Como o KomTec Pro ajuda
+
+Antes de mostrar a rejeição, o sistema confere a nota contra o padrão oficial e diz exatamente o que está fora, em português. Por exemplo: "Logradouro do cliente tem 83 caracteres (máximo 60)". Depois leva você direto ao campo, que já aparece destacado em vermelho e selecionado. É só corrigir e transmitir de novo.
+
+- Nada de abrir o XML ou procurar campo por campo.
+- A correção é feita na própria tela da nota.
+- Vale também para quem não entende de XML: a mensagem fala o nome do campo como ele aparece na tela.`,
+          publicado: true,
+        },
+        {
+          slug: 'apuracao-simples-conferir-das',
+          titulo: 'Apuração do Simples: confira o DAS do mês antes de pagar',
+          resumo: 'Erro de anexo, devolução esquecida ou nota fora da soma fazem a empresa pagar DAS a mais sem perceber. Veja como conferir o valor com as próprias notas do mês.',
+          data: 'Novembro de 2026',
+          tempoLeitura: '4 min de leitura',
+          imagem: '/komtec_nfe.webp',
+          conteudo: `## Pagar DAS a mais acontece mais do que parece
+
+O valor do DAS depende de várias coisas ao mesmo tempo: o faturamento dos últimos 12 meses, o anexo certo para cada tipo de receita, as devoluções de venda, a receita com substituição tributária. Basta uma delas sair errada na declaração para o imposto mudar. E como o DAS é pago todo mês, um erro pequeno se repete por muito tempo antes de alguém perceber.
+
+## Conferir com as notas é o caminho mais seguro
+
+As notas emitidas no mês já dizem quase tudo: o que foi venda de mercadoria, o que foi serviço, o que teve substituição tributária, o que voltou como devolução. Comparar a declaração com essas notas mostra na hora se alguma coisa ficou fora ou entrou no anexo errado.
+
+## Como o KomTec Pro ajuda
+
+Na Apuração do Simples, o sistema lê as notas autorizadas do mês e monta a conta para você conferir:
+
+- Separa a receita por tipo e abate as devoluções de venda.
+- Calcula o faturamento dos últimos 12 meses, a alíquota efetiva e o DAS estimado.
+- Mostra o vencimento já pulando fim de semana e feriado nacional, igual à guia oficial. Exemplo: o DAS de outubro de 2026 vence em 23/11, porque 20/11 é feriado.
+- Para quem emite nota de serviço, a alíquota do ISS da configuração muda sozinha todo dia 1º, conforme o faturamento, e a tela mostra a conta feita.
+
+A declaração oficial continua sendo feita no portal do Simples Nacional, pelo seu contador ou pela empresa. A Apuração serve para chegar lá com o valor já conferido.`,
+          publicado: true,
+        },
         {
           slug: 'consulta-status-sefaz-nfe',
           titulo: 'Consulta de status na SEFAZ: saiba na hora se a nota foi autorizada',

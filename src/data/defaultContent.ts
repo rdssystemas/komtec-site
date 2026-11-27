@@ -281,6 +281,55 @@ export interface InformacoesContent {
 export const DEFAULT_INFORMACOES: InformacoesContent = {
   items: [
     {
+      slug: 'juros-multa-atraso-nota-de-debito',
+      titulo: 'Cliente pagou o boleto com atraso: os juros e a multa vão precisar de nota?',
+      resumo:
+        'Com a reforma tributária, juros e multa cobrados por atraso passam a fazer parte da base dos novos impostos e, no Simples, da receita bruta a partir de 2027. Veja o que já está definido, o que ainda falta e como se preparar.',
+      categoria: 'Fiscal',
+      data: 'Novembro de 2026',
+      tempoLeitura: '4 min de leitura',
+      imagem: '/komtec_boleto_baixa_automatica.webp',
+      conteudo: `## O que está mudando
+
+A empresa vende ou presta o serviço, emite a nota e manda o boleto. O cliente paga com atraso e, junto, paga a multa e os juros. Até hoje, para muitas empresas, esse valor a mais ficava fora da nota e fora do imposto sobre a venda. Com a reforma tributária, isso muda.
+
+## O que a lei diz
+
+A Lei Complementar nº 214/2025, que criou o IBS e a CBS, diz no art. 12 que a base desses impostos é o valor integral cobrado do cliente, inclusive juros, multas, acréscimos e encargos. Esses valores não estão na lista do que pode ficar de fora.
+
+Para as empresas do Simples Nacional, a Resolução CGSN nº 196/2026 incluiu os juros moratórios e as multas cobradas na receita bruta, a partir de 1º de janeiro de 2027. Ou seja, a partir de janeiro eles entram na conta do DAS.
+
+## Como isso vai aparecer na nota
+
+O Comitê Gestor do IBS orienta que o fornecedor emita uma nota de débito do tipo "Multa e juros" no dia em que recebe os acréscimos. Essa nota aponta para a nota original da venda e usa a mesma tributação dela.
+
+Na nota de serviço do padrão nacional, a Nota Técnica 009 já criou a "NFS-e de débito" com o tipo "Multa e juros". A própria nota técnica avisa que as regras desse tipo de nota ainda estão em evolução, e até o fim de novembro de 2026 não havia data para ela entrar em produção.
+
+## O que ainda falta definir
+
+- A data em que a nota de débito de serviço passa a funcionar em produção.
+- Se a empresa do Simples terá de emitir a nota de débito ou apenas somar o valor na declaração do mês.
+
+## O que fazer agora
+
+- Separar, em cada boleto recebido, o valor principal dos juros e da multa. Sem essa separação não dá para lançar o valor certo no imposto.
+- Combinar com o contador como esses valores serão tratados a partir de janeiro de 2027.
+- Deixar claro no boleto e no contrato quanto é cobrado de multa e de juros por atraso.
+
+## Como o KomTec Pro atende
+
+Na baixa de cada parcela, o sistema já guarda o valor principal, os juros e a multa em campos separados. Com os boletos ligados ao banco, a baixa usa a data e o valor que o banco recebeu, então os juros e a multa ficam registrados exatamente como o cliente pagou. Estamos acompanhando as regras da nota de débito para levá-la ao sistema quando ela tiver data oficial.`,
+      fontes: [
+        { label: 'Lei Complementar nº 214/2025, art. 12 (Planalto)', url: 'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm' },
+        { label: 'Cartilha de Apuração do IBS, vol. 1, itens 2.4 e 3.1 (Comitê Gestor do IBS)', url: 'https://www.cgibs.gov.br/upload/arquivos/202511/13142212-item-2-3-cartilha-do-ibs-vol-1-formatada-20251110-1506.pdf' },
+        { label: 'Nota Técnica SE/CGNFS-e nº 009, versão 1.01, item 2.2 (Portal da NFS-e)', url: 'https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf' },
+        { label: 'Resolução CGSN nº 196/2026 (texto publicado no DOU, reproduzido pelo LegisWeb)', url: 'https://www.legisweb.com.br/legislacao/?id=504837' },
+      ],
+      aviso:
+        'Conteúdo informativo, conferido nos textos oficiais em 27/11/2026. As regras da nota de débito ainda estão em evolução; confirme com seu contador como tratar os juros e a multa da sua empresa a partir de 2027.',
+      publicado: true,
+    },
+    {
       slug: 'goias-pagamento-eletronico-vinculado-nfe',
       titulo: 'Goiás: cartão e Pix vinculados à nota fiscal — quem precisa e a partir de quando',
       resumo:
