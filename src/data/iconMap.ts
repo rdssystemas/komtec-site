@@ -6,6 +6,7 @@ import {
   Star, Clock, MapPin, Mail, Calendar, AlertCircle, Info,
   ArrowRight, ChevronRight, Search, Download, Upload, Lock,
   Gauge, Archive, Warehouse, Factory, Store,
+  IdCard, Receipt, Calculator, Briefcase, Gavel, CreditCard,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
@@ -21,6 +22,7 @@ export const ICON_MAP: Record<string, LucideIcon> = {
   Gauge,
   // módulos novos
   Archive, Warehouse, Factory, Store,
+  IdCard, Receipt, Calculator, Briefcase, Gavel, CreditCard,
 };
 
 export const ICON_NAMES = Object.keys(ICON_MAP);

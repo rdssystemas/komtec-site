@@ -1,4 +1,4 @@
-// Gerado a partir de komtec-frontend/src/data/ajuda.json em 2026-09-12.
+// Gerado a partir de komtec-frontend/src/data/ajuda.json (última sincronização: 2026-12-04).
 // Ao atualizar a Central de Ajuda do sistema, sincronizar aqui também (ver CLAUDE.md).
 
 export interface AjudaArtigo {
@@ -130,6 +130,18 @@ export const AJUDA_CONTENT: AjudaContent = {
       "label": "Patrimônio",
       "icone": "🏷️",
       "descricao": "Cadastro e controle de bens patrimoniais."
+    },
+    {
+      "id": "licitacoes",
+      "label": "Licitações",
+      "icone": "⚖️",
+      "descricao": "Editais do PNCP, documentos e certidões da empresa e avisos por e-mail."
+    },
+    {
+      "id": "rh",
+      "label": "Recursos Humanos",
+      "icone": "🪪",
+      "descricao": "Funcionários, férias, benefícios, movimento do mês, ponto, holerite e rescisão."
     }
   ],
   "artigos": [
@@ -177,213 +189,6 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 O administrador da outra empresa recebe um e-mail e precisa confirmar o vínculo — sem essa confirmação, nenhum acesso é liberado.",
         "✅ Depois de confirmado, o nome da empresa no topo do sistema vira um seletor: clique nele para trocar entre as empresas vinculadas, sem precisar sair e fazer login de novo.",
         "⚠️ Para desfazer o acesso a qualquer momento, volte em **Empresas do Grupo** e clique em **Revogar** no vínculo desejado."
-      ]
-    },
-    {
-      "id": "vendas-bandeja-servicos",
-      "categoria": "vendas",
-      "titulo": "Como adicionar vários serviços de uma vez no orçamento?",
-      "tags": [
-        "bandeja",
-        "vários serviços",
-        "adicionar serviços",
-        "arrastar",
-        "marcar",
-        "orçamento",
-        "mão de obra",
-        "serviço"
-      ],
-      "passos": [
-        "No orçamento, clique em **Bandeja de serviços**, ao lado do botão **+ Novo Item**.",
-        "Abre um painel do lado direito com todos os serviços cadastrados. Use a **busca** ou as **categorias** para filtrar.",
-        "Marque os serviços e clique em **Adicionar selecionados**, ou arraste um serviço para fora da bandeja, em cima do orçamento.",
-        "💡 Se você adicionar um serviço que já está no orçamento, a quantidade dele aumenta em vez de criar uma linha repetida.",
-        "💡 Na aba **Revisões** você adiciona todos os serviços e peças de uma revisão de uma vez (ex: Revisão 500h). Se o campo **Modelo** do orçamento estiver preenchido, as revisões desse modelo aparecem primeiro.",
-        "✅ Os serviços entram com o valor do cadastro. Para cobrar outro valor desse cliente, é só editar o item no orçamento."
-      ]
-    },
-    {
-      "id": "vendas-dashboard-vendedor",
-      "categoria": "vendas",
-      "titulo": "Como funciona o painel do Vendedor e o comparativo entre vendedores?",
-      "tags": [
-        "dashboard vendedor",
-        "painel do vendedor",
-        "comparativo de vendedores",
-        "ranking de vendas",
-        "carteira de clientes",
-        "meu faturamento"
-      ],
-      "passos": [
-        "Quem tem o perfil **Vendedor** vê, ao entrar no sistema, um painel próprio — com as vendas e orçamentos apenas dele, nunca o faturamento total da empresa.",
-        "O painel mostra vendas de hoje e do mês, quantidade de clientes na carteira, situação dos orçamentos (abertos, aprovados, perdidos) e o faturamento próprio dos últimos 12 meses em gráfico.",
-        "💡 Administrador, Gerente e Financeiro podem comparar todos os vendedores: no Dashboard geral, use o botão de comparativo para ver vendas, orçamentos e carteira lado a lado, por mês.",
-        "✅ \"Vendas fora da carteira\" no comparativo mostra quando um vendedor vendeu para um cliente que está na carteira de outro vendedor."
-      ]
-    },
-    {
-      "id": "orcamentos-codigo-exibido",
-      "categoria": "vendas",
-      "titulo": "Como escolher qual código da peça aparece no orçamento do cliente?",
-      "tags": [
-        "código",
-        "código equivalente",
-        "código original",
-        "código interno",
-        "referência",
-        "part number",
-        "orçamento",
-        "trocar código"
-      ],
-      "passos": [
-        "Ao adicionar ou editar um item do orçamento, procure a faixa **Código no Orçamento**.",
-        "Escolha **Código Interno** (o seu código), **Código Original** (o do fabricante) ou **Código Equivalente**.",
-        "O código que vai aparecer para o cliente fica escrito ao lado dos botões.",
-        "💡 A escolha vale para a tela, a impressão, o PDF enviado por e-mail e a venda gerada a partir do orçamento.",
-        "⚠️ Se o botão estiver apagado, o produto não tem esse código no cadastro. Preencha o campo no cadastro do produto e escolha o produto de novo no item."
-      ]
-    },
-    {
-      "id": "clientes-historico",
-      "categoria": "clientes",
-      "titulo": "Como ver tudo que um cliente já comprou ou cotou?",
-      "tags": [
-        "histórico do cliente",
-        "compras anteriores",
-        "itens comprados",
-        "orçamentos do cliente",
-        "financeiro do cliente",
-        "ficha do cliente"
-      ],
-      "passos": [
-        "Na ficha do cliente (ou a partir de um orçamento, venda ou NF-e dele), clique no botão **Histórico**.",
-        "A aba **Itens** lista tudo que o cliente já comprou ou cotou, com data, referência (venda ou orçamento) e valor — clique numa linha para abrir o documento de origem.",
-        "A aba **Orçamentos** mostra todos os orçamentos do cliente, com status e o número da NF-e quando já foi emitida a partir de uma venda gerada.",
-        "A aba **Financeiro** mostra os títulos (a receber/a pagar) do cliente — só aparece para quem tem permissão de ver o Financeiro (ver **Configurações → Permissões**).",
-        "💡 Use o filtro de **Período** no topo para restringir o histórico a um mês/ano específico; o padrão é mostrar tudo."
-      ]
-    },
-    {
-      "id": "clientes-endereco-apelido-cnae",
-      "categoria": "clientes",
-      "titulo": "Como identificar endereços e o CNAE de uma empresa cliente?",
-      "tags": [
-        "apelido do endereço",
-        "múltiplos endereços",
-        "cnae",
-        "cnae principal",
-        "cnae secundário",
-        "atividade econômica",
-        "endereço de entrega"
-      ],
-      "passos": [
-        "No cadastro do cliente, ao adicionar ou editar um endereço, preencha o campo **Apelido (opcional)** — por exemplo \"Filial Norte\" ou \"Clínica Esperança\" — para diferenciar endereços quando o cliente tem mais de um.",
-        "💡 O apelido aparece no lugar do logradouro na lista de endereços, facilitando encontrar o endereço certo na hora de gerar uma venda ou orçamento.",
-        "Para cliente Pessoa Jurídica, os campos **CNAE Principal** e **CNAEs Secundários** são preenchidos automaticamente ao buscar os dados pelo CNPJ.",
-        "✅ Ambos os campos de CNAE podem ser editados livremente depois de preenchidos — úteis quando a atividade cadastrada na junta comercial está desatualizada."
-      ]
-    },
-    {
-      "id": "compras-reforma-tributaria-ibs-cbs",
-      "categoria": "compras",
-      "titulo": "Como funcionam os campos de IBS/CBS (Reforma Tributária) nas compras?",
-      "tags": [
-        "reforma tributária",
-        "ibs",
-        "cbs",
-        "imposto seletivo",
-        "reprocessar",
-        "cst ibs cbs"
-      ],
-      "passos": [
-        "Ao importar o XML de uma compra cujo fornecedor já emite na Reforma Tributária, os campos de **IBS**, **CBS** e **Imposto Seletivo** são preenchidos automaticamente na compra e nos itens.",
-        "💡 Para uma compra antiga (importada antes desses campos existirem), abra a compra e clique no botão de reprocessar ao lado do XML — o sistema relê o XML já salvo e preenche os valores, sem mudar estoque ou financeiro.",
-        "✅ Para atualizar várias compras de uma vez, use o botão **Reforma Tributária** na lista de Compras — ele reprocessa todas as compras que têm XML salvo mas ainda não têm esses campos preenchidos."
-      ]
-    },
-    {
-      "id": "nfe-carta-correcao",
-      "categoria": "nfe",
-      "titulo": "Como faço uma Carta de Correção e mando para o cliente?",
-      "tags": [
-        "carta de correção",
-        "carta de correcao",
-        "cc-e",
-        "cce",
-        "corrigir nota",
-        "nota autorizada",
-        "erro na nota",
-        "dacce",
-        "xml da carta",
-        "enviar carta",
-        "inscrição estadual"
-      ],
-      "passos": [
-        "Na lista de notas fiscais, clique em **Ações** na nota autorizada e escolha **Emitir carta de correção** (ou, no detalhe da nota, **Outras ações** > **Carta de correção**).",
-        "Escreva o que está sendo corrigido (mínimo de 15 caracteres) e clique em **Enviar CC-e**.",
-        "⚠️ A carta não pode mudar valores, impostos, quantidade, o cliente da nota nem a data de emissão. Nesses casos é preciso cancelar e emitir outra nota.",
-        "✅ Quando aparecer **CC-e registrada**, o cliente recebe por e-mail o PDF da nota com a carta no final, mais o XML da carta e o da nota, com cópia para o e-mail da empresa.",
-        "Depois da carta, o **download do DANFE** e o **Enviar por e-mail** da nota já saem com a carta mais recente no final do PDF — não precisa fazer nada diferente. No detalhe da nota, a seção **Cartas de Correção** mostra o histórico e o **XML** de cada carta.",
-        "💡 Se fizer mais de uma carta na mesma nota, a mais recente vale: escreva nela todas as correções, não só a nova.",
-        "💡 Carta que não aparece na lista (feita antes desta função existir)? Use **Consultar status no SEFAZ** no detalhe da nota: o sistema busca a carta na SEFAZ e ela passa a aparecer."
-      ]
-    },
-    {
-      "id": "nfe-corrigir-endereco-cliente-ibge",
-      "categoria": "nfe",
-      "titulo": "A nota foi recusada por falta de endereço, código da cidade ou Inscrição Estadual do cliente. Como corrijo?",
-      "tags": [
-        "codigo ibge",
-        "ibge",
-        "municipio",
-        "cidade",
-        "endereço",
-        "bairro",
-        "cep",
-        "rejeitada",
-        "recusada",
-        "destinatario",
-        "dados do cliente",
-        "atualizar cadastro",
-        "inscrição estadual",
-        "ie",
-        "produtor rural"
-      ],
-      "passos": [
-        "Abra a nota fiscal que deu o erro (ela fica como rascunho ou **Rejeitada**).",
-        "**Opção 1 — corrigir só na nota:** na seção **Dados do Cliente**, preencha o campo que faltou (por exemplo **Cód. IBGE Município**, com 7 dígitos) e clique em **Salvar rascunho**.",
-        "**Opção 2 — corrigir no cadastro do cliente:** abra o cliente em outra aba, edite o endereço, preencha o campo que faltou e salve. Volte na nota e recarregue a página: os campos que estavam vazios na nota são completados sozinhos com o cadastro. Para trocar também o que já estava preenchido, clique em **Atualizar dados do cadastro**, em **Dados do Cliente**.",
-        "✅ Ao transmitir, o sistema também completa sozinho, com o cadastro do cliente, o que ainda estiver vazio na nota (como a Inscrição Estadual ou o código IBGE).",
-        "💡 A opção 2 é a melhor: o cadastro fica certo e as próximas notas desse cliente já saem corretas.",
-        "💡 O código IBGE de Goiânia é **5208707**. Para outras cidades, pesquise \"código IBGE\" seguido do nome da cidade.",
-        "💡 Produtor rural (pessoa física) com Inscrição Estadual: no cadastro do cliente, adicione um **Estabelecimento** com a IE e a UF da fazenda. Ao clicar em **Atualizar dados do cadastro**, a nota passa a sair com essa IE.",
-        "⚠️ Em nota gerada a partir de uma venda, o nome e o CPF/CNPJ do cliente não podem ser trocados na nota — só a Inscrição Estadual, o contato e o endereço.",
-        "✅ Depois de corrigir, transmita a nota de novo."
-      ]
-    },
-    {
-      "id": "contador-envio-automatico",
-      "categoria": "nfe",
-      "titulo": "Como enviar as notas fiscais para o contador automaticamente todo mês?",
-      "tags": [
-        "contador",
-        "contabilidade",
-        "enviar notas para contador",
-        "e-mail mensal",
-        "xml",
-        "danfe",
-        "danfse",
-        "nfe",
-        "nfse"
-      ],
-      "passos": [
-        "Acesse **Fiscal → Contador** no menu (dentro de Vendas ou Serviços, em Configurações).",
-        "Preencha o **nome** e o **e-mail** do seu contador ou escritório de contabilidade.",
-        "Escolha o **dia do mês** em que o envio deve acontecer (por exemplo, dia 5).",
-        "Ative a chave **Envio mensal ativo** e clique em **Salvar Configuração**.",
-        "✅ A partir daí, todo dia configurado o sistema busca sozinho todas as NF-e e NFS-e autorizadas no mês anterior, monta um arquivo .zip com o PDF (DANFE/DANFSe) de cada uma, e envia por e-mail para o contador.",
-        "💡 Use o botão **Enviar agora (teste)** para disparar o envio na hora, sem esperar o dia configurado — útil para conferir se o e-mail está chegando certinho antes de deixar no automático.",
-        "⚠️ Se nenhuma nota fiscal foi emitida no mês, o e-mail ainda é enviado, avisando que não houve notas no período."
       ]
     },
     {
@@ -519,6 +324,1731 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
+      "id": "config-meu-contrato-cliente",
+      "categoria": "configuracoes",
+      "titulo": "Como vejo e assino o contrato da minha empresa?",
+      "tags": [
+        "meu contrato",
+        "assinar contrato",
+        "certificado digital",
+        "contrato assinado",
+        "baixar contrato",
+        "locatária"
+      ],
+      "passos": [
+        "No menu lateral, acesse **Configurações → Meu Contrato**.",
+        "Assim que a Komtec gerar o contrato da sua empresa, ele já aparece aqui pra leitura — não precisa esperar mais nada.",
+        "Leia o contrato no visualizador de PDF na tela.",
+        "Clique em **Assinar Contrato com Certificado Digital** — o sistema usa automaticamente o certificado A1 já configurado na sua conta (o mesmo usado para emitir NF-e).",
+        "✅ Assinado, o acesso da empresa ao sistema é liberado na hora.",
+        "💡 **Meu Contrato** continua disponível mesmo depois de assinado — volte aqui a qualquer momento pra baixar o PDF com a assinatura de ambas as partes."
+      ]
+    },
+    {
+      "id": "config-aviso",
+      "categoria": "configuracoes",
+      "titulo": "Como criar um aviso ou comunicado para todos os usuários?",
+      "tags": [
+        "aviso",
+        "comunicado",
+        "banner",
+        "notificação",
+        "alerta sistema",
+        "super admin"
+      ],
+      "passos": [
+        "⚠️ Apenas o **Super Admin** pode criar avisos do sistema.",
+        "No menu lateral, acesse **Configurações → Avisos**.",
+        "Clique em **Novo Aviso**.",
+        "Preencha o **Título** e o **Texto** do aviso.",
+        "Defina a **Data de Início** e a **Data de Expiração** — o aviso aparece automaticamente para todos os usuários logados durante esse período.",
+        "💡 O aviso é exibido como um banner no topo da tela para todos os tenants. Use para comunicar manutenções, novidades ou alertas importantes.",
+        "✅ Clique em **Salvar**. O banner ficará visível imediatamente."
+      ]
+    },
+    {
+      "id": "configuracoes-maquininha-cartao",
+      "categoria": "configuracoes",
+      "titulo": "Como cadastrar a maquininha de cartão?",
+      "tags": [
+        "maquininha",
+        "cartão",
+        "cartao",
+        "stone",
+        "pos",
+        "pix",
+        "débito",
+        "credito",
+        "pagamento",
+        "cobrar"
+      ],
+      "passos": [
+        "⚠️ A maquininha Stone precisa estar registrada num **CNPJ**, não em CPF de pessoa física. Se ela foi comprada/registrada no CPF de alguém, é preciso transferir o cadastro pra um CNPJ junto à Stone antes de seguir — sem isso, a Stone não libera as credenciais.",
+        "⚠️ As credenciais (Secret Key e Recipient ID) não vêm no suporte comum da maquininha ou do aplicativo — é preciso pedir acesso ao **Connect 2.0** direto pela Stone, pelo formulário **partner.stone.com.br/formulario** (é um cadastro de parceria de tecnologia, não um chamado de suporte). A Stone avalia e entra em contato com os próximos passos.",
+        "Acesse **Configurações → Minha Empresa** e role até a seção **Maquininhas de Cartão**.",
+        "Clique em **Nova Maquininha**.",
+        "Escolha o **Provedor** (hoje só a Stone processa cobrança de verdade — Cielo, Rede, GetNet e PagBank/PagSeguro já aparecem na lista, com campos de credencial pra deixar preenchido, mas ainda não cobram).",
+        "Preencha o **Apelido** (ex: \"Caixa 1\") e o **Número de Série** impresso na maquininha.",
+        "💡 Não precisa ter a Secret Key (Stone) ou o token de integração (demais operadoras) em mãos ainda pra salvar — dá pra cadastrar só com apelido e número de série, e completar a credencial depois. Sem a credencial, o cadastro fica salvo mas não consegue cobrar ainda.",
+        "Clique em **Salvar Maquininha**.",
+        "💡 Dá pra cadastrar mais de uma maquininha — na hora de cobrar, o sistema pergunta qual delas vai receber a cobrança."
+      ]
+    },
+    {
+      "id": "rh-ponto-afd",
+      "categoria": "rh",
+      "titulo": "Como trago as batidas do relógio de ponto para o movimento do mês?",
+      "tags": [
+        "ponto",
+        "relógio de ponto",
+        "afd",
+        "arquivo afd",
+        "batidas",
+        "espelho de ponto",
+        "hora extra",
+        "atraso",
+        "falta",
+        "rep",
+        "portaria 671",
+        "pis"
+      ],
+      "passos": [
+        "No relógio de ponto (ou no programa dele), gere o arquivo **AFD** do período e salve no computador.",
+        "Abra **RH**, clique em **Movimento do mês** e escolha o mês.",
+        "Clique para colar ou importar as novidades e escolha **Importar ponto (AFD)**.",
+        "Escolha o arquivo e clique em **Ler o ponto**.",
+        "O sistema acha cada funcionário pelo **CPF** (ou pelo **PIS**, nos relógios antigos) e mostra o espelho de cada um: batidas do dia, horas trabalhadas, previstas, extras e atrasos. Clique no nome para abrir o espelho.",
+        "Embaixo vêm as sugestões para o movimento: **faltas** (dia útil sem batida), **horas extras 50%**, **horas extras 100%** (domingo e feriado) e **atrasos**. Variações de até 10 minutos no dia não contam.",
+        "⚠️ Itens em amarelo pedem atenção e vêm desmarcados, por exemplo dias com número ímpar de batidas. Confira no espelho.",
+        "Confira, ajuste se precisar e lance os itens marcados.",
+        "💡 Férias e afastamentos lançados no sistema não viram falta. Quem não aparece no arquivo não recebe falta nenhuma.",
+        "💡 Batidas de CPF ou PIS que não estão em nenhuma ficha aparecem num aviso. Confira o cadastro do funcionário."
+      ]
+    },
+    {
+      "id": "mdfe-contingencia",
+      "categoria": "nfe",
+      "titulo": "A SEFAZ está fora do ar. Como emito o MDF-e para a viagem sair?",
+      "tags": [
+        "mdf-e contingência",
+        "mdfe offline",
+        "sefaz fora do ar",
+        "transmitir mdf-e",
+        "damdfe contingência",
+        "viagem"
+      ],
+      "passos": [
+        "Monte a viagem normalmente e clique em **Emitir**. Na confirmação, clique em **SEFAZ fora do ar? Emitir em contingência**.",
+        "✅ O MDF-e fica **Em contingência**. Imprima o **DAMDFE**: ele sai com a faixa **EMITIDO EM CONTINGÊNCIA** e o QR-Code, e a viagem pode sair.",
+        "💡 CT-e emitidos em contingência também podem entrar no MDF-e em contingência.",
+        "Quando a SEFAZ voltar, abra o MDF-e e clique em **Transmitir à SEFAZ**.",
+        "⚠️ Para encerrar a viagem, transmita o MDF-e primeiro."
+      ]
+    },
+    {
+      "id": "fiscal-painel-clientes-simples",
+      "categoria": "nfe",
+      "titulo": "Como vejo o DAS estimado de todas as empresas que atendo?",
+      "tags": [
+        "painel dos clientes",
+        "simples nacional",
+        "das",
+        "contador",
+        "escritório contábil",
+        "várias empresas",
+        "rbt12",
+        "faixa do simples",
+        "vencimento do das",
+        "grupo de empresas"
+      ],
+      "passos": [
+        "Abra **Fiscal** e clique no cartão **Painel dos clientes**.",
+        "Escolha o **Mês**. No topo aparecem quantas **Empresas** estão no painel, o **DAS estimado (soma)** de todas e quantas estão **Com alerta**.",
+        "A lista mostra, por empresa, a **Receita do mês**, o **RBT12** (receita dos últimos 12 meses), a **Faixa** do Simples, o **DAS estimado** e o **Vencimento**.",
+        "Use **Pesquisar por nome ou CNPJ** para achar uma empresa.",
+        "Clique na empresa para abrir a apuração completa dela.",
+        "💡 Entram no painel as empresas cadastradas em **Configurações** › **Empresas do Grupo**.",
+        "⚠️ O valor é uma estimativa feita com as notas lançadas no sistema. A guia oficial continua sendo a do PGDAS-D."
+      ]
+    },
+    {
+      "id": "vendas-rota-entrega",
+      "categoria": "vendas",
+      "titulo": "Como faço uma rota de entrega vendendo direto do caminhão?",
+      "tags": [
+        "rota",
+        "rota de entrega",
+        "venda no caminhão",
+        "pronta entrega",
+        "nf de carga",
+        "5904",
+        "retorno",
+        "1904",
+        "vendedor externo",
+        "carga"
+      ],
+      "passos": [
+        "Abra **Vendas** › **Rotas de entrega** e clique em **Nova Rota**.",
+        "Em **Abrir Nova Rota**, escolha o **Veículo**, o **Responsável (vendedor)** e, se quiser, escreva **Observações**.",
+        "Em **Carga**, informe cada **Produto** e a **Quantidade** que vai no veículo e salve.",
+        "Na rota aberta, clique em **Emitir NF Carga (5.904)**. É a nota que acompanha a mercadoria na saída.",
+        "⚠️ Sem a NF de carga não dá para vender na rota.",
+        "A cada venda no caminho, clique em **Registrar Venda na Rota**. Em **Itens da Carga** você acompanha o que foi **Carregado**, **Vendido** e o que está **Disponível**.",
+        "Na volta, clique em **Emitir NF Retorno (1.904)** para devolver ao estoque o que sobrou, e depois em **Fechar Rota**.",
+        "💡 Na lista de rotas, filtre por **Abertas**, **Em andamento**, **Fechadas** ou **Canceladas**."
+      ]
+    },
+    {
+      "id": "os-minhas-os-tecnico",
+      "categoria": "ordens-servico",
+      "titulo": "Sou técnico. Onde vejo as ordens de serviço que são minhas?",
+      "tags": [
+        "minhas os",
+        "técnico",
+        "tecnico",
+        "os atribuída",
+        "ordem de serviço do técnico",
+        "em campo",
+        "celular"
+      ],
+      "passos": [
+        "Entre com o seu usuário de técnico e clique em **Minhas OS** no menu.",
+        "Aparecem só as ordens de serviço atribuídas a você.",
+        "Use os filtros **Todas**, **Abertas**, **Em Andamento** e **Concluídas**.",
+        "Clique numa OS para abrir e registrar o atendimento.",
+        "💡 Se a lista mostrar **Nenhuma OS atribuída a você**, peça ao responsável para colocar o seu nome como técnico na OS."
+      ]
+    },
+    {
+      "id": "mdfe-viagem",
+      "categoria": "nfe",
+      "titulo": "Como emito o MDF-e da viagem e encerro depois?",
+      "tags": [
+        "MDF-e",
+        "manifesto",
+        "DAMDFE",
+        "viagem",
+        "encerrar MDF-e",
+        "encerramento",
+        "caminhão",
+        "motorista",
+        "seguro da carga",
+        "apólice",
+        "averbação",
+        "transportadora",
+        "modelo 58",
+        "CIOT",
+        "pagamento do frete",
+        "vale-pedágio",
+        "PIX do frete",
+        "lotação",
+        "NCM",
+        "rejeição 684",
+        "MDF-e aberto",
+        "não encerrado",
+        "encerrar MDF-e de outro sistema",
+        "caminhoneiro autônomo",
+        "TAC"
+      ],
+      "passos": [
+        "Primeiro emita os **CT-e** da carga. O MDF-e junta os CT-e autorizados de uma mesma viagem.",
+        "No menu, abra **Fiscal** e clique no cartão **MDF-e (viagens)**. Depois clique em **Nova viagem (MDF-e)**.",
+        "Em **CT-e da viagem**, marque os CT-e que vão no caminhão.",
+        "Escolha o **Veículo de tração**, os **Reboques** (até 3) e os **Motoristas**. O primeiro motorista marcado é o principal.",
+        "Em **Trajeto**, informe os **Estados no caminho** só quando a carga passar por outros estados (ex.: MG, SP). As UFs de início e fim, o município de carregamento, o valor, o peso e o produto vêm dos CT-e.",
+        "Preencha o **Seguro da carga**: seguradora, CNPJ, **apólice** e, se tiver, a **averbação**.",
+        "Em **CIOT da viagem**, digite o **CIOT** (12 números). Se quem gerou o CIOT não foi a sua transportadora, informe o **CPF/CNPJ de quem gerou o CIOT**.",
+        "⚠️ Desde 23/11/2026 a SEFAZ recusa o MDF-e de transportadora sem o CIOT.",
+        "Quando a viagem tem **um CT-e só**, informe também o **NCM do produto predominante** (8 números) e preencha o **Pagamento do frete**.",
+        "No **Pagamento do frete**, informe quem paga, os valores (**Frete**, **Vale-pedágio**, impostos, despesas, outros), se é **à vista** ou **a prazo** (com **Adiantamento** e **Parcelas**) e onde o frete é recebido: **PIX**, **Conta em banco** ou **Instituição de pagamento do frete**.",
+        "💡 Caminhão de caminhoneiro autônomo? O pagamento do frete é sempre pedido. Informe o que a transportadora paga a ele e onde ele recebe.",
+        "Clique em **Emitir**. Se faltar algo, o sistema mostra a lista antes de enviar.",
+        "✅ Autorizado, imprima o **DAMDFE** para ir com o motorista.",
+        "Quando a carga for entregue, clique em **Encerrar viagem** e escolha onde ela terminou.",
+        "⚠️ A SEFAZ não aceita outro MDF-e na mesma UF enquanto houver um aberto. Encerre sempre que a viagem acabar.",
+        "💡 Na lista de MDF-e, o botão **Ver abertos na SEFAZ** mostra todos os MDF-e ainda abertos no CNPJ da empresa, inclusive os emitidos em outro sistema. Clique em **Encerrar**, informe a **cidade** e a **UF** onde a viagem terminou e confirme.",
+        "💡 Trocou de motorista no caminho? Use **Incluir motorista**. Para desfazer um MDF-e de viagem que nem começou, use **Cancelar** em até 24 horas."
+      ]
+    },
+    {
+      "id": "cte-contingencia",
+      "categoria": "nfe",
+      "titulo": "A SEFAZ está fora do ar. Como emito o CT-e para a carga sair?",
+      "tags": [
+        "contingência",
+        "contingencia",
+        "CT-e offline",
+        "off-line",
+        "SEFAZ fora do ar",
+        "sem internet",
+        "transmitir CT-e",
+        "DACTE contingência",
+        "EPEC",
+        "FS-DA"
+      ],
+      "passos": [
+        "Preencha o CT-e normalmente e clique em **Emitir**.",
+        "Se a SEFAZ não responder, aparece o quadro **Emitir em contingência**. Você também pode abrir esse quadro pelo link **SEFAZ fora do ar? Emitir em contingência**, na confirmação da emissão.",
+        "Confira o **Motivo da contingência** (mínimo 15 letras) e clique em **Emitir em contingência**.",
+        "✅ O CT-e fica **Em contingência**. Imprima o **DACTE**: ele sai com a marca **EMITIDO EM CONTINGÊNCIA** e o QR-Code, e a carga pode viajar.",
+        "Quando a SEFAZ voltar, abra o CT-e e clique em **Transmitir à SEFAZ**. A lista de CT-e avisa enquanto houver algum pendente.",
+        "⚠️ Transmita o quanto antes. Depois de 7 dias (168 horas) a SEFAZ ainda autoriza, mas como **fora de prazo**.",
+        "💡 A conta a receber do frete só é criada depois que a SEFAZ autoriza."
+      ]
+    },
+    {
+      "id": "cte-substituto",
+      "categoria": "nfe",
+      "titulo": "Como corrijo valor ou tomador de um CT-e que já passou do prazo de cancelar?",
+      "tags": [
+        "CT-e substituto",
+        "substituição",
+        "substituir CT-e",
+        "corrigir valor do frete",
+        "trocar tomador",
+        "prestação em desacordo",
+        "desacordo",
+        "rejeição 739"
+      ],
+      "passos": [
+        "⚠️ Antes de tudo, o cliente que paga o frete (tomador) precisa registrar na SEFAZ o evento **Prestação do serviço em desacordo** sobre o CT-e errado. Sem isso a SEFAZ recusa a substituição.",
+        "Abra o CT-e **autorizado** com erro e clique em **Substituir**. Leia o aviso e clique em **Criar o CT-e substituto**.",
+        "O rascunho vem igual ao original. Remetente, destinatário, trajeto e chaves das NF-e ficam travados, porque a SEFAZ exige que sejam os mesmos.",
+        "Corrija o que estava errado: **Valor do frete**, componentes, **ICMS**, dados da **Carga** ou **Quem paga o frete** (só entre remetente e destinatário).",
+        "Marque **O tomador já registrou na SEFAZ a Prestação do serviço em desacordo** e clique em **Emitir**.",
+        "✅ Autorizado o substituto, o CT-e antigo fica como **Substituído**, a conta a receber dele é cancelada e a do substituto é criada.",
+        "💡 O prazo é de **60 dias** da autorização do CT-e original. Dentro de 7 dias e sem a carga ter saído, prefira **Cancelar** e emitir de novo.",
+        "⚠️ CT-e que já tem complementar autorizado não pode ser substituído."
+      ]
+    },
+    {
+      "id": "cte-complementar",
+      "categoria": "nfe",
+      "titulo": "Como cobro uma diferença de frete sem cancelar o CT-e?",
+      "tags": [
+        "CT-e complementar",
+        "complemento de valores",
+        "diferença de frete",
+        "estadia",
+        "pedágio",
+        "frete a menor",
+        "cobrar a mais",
+        "complementar CT-e"
+      ],
+      "passos": [
+        "Abra o CT-e já **autorizado** que vai receber o complemento.",
+        "Clique em **Complementar valor**. O sistema cria um rascunho novo, ligado ao CT-e original.",
+        "Remetente, destinatário, quem paga o frete, trajeto e carga vêm do original e ficam travados. A SEFAZ exige que sejam iguais.",
+        "Informe o **Valor do frete** só com a diferença a cobrar (ex.: a estadia de R$ 350,00) e, se usar, os componentes que somam esse valor.",
+        "Confira o **ICMS** e escreva o motivo na **Observação** (ex.: estadia de 1 dia na descarga).",
+        "Clique em **Emitir**.",
+        "✅ Autorizado, o complementar gera a conta a receber só da diferença e sai com o seu próprio DACTE.",
+        "⚠️ Um CT-e aceita até 10 complementares. Não dá para complementar um CT-e complementar: complemente sempre o original.",
+        "💡 Para cancelar um CT-e que tem complementar autorizado, cancele primeiro o complementar."
+      ]
+    },
+    {
+      "id": "cte-emitir-transporte",
+      "categoria": "nfe",
+      "titulo": "Como emito o CT-e de um frete que a minha empresa fez?",
+      "tags": [
+        "CT-e",
+        "conhecimento de transporte",
+        "emitir CT-e",
+        "DACTE",
+        "frete",
+        "transportadora",
+        "subcontratação",
+        "cancelar CT-e",
+        "carta de correção",
+        "CC-e",
+        "tomador",
+        "RNTRC",
+        "modelo 57"
+      ],
+      "passos": [
+        "O CT-e aparece para empresas com o módulo **Transporte de cargas** liberado. Antes, preencha o **RNTRC** em **Configurações › Minha Empresa**, seção **Transporte de cargas**.",
+        "No menu, abra **Fiscal** e clique no cartão **CT-e emitidos**. Depois clique em **Novo CT-e**.",
+        "Em **Quem participa**, escolha o **Remetente** (dono da carga) e o **Destinatário** (quem recebe) pelo nome, CNPJ ou CPF. O trajeto sai do endereço de cada um.",
+        "Em **Quem paga o frete**, escolha o remetente, o destinatário ou **Outra empresa**.",
+        "Preencha o **Valor do frete**, o **CFOP** (o sistema põe 5 ou 6 na frente conforme o estado), o **Produto predominante**, a **Quantidade** da carga e cole as **Chaves das NF-e transportadas**, uma por linha.",
+        "💡 Se outra transportadora contratou você, escolha **Subcontratação** e informe a chave do CT-e dela, com CNPJ, inscrição estadual, nome e UF.",
+        "Clique em **Emitir**. Se faltar alguma informação, o sistema mostra a lista do que completar antes de enviar.",
+        "✅ Autorizado, aparecem o protocolo e os botões **DACTE** (o PDF que acompanha a carga) e **XML**.",
+        "⚠️ Se a SEFAZ recusar, a mensagem aparece no topo. Corrija e clique em **Emitir** de novo; o número continua o mesmo.",
+        "Para corrigir um dado que não muda valor nem participantes, use **Carta de correção**. Para desfazer, use **Cancelar** e escreva o motivo (mínimo de 15 letras).",
+        "💡 Em produção, o CT-e autorizado gera a conta a receber de quem paga o frete, e o cancelamento cancela a conta junto. Em homologação (teste) não gera conta."
+      ]
+    },
+    {
+      "id": "rh-cadastrar-funcionario",
+      "categoria": "rh",
+      "titulo": "Como cadastro um funcionário?",
+      "tags": [
+        "funcionário",
+        "funcionario",
+        "empregado",
+        "colaborador",
+        "admissão",
+        "admitir",
+        "contratar",
+        "RH",
+        "recursos humanos",
+        "ficha",
+        "CLT"
+      ],
+      "passos": [
+        "No menu, abra **Recursos Humanos › Funcionários** e clique em **Novo funcionário**.",
+        "Na aba **Dados pessoais**, preencha **Nome completo** e **CPF** (obrigatórios). O **PIS / NIS** está na Carteira de Trabalho Digital. Digite o **CEP** que o endereço se preenche sozinho.",
+        "Na aba **Contrato e pagamento**, informe a **Data de admissão**, o **Cargo** e o **Salário**. Em **Código da profissão (CBO)**, digite o nome da profissão (ex.: frentista, vendedor, mecânico) e escolha na lista: o código vem da tabela oficial do Ministério do Trabalho. Em **Tipo de contrato**, escolha **Experiência** para quem está começando: o sistema mostra quando vence o 1º período e a prorrogação.",
+        "💡 A experiência pode ter no máximo 90 dias somando os dois períodos. O padrão é 45 + 45.",
+        "Na aba **Dependentes**, coloque filhos e cônjuge, marcando **IR** e **Sal.-família** quando for o caso.",
+        "Clique em **Salvar**. O sistema abre a aba **Documentos** para você marcar o que a pessoa já entregou.",
+        "💡 Na lista, clicar no funcionário abre a ficha para consulta: contrato, vale, movimento do mês, dependentes e documentos. Para mudar algo, clique em **Editar**.",
+        "✅ Esses dados são os que o seu contador precisa para registrar o funcionário. A folha de pagamento oficial continua com o escritório."
+      ]
+    },
+    {
+      "id": "rh-usuario-do-funcionario",
+      "categoria": "rh",
+      "titulo": "Como dou acesso ao sistema para um funcionário?",
+      "tags": [
+        "usuário",
+        "usuario",
+        "login",
+        "acesso",
+        "senha",
+        "novo usuário",
+        "funcionário",
+        "criar usuário",
+        "perfil"
+      ],
+      "passos": [
+        "Primeiro cadastre a pessoa em **RH › Funcionários**.",
+        "Abra **Configurações › Usuários** e clique em **Novo usuário**.",
+        "No campo **Funcionário**, pesquise pelo nome, CPF ou matrícula e escolha a pessoa. O nome, o e-mail e o celular vêm da ficha.",
+        "Escolha o **Perfil** (o que a pessoa pode fazer), defina a senha e clique em **Salvar**.",
+        "💡 Só aparecem funcionários que ainda não têm usuário e que não estão desligados.",
+        "⚠️ Com o RH ligado, todo usuário precisa ser um funcionário. O contador de um escritório de fora não entra por aqui: ele acessa pelo vínculo do escritório."
+      ]
+    },
+    {
+      "id": "rh-codigo-cbo",
+      "categoria": "rh",
+      "titulo": "Como acho o código da profissão (CBO) do funcionário?",
+      "tags": [
+        "CBO",
+        "código da profissão",
+        "ocupação",
+        "ocupacao",
+        "cargo",
+        "função",
+        "profissão",
+        "classificação brasileira de ocupações",
+        "ministério do trabalho"
+      ],
+      "passos": [
+        "Abra o funcionário e vá na aba **Contrato e pagamento**.",
+        "No campo **Código da profissão (CBO)**, digite o nome da profissão, como **frentista**, **balconista** ou **auxiliar administrativo**. Também dá para digitar o código.",
+        "Escolha na lista. Quando a busca acha por um nome alternativo, a linha de baixo mostra o nome oficial da CBO.",
+        "✅ Embaixo do campo aparece o nome oficial da profissão, confirmando o código.",
+        "💡 Se o **Cargo** estiver vazio, a escolha também preenche o cargo. Se o cargo já estiver preenchido, ao clicar no campo a busca começa pelo nome do cargo.",
+        "⚠️ O seu contador confirma o CBO na hora do registro. Se ele usar outro código, é só trocar."
+      ]
+    },
+    {
+      "id": "vendas-inicio-cartoes",
+      "categoria": "vendas",
+      "titulo": "Onde encontro cada coisa em Vendas?",
+      "tags": [
+        "vendas",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "menu",
+        "orçamento",
+        "novo orçamento",
+        "notas",
+        "NF-e",
+        "recusadas",
+        "crédito",
+        "importar lista",
+        "cotação",
+        "contratos",
+        "faturar o mês",
+        "rotas",
+        "modo vendedor",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Vendas**. Abre uma tela com um cartão para cada assunto: **Orçamentos e vendas**, **Novo orçamento**, **Notas fiscais de produto**, **Notas recusadas**, **Solicitações de crédito**, **Importar lista** e os demais que a sua empresa usa.",
+        "💡 O cartão **Orçamentos e vendas** mostra quantas vendas o mês já tem e o total. **Notas recusadas** e notas não autorizadas aparecem em destaque quando existem.",
+        "Clique no cartão para abrir o assunto. **Novo orçamento** já abre a tela para começar um orçamento.",
+        "Para voltar aos cartões, clique em **← Vendas** no alto da tela ou no botão **Vendas** da faixa de módulos.",
+        "💡 Cada pessoa vê só os cartões que o seu perfil permite, igual ao menu de antes."
+      ]
+    },
+    {
+      "id": "vendas-filtro-tipo-guardado",
+      "categoria": "vendas",
+      "titulo": "Como vejo só as vendas ou só os orçamentos?",
+      "tags": [
+        "filtro",
+        "vendas",
+        "orçamentos",
+        "só vendas",
+        "só orçamentos",
+        "lista",
+        "guardar filtro",
+        "lembrar"
+      ],
+      "passos": [
+        "Na tela **Orçamentos / Vendas**, use o seletor ao lado da pesquisa: **Todos**, **Vendas** ou **Orçamentos**.",
+        "✅ O sistema guarda os filtros (tipo, status, vendedor, mês e pesquisa) do jeito que você deixou. Ao sair e voltar para a tela, eles continuam iguais.",
+        "💡 Cada tela guarda o seu: produtos e serviço não se misturam, e cada empresa e cada usuário tem os próprios filtros.",
+        "Para voltar ao padrão (mês atual, tudo), clique no **x** ao lado do botão de atualizar."
+      ]
+    },
+    {
+      "id": "rh-movimento-do-mes",
+      "categoria": "rh",
+      "titulo": "Como lanço as faltas, horas extras e atestados do mês?",
+      "tags": [
+        "movimento",
+        "mês",
+        "folha",
+        "falta",
+        "atestado",
+        "atraso",
+        "hora extra",
+        "HE",
+        "comissão",
+        "desconto",
+        "ponto",
+        "contador",
+        "competência"
+      ],
+      "passos": [
+        "No menu, abra **Recursos Humanos › Movimento do mês**. As setas ao lado do nome do mês trocam de mês.",
+        "Clique no nome do funcionário para ver os lançamentos dele e em **Lançar para...** para incluir um novo. O botão **Lançamento**, no topo, também serve para qualquer funcionário.",
+        "Escolha o **Tipo**: falta (dia inteiro ou meio dia), atestado (de um dia até outro, com a foto ou PDF anexado), atraso, hora extra 50% ou 100% (em horas, por exemplo **1:30**), comissão, desconto ou outro.",
+        "A tabela soma tudo por funcionário: dias de falta e atestado, horas de atraso e de hora extra, e os valores.",
+        "💡 Hora extra em domingo ou feriado costuma ser 100%. Na dúvida, pergunte ao seu contador.",
+        "⚠️ A data precisa ser do mês que está aberto na tela. Lançamento de outro mês vai no movimento daquele mês."
+      ]
+    },
+    {
+      "id": "rh-movimento-colar-importar",
+      "categoria": "rh",
+      "titulo": "Posso colar a mensagem do WhatsApp ou importar uma planilha no movimento do mês?",
+      "tags": [
+        "colar",
+        "whatsapp",
+        "e-mail",
+        "email",
+        "planilha",
+        "excel",
+        "importar",
+        "csv",
+        "movimento",
+        "lote",
+        "mensagem"
+      ],
+      "passos": [
+        "Abra **RH → Movimento do mês** e clique em **Colar ou importar**.",
+        "**Colar do WhatsApp ou e-mail**: copie a conversa inteira e cole. Exemplos que o sistema entende: \"João faltou dias 5 e 6\", \"Maria atestado de 10 a 12\", \"Pedro 2h30 de hora extra dia 15\", \"adiantamento Carlos R$ 500 dia 20\", \"comissão Maria 350,00\".",
+        "💡 A data e a hora das mensagens, as saudações e as assinaturas são ignoradas. Uma linha só com o nome (ex.: \"Pedro:\") vale para as linhas de baixo. Domingo, feriado ou 100% viram hora extra 100%.",
+        "**Importar planilha**: Excel (.xlsx, .xls) ou .csv. Use **Baixar planilha modelo** para ver as colunas: Funcionário (ou Matrícula), Evento, Data, Até, Horas/Dias, Valor e Observação.",
+        "Confira a prévia: dá para trocar o funcionário, o tipo, a data, as horas e o valor de cada item. Os itens em amarelo precisam de atenção (nome repetido, data de outro mês, falta o valor, lançamento igual já existe) e vêm desmarcados.",
+        "Clique em **Lançar**. ✅ Se algum item tiver erro, nada é lançado e o sistema diz qual corrigir.",
+        "⚠️ Benefícios (vale-transporte, refeição, planos) não entram por aqui: eles vêm da ficha do funcionário pelo botão **Trazer da ficha**."
+      ]
+    },
+    {
+      "id": "rh-abas-por-assunto",
+      "categoria": "rh",
+      "titulo": "Onde ficam as ações de férias, afastamento e rescisão no RH?",
+      "tags": [
+        "abas",
+        "menu",
+        "férias",
+        "aviso",
+        "recibo",
+        "aviso com recibo",
+        "afastamento",
+        "rescisão",
+        "atalhos",
+        "onde fica"
+      ],
+      "passos": [
+        "Clique em **RH** no menu: abre a tela com um cartão colorido para cada assunto, com o número que pede atenção agora (ex.: movimento atrasado, férias perto do limite, documentos pendentes).",
+        "No topo de cada tela do RH há abas por assunto: **Funcionários**, **Movimento do mês**, **Férias**, **Afastamentos**, **Rescisão**, **Benefícios** e **Documentos da admissão**.",
+        "Embaixo das abas ficam as ações daquele assunto. A mais usada fica em destaque, à esquerda.",
+        "Quando a ação é de um funcionário (ex.: **Prévia do holerite**, **Programar férias**, **Novo afastamento**, **Prévia da rescisão**), escolha o nome ali mesmo e o sistema abre a tela certa.",
+        "Em **Férias → Aviso com recibo de férias**: escolha o funcionário e clique nas férias; sai um PDF com o aviso e o recibo, para imprimir e colher as duas assinaturas de uma vez. **Aviso de férias** e **Recibo de férias** baixam cada um separado.",
+        "💡 A aba **Afastamentos** mostra quem está afastado agora e o histórico da empresa; a aba **Rescisão** lista os funcionários para simular as verbas, sem desligar ninguém."
+      ]
+    },
+    {
+      "id": "rh-relatorios",
+      "categoria": "rh",
+      "titulo": "Quais relatórios o RH tem e como exporto para o Excel?",
+      "tags": [
+        "relatório",
+        "relatorios",
+        "quadro",
+        "custo",
+        "folha",
+        "encargos",
+        "horas extras",
+        "faltas",
+        "aniversariantes",
+        "contratos",
+        "excel",
+        "planilha",
+        "pdf",
+        "imprimir"
+      ],
+      "passos": [
+        "Abra **RH** e clique no cartão **Relatórios**. Depois escolha o relatório.",
+        "**Quadro de funcionários**: cargo, setor, admissão, tempo de casa, situação e salário do mês, com o total da folha. Marque **Incluir desligados** para ver o histórico.",
+        "**Custo por funcionário**: salário, FGTS de 8%, provisão de férias + 1/3 (1/9 do salário), provisão do 13º (1/12) e o custo da empresa com benefícios. Em **INSS da empresa**, escolha Simples Nacional (anexos I, II, III e V não pagam) ou cerca de 27,8% para Simples anexo IV, Presumido e Real.",
+        "**Faltas, atrasos e horas extras**: soma os lançamentos do movimento do mês por funcionário no período escolhido (até 24 meses).",
+        "**Férias a vencer**, **Aniversariantes** (aniversário e tempo de empresa) e **Contratos vencendo** (experiência e prazo determinado).",
+        "Em cada relatório, **Planilha** baixa um arquivo que o Excel abre e **PDF** baixa o relatório com o cabeçalho e o logo da empresa, pronto para imprimir.",
+        "⚠️ O custo é uma estimativa para planejar: o valor exato dos encargos está na folha do contador."
+      ]
+    },
+    {
+      "id": "rh-adiantamento-financeiro",
+      "categoria": "rh",
+      "titulo": "Como o vale do funcionário vira conta a pagar no Financeiro?",
+      "tags": [
+        "adiantamento",
+        "vale",
+        "conta a pagar",
+        "financeiro",
+        "pagar funcionário",
+        "dia 20",
+        "confirmar"
+      ],
+      "passos": [
+        "Quem tem **Recebe adiantamento todo mês** marcado na ficha já aparece com o vale lançado ao abrir o **Movimento do mês**, com o valor e o dia da ficha.",
+        "Confira os valores. Para mudar, clique no funcionário e no lápis do vale.",
+        "Clique em **Confirmar e lançar no Financeiro**, na faixa azul. Cada vale vira uma conta a pagar no nome do funcionário, vencendo no dia do vale.",
+        "✅ Se você mudar o valor ou a data do vale depois, a conta a pagar acompanha. Se excluir o vale, a conta é cancelada.",
+        "⚠️ Depois que o vale é pago no Financeiro, ele não muda mais pelo RH. Para desfazer, estorne o pagamento no Financeiro.",
+        "💡 Contratou alguém no meio do mês? Clique em **Trazer vales da ficha** para criar o vale de quem ainda não tem."
+      ]
+    },
+    {
+      "id": "rh-enviar-movimento-contador",
+      "categoria": "rh",
+      "titulo": "Como mando o movimento do mês para o meu contador?",
+      "tags": [
+        "enviar",
+        "contador",
+        "contabilidade",
+        "escritório",
+        "fechar o mês",
+        "fechamento",
+        "folha",
+        "movimento",
+        "e-mail",
+        "PDF",
+        "atestado"
+      ],
+      "passos": [
+        "Abra **RH › Movimento do mês** no mês que terminou e confira os lançamentos de todos os funcionários.",
+        "Na faixa de cima, clique em **Quem faz a folha**, escolha **Escritório de contabilidade** e informe o e-mail do escritório (dá para pôr mais de um, separados por vírgula). Se o escritório já acessa a sua empresa pelo sistema, o e-mail dele aparece como sugestão: é só clicar.",
+        "Marque **Mandar junto os atestados e comprovantes** para os anexos irem no mesmo e-mail. Clique em **Salvar**.",
+        "Clique em **Fechar e enviar ao contador**. O sistema fecha o mês, monta o PDF com o resumo de cada funcionário e manda o e-mail com os atestados anexados.",
+        "✅ A faixa fica verde com a data, a hora e para quem foi. O seu contador também vê no painel dele que a sua empresa já mandou.",
+        "💡 Antes de enviar, clique em **Baixar prévia (PDF)** para ver exatamente o que o contador vai receber.",
+        "💡 Se o contador responder o e-mail, a resposta vai direto para quem enviou.",
+        "⚠️ Vale sem valor impede o fechamento: informe o valor ou exclua o lançamento."
+      ]
+    },
+    {
+      "id": "rh-reabrir-movimento",
+      "categoria": "rh",
+      "titulo": "Esqueci de lançar algo e o mês já foi fechado. E agora?",
+      "tags": [
+        "reabrir",
+        "corrigir",
+        "esqueci",
+        "fechado",
+        "enviado",
+        "travado",
+        "cadeado",
+        "mudar lançamento",
+        "reenviar"
+      ],
+      "passos": [
+        "Abra **RH › Movimento do mês** no mês fechado e clique em **Reabrir**.",
+        "Escreva o **Motivo da reabertura** (ex.: faltou a hora extra do dia 28) e clique em **Reabrir o mês**. O motivo fica registrado.",
+        "Faça os ajustes nos lançamentos.",
+        "Clique em **Fechar e enviar ao contador** de novo. O contador recebe o movimento completo, já corrigido.",
+        "⚠️ Se o mês já tinha sido enviado, avise o seu contador: ele pode já ter começado a folha com o movimento anterior."
+      ]
+    },
+    {
+      "id": "rh-contabilidade-propria",
+      "categoria": "rh",
+      "titulo": "A minha empresa tem contabilidade própria. Como o RH entrega o movimento para ela?",
+      "tags": [
+        "contabilidade interna",
+        "contador interno",
+        "equipe própria",
+        "departamento pessoal",
+        "entregar",
+        "conferir",
+        "conferido",
+        "devolver",
+        "correção",
+        "folha"
+      ],
+      "passos": [
+        "Em **RH › Movimento do mês**, clique em **Quem faz a folha** e escolha **Contabilidade da própria empresa**. Clique em **Salvar**.",
+        "Quando terminar os lançamentos do mês, o RH clica em **Fechar e entregar à contabilidade**. Não precisa de e-mail de fora.",
+        "Os usuários com perfil **Contador** recebem um aviso por e-mail com o PDF e os atestados, e veem no **Início** que o movimento chegou.",
+        "O contador abre o movimento, baixa o PDF e, depois de usar na folha, clica em **Marcar como conferido**.",
+        "Se faltar algo, o contador clica em **Devolver para correção** e escreve o que precisa ajustar. O mês reabre para o RH, que corrige e entrega de novo.",
+        "💡 O contador só consulta: ele não lança, não altera e não exclui lançamentos.",
+        "⚠️ Sem nenhum usuário com perfil **Contador**, o movimento fica marcado como entregue, mas ninguém recebe o aviso. Cadastre em **Configurações › Usuários**."
+      ]
+    },
+    {
+      "id": "rh-painel-escritorio-folha",
+      "categoria": "rh",
+      "titulo": "Sou contador: como vejo quais clientes já mandaram o movimento da folha?",
+      "tags": [
+        "escritório",
+        "contador",
+        "painel",
+        "folha do mês",
+        "clientes",
+        "quem enviou",
+        "faltando",
+        "movimento",
+        "cobrar"
+      ],
+      "passos": [
+        "No **Início** do escritório, o bloco **Folha do mês** mostra quantos clientes já enviaram o movimento e quantos faltam.",
+        "Até o dia 15 o bloco mostra o mês passado; depois do dia 15, o mês corrente.",
+        "Na lista de quem falta, aparece se o cliente ainda está lançando (**em aberto**), se **fechou, falta enviar** ou se **reabriu**. Clique em **Entrar** para abrir a empresa dele.",
+        "💡 Só entram na conta os clientes com o RH ligado e com funcionários cadastrados. Os demais aparecem como **sem RH no sistema**.",
+        "Para ver todos os clientes numa tela, abra **Escritório › Folha dos clientes**: escolha o mês, veja quem enviou, quem fechou e quem ainda está lançando, e clique em **Baixar PDF** para pegar o movimento de cada empresa sem procurar no e-mail.",
+        "💡 Não aparece o bloco? O administrador do escritório pode ligá-lo em **Personalizar painel**."
+      ]
+    },
+    {
+      "id": "rh-ferias",
+      "categoria": "rh",
+      "titulo": "Como marco as férias de um funcionário?",
+      "tags": [
+        "férias",
+        "ferias",
+        "período aquisitivo",
+        "vender férias",
+        "abono",
+        "1/3",
+        "dividir férias",
+        "férias em dobro",
+        "aviso de férias",
+        "13º"
+      ],
+      "passos": [
+        "Abra o funcionário em **RH › Funcionários**, clique em **Editar** e vá na aba **Férias**.",
+        "A tela mostra cada período de 12 meses: o **direito** (até 30 dias, menos se houver muitas faltas lançadas no movimento), o **saldo** e o dia limite para começar as férias sem pagar em dobro.",
+        "Clique em **Marcar férias**, escolha o período, o **primeiro dia** e os **dias de descanso**. Se o funcionário vender dias, informe em **Dias vendidos (abono)**, até 1/3.",
+        "Marque **Adiantar a 1ª parcela do 13º junto** se ele pedir.",
+        "💡 Dá para dividir em até 3 partes: uma com pelo menos 14 dias e as outras com pelo menos 5.",
+        "⚠️ A lei não deixa as férias começarem nos 2 dias antes de feriado ou da folga semanal, e o funcionário precisa ser avisado com 30 dias. O sistema avisa ao salvar.",
+        "✅ O pagamento (até 2 dias antes) e o aviso (30 dias antes) aparecem em **Prazos do DP** no Início, e as férias do mês vão no PDF para o contador.",
+        "⚠️ Período vencido sem férias aparece em vermelho como **Prazo perdido (em dobro)**: marque o quanto antes e avise o contador."
+      ]
+    },
+    {
+      "id": "rh-beneficios",
+      "categoria": "rh",
+      "titulo": "Como cadastro vale-transporte, vale-refeição, plano de saúde e outros descontos do funcionário?",
+      "tags": [
+        "benefício",
+        "benefícios",
+        "vale-transporte",
+        "VT",
+        "vale-refeição",
+        "VR",
+        "vale-alimentação",
+        "VA",
+        "plano de saúde",
+        "plano odontológico",
+        "seguro de vida",
+        "pensão alimentícia",
+        "consignado",
+        "empréstimo",
+        "desconto",
+        "6%"
+      ],
+      "passos": [
+        "Abra o funcionário em **RH › Funcionários**, clique em **Editar** e vá na aba **Benefícios**.",
+        "Clique em **Benefício ou desconto** e escolha o **Tipo**.",
+        "**Vale-transporte**: informe o valor das **passagens do dia** (ida + volta). Os dias do mês são os dias úteis (seg a sex, sem feriado) ou um número fixo, para quem trabalha aos sábados. O desconto já vem em **6% do salário**.",
+        "**Vale-refeição / alimentação**: valor por dia trabalhado ou valor fixo no mês, com ou sem desconto do funcionário.",
+        "**Plano de saúde / odonto**: a mensalidade, os **dependentes** que estão no plano e quanto é descontado do funcionário.",
+        "**Pensão alimentícia**, **consignado** e **outro desconto fixo**: só o desconto. No consignado, informe a 1ª parcela e o total: ele para sozinho depois da última.",
+        "✅ Todo mês os benefícios entram sozinhos no **Movimento do mês**, com o custo da empresa e o desconto do funcionário, e vão no PDF para o contador.",
+        "💡 Pela lei, o desconto do vale-transporte é de até 6% do salário e nunca passa do valor do próprio vale: o sistema limita sozinho.",
+        "💡 Mudou algo só neste mês (ex.: faltou 3 dias)? Ajuste o valor no lançamento do benefício no Movimento do mês.",
+        "⚠️ Benefício incluído depois de o mês ser aberto: clique em **Trazer da ficha (vales e benefícios)** no Movimento do mês."
+      ]
+    },
+    {
+      "id": "rh-adiantamento-vale",
+      "categoria": "rh",
+      "titulo": "Como marco que o funcionário recebe adiantamento (vale)?",
+      "tags": [
+        "adiantamento",
+        "vale",
+        "quinzena",
+        "40%",
+        "dia 20",
+        "salário",
+        "adiantar"
+      ],
+      "passos": [
+        "Abra o funcionário em **Recursos Humanos › Funcionários** e vá na aba **Contrato e pagamento**.",
+        "Em **Adiantamento (vale)**, marque **Recebe adiantamento todo mês**.",
+        "Escolha a **Forma**: **Percentual do salário** (o mais comum é 40%) ou **Valor fixo**, e o **Dia do pagamento**.",
+        "O sistema mostra quanto fica o adiantamento do mês. Clique em **Salvar**.",
+        "⚠️ Para quem ganha por hora, use **Valor fixo**: o percentual precisa de um salário mensal."
+      ]
+    },
+    {
+      "id": "rh-documentos-admissao",
+      "categoria": "rh",
+      "titulo": "Como controlo os documentos que o funcionário entregou?",
+      "tags": [
+        "documentos",
+        "admissão",
+        "pendente",
+        "entregue",
+        "anexar",
+        "ASO",
+        "exame admissional",
+        "CTPS",
+        "carteira de trabalho",
+        "comprovante",
+        "checklist"
+      ],
+      "passos": [
+        "Abra o funcionário e vá na aba **Documentos**.",
+        "Para cada documento, escolha a **Situação**: **Pendente**, **Entregue** ou **Dispensado** (quando não se aplica, como a reservista para mulheres).",
+        "Clique em **Anexar** para guardar o PDF ou a foto do documento (até 10 MB). Anexar já marca como entregue.",
+        "No **Exame admissional (ASO)**, informe a **Validade**: a lista de funcionários avisa quando estiver vencendo.",
+        "💡 Na lista de funcionários aparece quantos documentos obrigatórios faltam. Marque **Só com aviso** para ver só quem tem pendência."
+      ]
+    },
+    {
+      "id": "rh-lista-documentos-admissao",
+      "categoria": "rh",
+      "titulo": "Posso mudar a lista de documentos pedidos na admissão?",
+      "tags": [
+        "lista de documentos",
+        "documentos da admissão",
+        "obrigatório",
+        "validade",
+        "configurar",
+        "personalizar",
+        "novo documento"
+      ],
+      "passos": [
+        "Sim. Abra **Recursos Humanos › Documentos da admissão**.",
+        "Mude o nome ou a explicação, marque **Obrigatório** (entra na contagem de pendentes) e **Pede validade** (para documentos que vencem). Clique em **Salvar** na linha alterada.",
+        "Para incluir um documento novo, preencha a última linha e clique em **Adicionar**.",
+        "O ícone da lixeira tira o documento da lista. Quem já tinha esse documento registrado continua com ele guardado na ficha."
+      ]
+    },
+    {
+      "id": "rh-experiencia-vencendo",
+      "categoria": "rh",
+      "titulo": "Como sei quando a experiência de um funcionário vai vencer?",
+      "tags": [
+        "experiência",
+        "contrato de experiência",
+        "vencer",
+        "prorrogar",
+        "prorrogação",
+        "45 dias",
+        "90 dias",
+        "efetivar"
+      ],
+      "passos": [
+        "Na lista de **Recursos Humanos › Funcionários**, quem está em experiência mostra a etiqueta **Experiência vence em X dias**.",
+        "A etiqueta fica laranja com 15 dias ou menos e vermelha com 5 dias ou menos.",
+        "Na ficha, aba **Contrato e pagamento**, aparecem as datas do 1º período e da prorrogação.",
+        "⚠️ Decida antes do vencimento se vai prorrogar, efetivar ou encerrar, e avise o seu contador.",
+        "✅ Para efetivar, mude o **Tipo de contrato** para **Prazo indeterminado** e salve."
+      ]
+    },
+    {
+      "id": "rh-desligar-funcionario",
+      "categoria": "rh",
+      "titulo": "O funcionário saiu da empresa. O que faço no cadastro?",
+      "tags": [
+        "desligar",
+        "demissão",
+        "demitir",
+        "saiu",
+        "rescisão",
+        "desligado",
+        "excluir funcionário"
+      ],
+      "passos": [
+        "Abra o funcionário e vá na aba **Situação**.",
+        "Escolha **Desligado**, informe a **Data do desligamento** e o **Motivo**, e clique em **Salvar**.",
+        "💡 Prefira desligar em vez de excluir: o histórico e os documentos continuam guardados. Se a pessoa voltar, cadastre de novo com o mesmo CPF.",
+        "✅ Se o funcionário tinha usuário no sistema, o acesso dele é desativado na data do desligamento: na hora, se a data for hoje ou já passou; ou automaticamente no dia, se for futura (ex.: aviso prévio).",
+        "💡 Se a pessoa voltar, reative o usuário em **Configurações › Usuários**: o sistema não reativa sozinho.",
+        "⚠️ **Excluir** apaga o cadastro e os arquivos anexados. Use só para cadastro feito por engano."
+      ]
+    },
+    {
+      "id": "rh-ferias-quadro-geral",
+      "categoria": "rh",
+      "titulo": "Como vejo as férias de todos os funcionários de uma vez?",
+      "tags": [
+        "férias",
+        "quadro de férias",
+        "programação de férias",
+        "escala de férias",
+        "férias vencidas",
+        "férias em dobro",
+        "limite férias",
+        "saldo de férias",
+        "calendário"
+      ],
+      "passos": [
+        "No menu **RH**, clique em **Férias**.",
+        "Os quadros do alto mostram quantos estão com **Prazo perdido**, **Perto do limite**, **Pode tirar** e **Em dia**. Clique num quadro para ver só essas pessoas.",
+        "Na tabela, **Saldo** é quanto a pessoa já pode tirar e **Tirar até** é o último dia para começar as férias sem pagar em dobro.",
+        "A linha do tempo de cada funcionário mostra o ano inteiro: as barras laranja são as férias marcadas, a linha escura é hoje e a linha vermelha é o limite para começar sem pagar em dobro. Use as setas ao lado do ano para ver outro ano.",
+        "Para marcar as férias, clique no funcionário: abre um painel ali mesmo, com os períodos, o botão **Marcar férias** e os botões **Aviso** e **Recibo** de cada férias marcada.",
+        "⚠️ **Prazo perdido** quer dizer que o limite já passou: as férias desse período são pagas em dobro (CLT art. 137). Marque o quanto antes.",
+        "💡 O direito de cada período sai das faltas lançadas no **Movimento do mês**. Lance as faltas para o saldo ficar certo."
+      ]
+    },
+    {
+      "id": "rh-beneficios-quanto-comprar",
+      "categoria": "rh",
+      "titulo": "Quanto preciso comprar de vale-transporte e vale-refeição neste mês?",
+      "tags": [
+        "benefícios",
+        "vale-transporte",
+        "VT",
+        "vale-refeição",
+        "VR",
+        "vale-alimentação",
+        "VA",
+        "compra de vale",
+        "recarga",
+        "total do mês",
+        "operadora",
+        "plano de saúde"
+      ],
+      "passos": [
+        "No menu **RH**, clique em **Benefícios**.",
+        "Escolha o mês com as setas. O quadro **Quanto comprar** mostra o total de cada benefício e de cada operadora.",
+        "Abaixo vem a lista por funcionário: valor do mês, desconto em folha e como foi calculado (dias úteis × valor do dia, por exemplo).",
+        "💡 Para o total sair separado por operadora, escreva o nome dela na **Descrição** do benefício, na ficha do funcionário (ex.: \"Metrobus\", \"Alelo\").",
+        "💡 Os dias úteis contam de segunda a sexta, sem feriado nacional. Se o funcionário trabalha em outra escala, informe os **dias no mês** no benefício.",
+        "Para incluir ou mudar um benefício, clique no funcionário: abre a aba **Benefícios** da ficha.",
+        "✅ Os mesmos valores vão para o **Movimento do mês** quando você clica em **Trazer da ficha**."
+      ]
+    },
+    {
+      "id": "rh-aviso-recibo-ferias",
+      "categoria": "rh",
+      "titulo": "Como imprimo o aviso e o recibo de férias para o funcionário assinar?",
+      "tags": [
+        "aviso de férias",
+        "recibo de férias",
+        "imprimir",
+        "assinar",
+        "ciente",
+        "PDF",
+        "30 dias",
+        "pagamento de férias",
+        "1/3",
+        "abono"
+      ],
+      "passos": [
+        "Abra o funcionário, clique em **Editar** e vá na aba **Férias**.",
+        "Ao lado de cada férias marcada há os botões **Aviso** e **Recibo**. Clique para baixar o PDF.",
+        "**Aviso**: entregue ao funcionário com pelo menos 30 dias de antecedência e peça para ele assinar e datar o **Ciente** (CLT art. 135). Guarde a via assinada.",
+        "**Recibo**: traz as férias, o 1/3, os dias vendidos e o adiantamento do 13º calculados sobre o salário da ficha, com o INSS, o IRRF e o valor líquido estimados. Confira com o valor da folha do seu contador e colha a assinatura no pagamento.",
+        "⚠️ Férias que começam depois do limite do período (12 meses depois do fim do período aquisitivo) são pagas em dobro (CLT art. 137): o recibo calcula a dobra e o aviso mostra o alerta.",
+        "⚠️ O pagamento das férias tem que ser feito até 2 dias antes do início (CLT art. 145).",
+        "⚠️ Médias de horas extras, comissões e adicionais não entram no cálculo do recibo: confira com o seu contador.",
+        "💡 Se o aviso for gerado com menos de 30 dias do início, o PDF mostra um alerta."
+      ]
+    },
+    {
+      "id": "rh-contrato-experiencia-vale-transporte",
+      "categoria": "rh",
+      "titulo": "Como imprimo o contrato de experiência e a declaração do vale-transporte?",
+      "tags": [
+        "contrato de experiência",
+        "contrato",
+        "experiência",
+        "prorrogação",
+        "45 dias",
+        "90 dias",
+        "vale-transporte",
+        "VT",
+        "declaração",
+        "opção",
+        "admissão",
+        "imprimir",
+        "assinar"
+      ],
+      "passos": [
+        "Em **RH › Funcionários**, clique no funcionário para abrir a ficha.",
+        "No alto, clique em **Contrato de experiência** ou em **Declaração do vale-transporte**. O PDF é baixado pronto para imprimir.",
+        "**Contrato de experiência**: sai com a função, o CBO, o salário, a jornada, o local e o prazo. Se a ficha tiver o 2º período, a última página é o **Termo de prorrogação**, para assinar quando a experiência for prorrogada.",
+        "💡 O botão do contrato só aparece quando o **Tipo de contrato** da ficha é **Experiência**. A experiência soma no máximo 90 dias, com uma prorrogação só (CLT art. 445 e 451).",
+        "**Declaração do vale-transporte**: o funcionário marca se **quer** ou **não quer** o vale, confere o endereço, completa as linhas e as viagens por dia e assina. Se ele já tem vale-transporte cadastrado na aba **Benefícios**, a operadora e o valor já vêm preenchidos.",
+        "⚠️ Confira na ficha o salário, a jornada semanal e o endereço antes de imprimir: o documento sai com o que está cadastrado.",
+        "✅ Guarde as vias assinadas e anexe o PDF escaneado na aba **Documentos** da ficha."
+      ]
+    },
+    {
+      "id": "rh-compra-beneficios-financeiro",
+      "categoria": "rh",
+      "titulo": "Como lanço a compra do vale-transporte e do vale-refeição no Financeiro?",
+      "tags": [
+        "compra de vale",
+        "recarga",
+        "vale-transporte",
+        "VT",
+        "vale-refeição",
+        "VR",
+        "operadora",
+        "conta a pagar",
+        "financeiro",
+        "fornecedor",
+        "benefícios"
+      ],
+      "passos": [
+        "Abra **RH › Benefícios** e escolha o mês com as setas.",
+        "No quadro **Quanto comprar**, clique em **Lançar no Financeiro** no total que quer pagar (ex.: Vale-transporte · Metrobus).",
+        "Escolha o **Fornecedor** (a operadora), confira o **Vencimento** e o **Valor da compra** e clique em **Criar conta a pagar**.",
+        "✅ O cartão passa a mostrar **No Financeiro, a pagar**, com o valor, o fornecedor e o vencimento. Depois de pago no Financeiro, mostra **Pago**.",
+        "💡 O valor vem calculado pelos dias úteis do mês. Ajuste se a operadora cobrar taxa ou se ficou saldo da recarga anterior.",
+        "⚠️ A operadora precisa estar cadastrada em **Pessoas** com a marcação **Fornecedor**.",
+        "⚠️ A mesma compra não é lançada duas vezes. Se precisar corrigir, cancele a conta a pagar no **Financeiro** e lance de novo aqui.",
+        "💡 O botão só aparece quando o módulo **Financeiro** está liberado para a empresa."
+      ]
+    },
+    {
+      "id": "rh-previa-holerite",
+      "categoria": "rh",
+      "titulo": "Como vejo quanto o funcionário vai receber no mês?",
+      "tags": [
+        "holerite",
+        "contracheque",
+        "folha",
+        "salário líquido",
+        "INSS",
+        "IRRF",
+        "imposto de renda",
+        "FGTS",
+        "DSR",
+        "hora extra",
+        "prévia",
+        "quanto vai receber"
+      ],
+      "passos": [
+        "Abra o funcionário em **RH › Funcionários** e clique em **Prévia do holerite**.",
+        "Escolha o mês com as setas. A prévia usa o salário da ficha e o que foi lançado no **Movimento do mês**: faltas, atrasos, horas extras, comissões, vale e benefícios.",
+        "A tabela mostra os proventos, os descontos e o **Valor líquido**. Embaixo aparecem a base do INSS e do FGTS, a base do IRRF e o FGTS que a empresa deposita.",
+        "💡 O IRRF já vem com a redução da Lei 15.270: quem ganha até R$ 5 mil por mês não paga, e de R$ 5 mil a R$ 7.350 paga menos.",
+        "💡 O DSR (descanso semanal remunerado) sobre horas extras e comissões é calculado pelos domingos e feriados do mês.",
+        "Clique em **Baixar PDF** para guardar ou mandar ao funcionário para conferência.",
+        "💡 No mês das férias, a prévia paga só os dias trabalhados (os dias de férias saem no recibo de férias). O INSS do mês é calculado sobre o salário mais as férias, descontando o que já saiu no recibo.\", \"⚠️ É uma prévia: adicional noturno, insalubridade e regras da convenção coletiva não entram. A folha oficial continua sendo a do seu contador.",
+        "⚠️ Sem salário na ficha (aba **Contrato e pagamento**) a prévia não é calculada."
+      ]
+    },
+    {
+      "id": "rh-afastamentos",
+      "categoria": "rh",
+      "titulo": "Como registro atestado longo, acidente de trabalho ou licença do funcionário?",
+      "tags": [
+        "afastamento",
+        "atestado",
+        "auxílio-doença",
+        "INSS",
+        "acidente de trabalho",
+        "CAT",
+        "licença-maternidade",
+        "licença-paternidade",
+        "casamento",
+        "falecimento",
+        "nojo",
+        "gala",
+        "perícia",
+        "afastado",
+        "eSocial",
+        "S-2230"
+      ],
+      "passos": [
+        "Abra o funcionário em **RH › Funcionários**, clique em **Editar** e vá na aba **Afastamentos**.",
+        "Clique em **Novo afastamento**, escolha o **Tipo** e informe o **Primeiro dia afastado**.",
+        "Informe o **Último dia previsto**. Nas licenças (maternidade, paternidade, casamento, falecimento) pode deixar em branco: o sistema completa pelos dias da lei.",
+        "Quando o funcionário voltar, clique em **Registrar volta / alterar** e informe **Voltou a trabalhar em**.",
+        "✅ Enquanto durar o afastamento, a ficha fica como **Afastado** e volta sozinha para **Ativo** no retorno. Os afastamentos do mês vão no PDF do **Movimento do mês** para o contador.",
+        "💡 Na doença e no acidente de trabalho, a empresa paga os 15 primeiros dias e o INSS paga a partir do 16º. A tela mostra a conta.",
+        "⚠️ Acidente de trabalho: a CAT tem que ser comunicada até o dia útil seguinte ao acidente. Depois da volta, o funcionário tem 12 meses de estabilidade.",
+        "⚠️ Mais de 6 meses recebendo do INSS no mesmo período de férias faz o funcionário perder as férias daquele período (CLT art. 133). A aba **Férias** mostra isso, e o novo período começa na volta ao trabalho.",
+        "💡 Atestado de 1 ou 2 dias continua sendo lançado no **Movimento do mês**, como **Atestado**."
+      ]
+    },
+    {
+      "id": "rh-previa-rescisao",
+      "categoria": "rh",
+      "titulo": "Quanto vou pagar se desligar este funcionário?",
+      "tags": [
+        "rescisão",
+        "demissão",
+        "demitir",
+        "dispensa",
+        "justa causa",
+        "pedido de demissão",
+        "acordo",
+        "aviso prévio",
+        "aviso indenizado",
+        "multa do FGTS",
+        "40%",
+        "verbas rescisórias",
+        "acerto",
+        "fim da experiência",
+        "seguro-desemprego"
+      ],
+      "passos": [
+        "Abra o funcionário em **RH › Funcionários** e clique em **Prévia da rescisão**.",
+        "Escolha o **Tipo de desligamento**, o **Último dia de trabalho** e o **Aviso prévio** (trabalhado ou indenizado).",
+        "Se tiver o extrato do FGTS, informe o **Saldo do FGTS** para a multa sair certa. Se a 1ª parcela do 13º já foi paga, informe em **1ª parcela do 13º já paga**.",
+        "Clique em **Calcular**. Aparecem o aviso prévio (30 dias + 3 por ano de casa, até 90), o saldo de salário, o 13º, as férias com 1/3, os descontos e o **Valor líquido da rescisão**.",
+        "💡 Aviso indenizado conta como tempo de serviço: o 13º e as férias são calculados até o fim do aviso.\", \"💡 Se o funcionário fez horas extras ou recebeu comissões, a média delas entra no 13º e nas férias, pelo que foi lançado no **Movimento do mês**.\", \"💡 Funciona também para quem recebe **por hora**: o sistema usa o valor da hora vezes as horas do mês pela jornada da ficha (44 horas por semana = 220 horas no mês).",
+        "⚠️ O prazo para pagar e entregar os documentos é de 10 dias depois do término do contrato. A tela mostra a data.",
+        "⚠️ Se aparecer aviso vermelho de estabilidade (acidente de trabalho ou gestante) ou de funcionário afastado, fale com o contador antes de desligar.",
+        "Clique em **Baixar PDF** para guardar a simulação.",
+        "💡 É só uma simulação: não desliga ninguém. Para desligar, use a aba **Situação** da ficha. O termo de rescisão oficial é do contador."
+      ]
+    },
+    {
+      "id": "rh-cracha",
+      "categoria": "rh",
+      "titulo": "Como faço o crachá do funcionário?",
+      "tags": [
+        "crachá",
+        "cracha",
+        "cartão",
+        "cartao",
+        "foto",
+        "código de barras",
+        "QR",
+        "chip",
+        "aproximação",
+        "proximidade",
+        "RFID",
+        "relógio de ponto",
+        "ponto",
+        "catraca",
+        "acesso",
+        "nova via",
+        "perdeu o crachá",
+        "PVC"
+      ],
+      "passos": [
+        "Abra o funcionário em **RH › Funcionários** e entre na aba **Crachá**.",
+        "Clique em **Enviar foto** e escolha uma foto de rosto com fundo claro (JPG ou PNG).",
+        "Clique em **Baixar crachá (PDF)**. O crachá sai no tamanho padrão (8,5 × 5,4 cm): na frente, logo, foto, nome e cargo; no verso, código de barras, QR e o **Número do crachá**.",
+        "💡 Imprima em cartão PVC numa impressora de crachá ou leve o PDF a uma gráfica.",
+        "Se a empresa usa crachá com chip (encostar para ler), digite em **Número do chip** o número que vem impresso no cartão e clique em **Salvar**.",
+        "Para cadastrar todos no relógio de ponto ou na catraca, volte à lista de funcionários e clique em **Lista para ponto e catraca**. Sai uma planilha com matrícula, CPF, PIS, número do crachá e do chip.",
+        "Para imprimir os crachás de todo mundo de uma vez, clique em **Crachás** na lista de funcionários.",
+        "⚠️ Crachá perdido ou estragado: clique em **Crachá perdido: nova via**. O número muda; cadastre a lista nova no relógio e na catraca para o crachá antigo parar de funcionar.",
+        "💡 O nome no crachá é o nome social, se estiver preenchido; senão, o primeiro e o último nome."
+      ]
+    },
+    {
+      "id": "rh-prazo-sem-novidade",
+      "categoria": "rh",
+      "titulo": "Até quando mando o movimento ao contador? E se o mês não teve novidade?",
+      "tags": [
+        "prazo",
+        "lembrete",
+        "atrasado",
+        "sem novidade",
+        "não teve novidade",
+        "nada de novo",
+        "folha",
+        "contador",
+        "movimento",
+        "dia útil"
+      ],
+      "passos": [
+        "Em **RH › Movimento do mês**, a faixa de cima mostra **Enviar até** com a data. Se passar sem enviar, fica vermelha: **Atrasado**.",
+        "O prazo padrão é o **2º dia útil do mês seguinte**, porque o salário vence no 5º dia útil e o contador precisa calcular antes.",
+        "Para mudar, clique em **Quem faz a folha** e escolha em **Mandar o movimento até o … dia útil**. Ali também liga ou desliga o **lembrete por e-mail** (1 dia antes e no dia do prazo).",
+        "Mês sem faltas, atrasos, horas extras, comissões nem descontos? Clique em **Este mês não teve novidade** e confirme. O mês é fechado e o contador recebe o aviso para só calcular.",
+        "💡 Vale e benefícios que vêm da ficha não contam como novidade: o botão aparece mesmo com eles.",
+        "✅ Fica registrado quem enviou, quando e para quem. O contador vê no painel dele quem mandou, quem disse **sem novidade** e quem está atrasado."
+      ]
+    },
+    {
+      "id": "orcamento-mudar-ordem-itens",
+      "categoria": "vendas",
+      "titulo": "Como mudo a posição de um item no orçamento?",
+      "tags": [
+        "ordem",
+        "posição",
+        "mover item",
+        "arrastar",
+        "subir item",
+        "descer item",
+        "reordenar",
+        "organizar itens",
+        "orçamento"
+      ],
+      "passos": [
+        "Abra o orçamento para editar e passe o mouse sobre a linha do item.",
+        "À esquerda do nome aparece uma **alcinha** (seis pontinhos).",
+        "Clique nela, segure e arraste a linha para cima ou para baixo. Uma linha colorida mostra onde o item vai ficar.",
+        "Solte o botão e clique em **Salvar**.",
+        "✅ A nova ordem vale para o PDF do orçamento, para a venda e para a nota fiscal.",
+        "💡 Útil para deixar duas marcas da mesma peça uma ao lado da outra."
+      ]
+    },
+    {
+      "id": "nfse-emitida-em-outro-sistema",
+      "categoria": "nfse",
+      "titulo": "Emiti uma nota de serviço em outro sistema (como a Nota Control). Ela aparece aqui?",
+      "tags": [
+        "nota control",
+        "outro sistema",
+        "emissor da prefeitura",
+        "nota emitida fora",
+        "importar nfs-e",
+        "numeração",
+        "dps",
+        "conta a receber",
+        "iss.net"
+      ],
+      "passos": [
+        "Sim. Ao abrir **Notas fiscais de serviço**, o sistema consulta a prefeitura e traz as notas emitidas em outro sistema no mês atual e no anterior.",
+        "✅ Elas aparecem na lista com a origem **Outro sistema**, com o número, o cliente e os valores da nota oficial.",
+        "✅ Cada nota autorizada já gera a **conta a receber** no Financeiro, pelo valor líquido. O vencimento fica para daqui a 28 dias — ajuste no Financeiro se o combinado for outro.",
+        "✅ Se o cliente ainda não tiver cadastro, ele é cadastrado com os dados da nota.",
+        "💡 A numeração também acompanha: a linha **Última nota na prefeitura** mostra o último número usado e o próximo que o sistema vai usar. Rascunhos com número já usado lá fora são renumerados sozinhos.",
+        "⚠️ Nota cancelada no outro sistema entra como **Cancelada**, sem conta a receber.",
+        "⚠️ Se você já tinha lançado à mão no Financeiro a conta dessa nota, confira para não ficar em dobro."
+      ]
+    },
+    {
+      "id": "transporte-veiculos-motoristas",
+      "categoria": "clientes",
+      "titulo": "Como cadastro os caminhões e os motoristas?",
+      "tags": [
+        "transporte",
+        "transportadora",
+        "caminhão",
+        "carreta",
+        "cavalo",
+        "reboque",
+        "veículo de carga",
+        "placa",
+        "RENAVAM",
+        "tara",
+        "motorista",
+        "CNH",
+        "MDF-e",
+        "CT-e",
+        "RNTRC"
+      ],
+      "passos": [
+        "O cadastro aparece para empresas com o módulo **Transporte de cargas** liberado.",
+        "No menu, abra **Cadastros › Veículos de carga** e clique em **Novo veículo**.",
+        "Escolha **Tração** (caminhão ou cavalo) ou **Reboque** (carreta) e preencha **Placa**, **UF**, **Tara** (peso vazio) e o **Tipo de carroceria**. Para tração, escolha o **Tipo de rodado**; para reboque, informe a **Capacidade (kg)**.",
+        "Se o veículo é de autônomo ou de outra empresa, marque **O veículo é de terceiro** e preencha os dados do proprietário, com o **RNTRC** dele.",
+        "Em **Cadastros › Motoristas**, cadastre nome, **CPF** e a **CNH** com a validade.",
+        "💡 Na lista de motoristas, a CNH vencida aparece em vermelho e a que vence em até 30 dias em laranja.",
+        "💡 O RNTRC da sua empresa fica em **Configurações › Minha Empresa**, na seção **Transporte de cargas**."
+      ]
+    },
+    {
+      "id": "cadastros-inicio-cartoes",
+      "categoria": "clientes",
+      "titulo": "Onde encontro cada cadastro?",
+      "tags": [
+        "cadastros",
+        "cadastro",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "clientes",
+        "fornecedores",
+        "produtos",
+        "serviços",
+        "técnicos",
+        "veículos",
+        "centro de custo",
+        "categorias",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Cadastros**. Abre uma tela com um cartão para cada cadastro: **Clientes**, **Fornecedores**, **Produtos**, **Serviços**, **Técnicos**, **Centros de custo** e os demais que a sua empresa usa.",
+        "Clique no cartão para abrir o cadastro.",
+        "Para voltar aos cartões, clique em **← Cadastros** no alto da tela ou no botão **Cadastros** da faixa de módulos.",
+        "💡 Cada pessoa vê só os cadastros que o seu perfil permite, igual ao menu de antes."
+      ]
+    },
+    {
+      "id": "menu-onde-encontro-cadastros",
+      "categoria": "clientes",
+      "titulo": "Onde encontro o cadastro de clientes, produtos e transportadoras?",
+      "tags": [
+        "menu",
+        "cadastros",
+        "onde fica",
+        "clientes",
+        "produtos",
+        "transportadoras",
+        "categorias",
+        "fornecedores",
+        "não acho",
+        "sumiu"
+      ],
+      "passos": [
+        "Todos os cadastros ficam no menu **Cadastros**, logo abaixo do Dashboard: **Clientes**, **Fornecedores**, **Transportadoras**, **Produtos**, **Categorias**, **Serviços** e os demais.",
+        "O menu **Vendas** mostra só o que é venda: **Orçamentos / Vendas de produtos**, **Minhas Solicitações de Crédito**, **Notas fiscais de produto**, **Notas recusadas pelo cliente**, **Importar Lista** e **Cotação de Fornecedor**.",
+        "Os orçamentos de serviço ficam no menu **Serviços** › **Orçamentos de serviço**, junto com as **Ordens de serviço** e as **Notas fiscais de serviço**.",
+        "**Títulos** (contas a receber e a pagar) ficam no menu **Financeiro**.",
+        "Regras de NCM, regras de CFOP e o cadastro do **Contador** ficam no menu **Fiscal**.",
+        "**Links de WhatsApp** ficam em **Configurações**.",
+        "💡 Cada pessoa vê só os itens do seu perfil e dos módulos contratados pela empresa."
+      ]
+    },
+    {
+      "id": "venda-prazo-livre-vencimento",
+      "categoria": "vendas",
+      "titulo": "Como coloco um prazo combinado com o cliente, como 20 dias, na venda?",
+      "tags": [
+        "prazo",
+        "vencimento",
+        "data de vencimento",
+        "20 dias",
+        "outro prazo",
+        "condição de pagamento",
+        "boleto",
+        "a prazo",
+        "dias"
+      ],
+      "passos": [
+        "Ao gerar ou editar a venda (de produto ou de serviço), em **Condição** escolha **Outro prazo (dias ou data)**.",
+        "Digite o prazo em **Prazo (dias)** — por exemplo **20** — e a data de **Vencimento** é calculada sozinha.",
+        "💡 Se preferir, digite direto a data em **Vencimento**: a condição se ajusta sozinha para o número de dias até essa data.",
+        "✅ O prazo combinado vai para o pedido, para a conta a receber, para o boleto e para a nota fiscal.",
+        "💡 As opções prontas (15, 30, 60, 90 dias, parcelado) continuam disponíveis para o dia a dia."
+      ]
+    },
+    {
+      "id": "cliente-cep-obrigatorio",
+      "categoria": "clientes",
+      "titulo": "Por que o CEP é obrigatório no cadastro do cliente?",
+      "tags": [
+        "cep",
+        "obrigatório",
+        "endereço",
+        "cidade",
+        "codigo ibge",
+        "ibge",
+        "município",
+        "nota recusada",
+        "cadastro cliente",
+        "fornecedor"
+      ],
+      "passos": [
+        "No cadastro de cliente ou fornecedor, todo endereço precisa ter **CEP** com 8 números — igual ao **CPF/CNPJ**, o sistema não salva sem ele.",
+        "Digite o **CEP** e clique na lupa ao lado: rua, bairro, cidade e UF são preenchidos sozinhos. Confira e corrija se algo vier errado.",
+        "💡 Para cliente pessoa física não há consulta pelo CPF, por isso o CEP é o caminho mais rápido para completar o endereço.",
+        "✅ O código do município que a NF-e e a NFS-e exigem é descoberto pelo sistema a partir do CEP e da cidade — não existe mais campo para digitar esse código.",
+        "✅ Ao editar um cliente, só muda o que você alterou na tela. O restante do cadastro fica como estava.",
+        "⚠️ Cadastros antigos sem CEP vão pedir o CEP na próxima vez em que forem editados."
+      ]
+    },
+    {
+      "id": "vendas-editar-excluir-financeiro",
+      "categoria": "vendas",
+      "titulo": "O que acontece com as contas a receber quando edito ou excluo uma venda?",
+      "tags": [
+        "editar venda",
+        "alterar valor",
+        "excluir venda",
+        "apagar venda",
+        "título",
+        "contas a receber",
+        "parcelas",
+        "financeiro"
+      ],
+      "passos": [
+        "Ao **editar** uma venda e mudar os itens, desconto, frete, parcelas, vencimento ou cliente, a conta a receber dela é atualizada sozinha ao salvar.",
+        "✅ Se nenhuma parcela foi recebida ainda, as parcelas são refeitas conforme o pagamento escolhido na venda.",
+        "💡 Se alguma parcela já foi recebida, ela fica como está e a diferença é dividida entre as parcelas em aberto, mantendo os vencimentos.",
+        "⚠️ Não dá para baixar o valor da venda para menos do que já foi recebido.",
+        "⚠️ Parcela com **boleto emitido** não muda de valor: cancele o boleto em **Contas a Receber** antes de editar a venda.",
+        "Ao **excluir** uma venda, a conta a receber dela é apagada junto. Se o cliente usou crédito na venda, o crédito volta para ele.",
+        "⚠️ Venda com parcela já recebida ou com boleto ativo não pode ser excluída."
+      ]
+    },
+    {
+      "id": "vendas-sinal-saldo-entrega",
+      "categoria": "vendas",
+      "titulo": "Como vender sob encomenda com sinal no pedido e o restante na entrega?",
+      "tags": [
+        "sinal",
+        "entrada",
+        "50%",
+        "sob encomenda",
+        "pedido",
+        "prazo de entrega",
+        "entrega em dias",
+        "aguardando sinal",
+        "capota",
+        "fabricado",
+        "dias úteis",
+        "prazo de produção",
+        "saldo na entrega"
+      ],
+      "passos": [
+        "No orçamento, preencha **Sinal %** (ex: 50) e **Dias** (prazo para entregar depois que o cliente confirma) no campo **SINAL % / ENTREGA (DIAS)**.",
+        "✅ O PDF do orçamento sai com \"50% no ato do pedido e 50% na entrega\" e \"Prazo de entrega: 15 dias após a confirmação do pedido\".",
+        "Quando o cliente confirmar, clique em **Gerar Venda**. A condição **Sinal + saldo na entrega** já vem escolhida, com a **Entrega prevista** calculada pelo prazo.",
+        "Escolha a **Forma de pagamento** usada no sinal (PIX, dinheiro, cartão...). Todas as formas continuam disponíveis.",
+        "Se o cliente já pagou o sinal, deixe marcado **Sinal já recebido agora** — o sistema já dá baixa no sinal.",
+        "⚠️ Se desmarcar, a venda aparece na lista como **Aguardando sinal** até a baixa do sinal em Contas a Receber.",
+        "✅ No financeiro ficam 2 parcelas: o sinal (hoje) e o saldo, vencendo na data prevista de entrega.",
+        "💡 Produto fabricado (com ficha técnica) pode ser vendido mesmo sem estoque: o estoque fica negativo, indicando quantas peças faltam produzir.",
+        "⚠️ No item de produto fabricado, a coluna **Prazo de entrega** vem do **Prazo de produção (dias úteis)** da Ficha Técnica e fica travada no orçamento (ex: \"7 dias úteis\"). Sem prazo na ficha, sai \"A combinar\"."
+      ]
+    },
+    {
+      "id": "vendas-bandeja-servicos",
+      "categoria": "vendas",
+      "titulo": "Como adicionar vários serviços de uma vez no orçamento?",
+      "tags": [
+        "bandeja",
+        "vários serviços",
+        "adicionar serviços",
+        "arrastar",
+        "marcar",
+        "orçamento",
+        "mão de obra",
+        "serviço"
+      ],
+      "passos": [
+        "Num **orçamento de serviço**, clique em **Bandeja de serviços**, ao lado do botão **+ Novo Item**. A bandeja não aparece no orçamento de produto.",
+        "Abre um painel do lado direito com todos os serviços cadastrados. Use a **busca** ou as **categorias** para filtrar.",
+        "Marque os serviços e clique em **Adicionar selecionados**, ou arraste um serviço para fora da bandeja, em cima do orçamento.",
+        "💡 Se você adicionar um serviço que já está no orçamento, a quantidade dele aumenta em vez de criar uma linha repetida.",
+        "💡 Na aba **Revisões** você adiciona todos os serviços de uma revisão de uma vez (ex: Revisão 500h). Se o campo **Modelo** do orçamento estiver preenchido, as revisões desse modelo aparecem primeiro.",
+        "⚠️ As peças da revisão não entram no orçamento de serviço. Faça um orçamento de produto separado para elas.",
+        "✅ Os serviços entram com o valor do cadastro. Para cobrar outro valor desse cliente, é só editar o item no orçamento."
+      ]
+    },
+    {
+      "id": "vendas-dashboard-vendedor",
+      "categoria": "vendas",
+      "titulo": "Como funciona o painel do Vendedor e o comparativo entre vendedores?",
+      "tags": [
+        "dashboard vendedor",
+        "painel do vendedor",
+        "comparativo de vendedores",
+        "ranking de vendas",
+        "carteira de clientes",
+        "meu faturamento"
+      ],
+      "passos": [
+        "Quem tem o perfil **Vendedor** vê, ao entrar no sistema, um painel próprio — com as vendas e orçamentos apenas dele, nunca o faturamento total da empresa.",
+        "O painel mostra vendas de hoje e do mês, quantidade de clientes na carteira, situação dos orçamentos (abertos, aprovados, perdidos) e o faturamento próprio dos últimos 12 meses em gráfico.",
+        "💡 Administrador, Gerente e Financeiro podem comparar todos os vendedores: no Dashboard geral, use o botão de comparativo para ver vendas, orçamentos e carteira lado a lado, por mês.",
+        "✅ \"Vendas fora da carteira\" no comparativo mostra quando um vendedor vendeu para um cliente que está na carteira de outro vendedor."
+      ]
+    },
+    {
+      "id": "clientes-historico",
+      "categoria": "clientes",
+      "titulo": "Como ver tudo que um cliente já comprou ou cotou?",
+      "tags": [
+        "histórico do cliente",
+        "compras anteriores",
+        "itens comprados",
+        "orçamentos do cliente",
+        "financeiro do cliente",
+        "ficha do cliente"
+      ],
+      "passos": [
+        "Na ficha do cliente (ou a partir de um orçamento, venda ou NF-e dele), clique no botão **Histórico**.",
+        "A aba **Itens** lista tudo que o cliente já comprou ou cotou, com data, referência (venda ou orçamento) e valor — clique numa linha para abrir o documento de origem.",
+        "A aba **Orçamentos** mostra todos os orçamentos do cliente, com status e o número da NF-e quando já foi emitida a partir de uma venda gerada.",
+        "A aba **Financeiro** mostra os títulos (a receber/a pagar) do cliente — só aparece para quem tem permissão de ver o Financeiro (ver **Configurações → Permissões**).",
+        "💡 Use o filtro de **Período** no topo para restringir o histórico a um mês/ano específico; o padrão é mostrar tudo."
+      ]
+    },
+    {
+      "id": "clientes-endereco-apelido-cnae",
+      "categoria": "clientes",
+      "titulo": "Como identificar endereços e o CNAE de uma empresa cliente?",
+      "tags": [
+        "apelido do endereço",
+        "múltiplos endereços",
+        "cnae",
+        "cnae principal",
+        "cnae secundário",
+        "atividade econômica",
+        "endereço de entrega"
+      ],
+      "passos": [
+        "No cadastro do cliente, ao adicionar ou editar um endereço, preencha o campo **Apelido (opcional)** — por exemplo \"Filial Norte\" ou \"Clínica Esperança\" — para diferenciar endereços quando o cliente tem mais de um.",
+        "💡 O apelido aparece no lugar do logradouro na lista de endereços, facilitando encontrar o endereço certo na hora de gerar uma venda ou orçamento.",
+        "Para cliente Pessoa Jurídica, os campos **CNAE Principal** e **CNAEs Secundários** são preenchidos automaticamente ao buscar os dados pelo CNPJ.",
+        "✅ Ambos os campos de CNAE podem ser editados livremente depois de preenchidos — úteis quando a atividade cadastrada na junta comercial está desatualizada."
+      ]
+    },
+    {
+      "id": "cte-credito-presumido-autonomo",
+      "categoria": "compras",
+      "titulo": "Como registro o crédito do frete de caminhoneiro autônomo?",
+      "tags": [
+        "CT-e",
+        "frete",
+        "autônomo",
+        "caminhoneiro",
+        "TAC",
+        "MEI",
+        "crédito presumido",
+        "IBS",
+        "CBS",
+        "Nota Fiscal Fácil",
+        "contra CT-e",
+        "reforma tributária",
+        "211110"
+      ],
+      "passos": [
+        "Vale a partir de **2027** para empresa do regime regular que paga frete a **caminhoneiro autônomo** (pessoa física ou MEI).",
+        "O autônomo emite o CT-e pelo aplicativo **Nota Fiscal Fácil**, da SEFAZ. O CT-e chega sozinho em **Compras › Fretes recebidos (CT-e)**.",
+        "Abra o CT-e. Se ele foi emitido por autônomo e a sua empresa é quem paga o frete, aparece o quadro **Crédito presumido do frete de autônomo**.",
+        "⚠️ Só registre depois de **pagar o frete inteiro** ao transportador.",
+        "Clique em **Registrar crédito presumido**, confira o **Valor do frete pago**, marque a declaração de pagamento e clique em **Enviar à SEFAZ**.",
+        "✅ Registrado, o quadro mostra a data, o valor e o protocolo da SEFAZ.",
+        "💡 O percentual do crédito de 2027 ainda não foi publicado pelo governo; o registro leva o valor do frete, como permite a regra."
+      ]
+    },
+    {
+      "id": "compras-inicio-cartoes",
+      "categoria": "compras",
+      "titulo": "Onde encontro cada coisa em Compras?",
+      "tags": [
+        "compras",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "nota de compra",
+        "XML",
+        "importar",
+        "entrada",
+        "SEFAZ",
+        "frete",
+        "CT-e",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Compras**. Abre uma tela com os cartões **Notas de compra**, **Importar XML**, **Lançar compra** e **Fretes recebidos (CT-e)**.",
+        "💡 **Notas de compra** fica em destaque quando há nota da SEFAZ esperando entrada. **Fretes recebidos** fica em destaque quando há frete para confirmar.",
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
+      ]
+    },
+    {
+      "id": "compras-reforma-tributaria-ibs-cbs",
+      "categoria": "compras",
+      "titulo": "Como funcionam os campos de IBS/CBS (Reforma Tributária) nas compras?",
+      "tags": [
+        "reforma tributária",
+        "ibs",
+        "cbs",
+        "imposto seletivo",
+        "reprocessar",
+        "cst ibs cbs"
+      ],
+      "passos": [
+        "Ao importar o XML de uma compra cujo fornecedor já emite na Reforma Tributária, os campos de **IBS**, **CBS** e **Imposto Seletivo** são preenchidos automaticamente na compra e nos itens.",
+        "💡 Para uma compra antiga (importada antes desses campos existirem), abra a compra e clique no botão de reprocessar ao lado do XML — o sistema relê o XML já salvo e preenche os valores, sem mudar estoque ou financeiro.",
+        "✅ Para atualizar várias compras de uma vez, use o botão **Reforma Tributária** na lista de Compras — ele reprocessa todas as compras que têm XML salvo mas ainda não têm esses campos preenchidos."
+      ]
+    },
+    {
+      "id": "fiscal-inicio-cartoes",
+      "categoria": "nfe",
+      "titulo": "Onde encontro cada coisa no Fiscal?",
+      "tags": [
+        "fiscal",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "menu",
+        "Simples",
+        "DAS",
+        "apuração",
+        "notas",
+        "NF-e",
+        "NFS-e",
+        "CT-e",
+        "frete",
+        "NCM",
+        "CFOP",
+        "contador",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Fiscal**. Abre uma tela com um cartão para cada assunto: **Apuração do Simples**, **Revisão dos últimos 5 anos**, **Notas fiscais de produto**, **Notas fiscais de serviço**, **Fretes recebidos (CT-e)**, **Regras de NCM**, **Regras de CFOP** e **Contador** (aparecem só os que a sua empresa usa).",
+        "💡 O cartão **Apuração do Simples** já mostra o valor do DAS do mês passado e o vencimento. **Fretes recebidos** fica em destaque quando tem frete para confirmar.",
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos.",
+        "💡 As notas de produto também ficam em **Vendas**. As abas mostradas são as do caminho por onde você entrou."
+      ]
+    },
+    {
+      "id": "nfe-carta-correcao",
+      "categoria": "nfe",
+      "titulo": "Como faço uma Carta de Correção e mando para o cliente?",
+      "tags": [
+        "carta de correção",
+        "carta de correcao",
+        "cc-e",
+        "cce",
+        "corrigir nota",
+        "nota autorizada",
+        "erro na nota",
+        "dacce",
+        "xml da carta",
+        "enviar carta",
+        "inscrição estadual"
+      ],
+      "passos": [
+        "Na lista de notas fiscais, clique em **Ações** na nota autorizada e escolha **Emitir carta de correção** (ou, no detalhe da nota, **Outras ações** > **Carta de correção**).",
+        "Escreva o que está sendo corrigido (mínimo de 15 caracteres) e clique em **Enviar CC-e**.",
+        "⚠️ A carta não pode mudar valores, impostos, quantidade, o cliente da nota nem a data de emissão. Nesses casos é preciso cancelar e emitir outra nota.",
+        "✅ Quando aparecer **CC-e registrada**, o cliente recebe por e-mail o PDF da nota com a carta no final, mais o XML da carta e o da nota, com cópia para o e-mail da empresa.",
+        "Depois da carta, o **download do DANFE** e o **Enviar por e-mail** da nota já saem com a carta mais recente no final do PDF — não precisa fazer nada diferente. No detalhe da nota, a seção **Cartas de Correção** mostra o histórico e o **XML** de cada carta.",
+        "💡 Se fizer mais de uma carta na mesma nota, a mais recente vale: escreva nela todas as correções, não só a nova.",
+        "💡 Carta que não aparece na lista (feita antes desta função existir)? Use **Consultar status no SEFAZ** no detalhe da nota: o sistema busca a carta na SEFAZ e ela passa a aparecer."
+      ]
+    },
+    {
+      "id": "nfe-corrigir-endereco-cliente-ibge",
+      "categoria": "nfe",
+      "titulo": "A nota foi recusada por falta de endereço, cidade ou Inscrição Estadual do cliente. Como corrijo?",
+      "tags": [
+        "codigo ibge",
+        "ibge",
+        "municipio",
+        "cidade",
+        "endereço",
+        "bairro",
+        "cep",
+        "rejeitada",
+        "recusada",
+        "destinatario",
+        "dados do cliente",
+        "atualizar cadastro",
+        "inscrição estadual",
+        "ie",
+        "produtor rural"
+      ],
+      "passos": [
+        "Abra a nota fiscal que deu o erro (ela fica como rascunho ou **Rejeitada**).",
+        "**Opção 1 — corrigir só na nota:** na seção **Dados do Cliente**, preencha o campo que faltou (por exemplo **CEP**, **Cidade** ou **Bairro**) e clique em **Salvar rascunho**.",
+        "**Opção 2 — corrigir no cadastro do cliente:** abra o cliente em outra aba, edite o endereço, preencha o campo que faltou e salve. Volte na nota e recarregue a página: os campos que estavam vazios na nota são completados sozinhos com o cadastro. Para trocar também o que já estava preenchido, clique em **Atualizar dados do cadastro**, em **Dados do Cliente**.",
+        "✅ Ao transmitir, o sistema também completa sozinho, com o cadastro do cliente, o que ainda estiver vazio na nota (como a Inscrição Estadual).",
+        "💡 A opção 2 é a melhor: o cadastro fica certo e as próximas notas desse cliente já saem corretas.",
+        "💡 O código do município que a nota exige é encontrado pelo próprio sistema a partir do **CEP** e da **Cidade** — você não precisa digitar nenhum código.",
+        "💡 Produtor rural (pessoa física) com Inscrição Estadual: no cadastro do cliente, adicione um **Estabelecimento** com a IE e a UF da fazenda. Ao clicar em **Atualizar dados do cadastro**, a nota passa a sair com essa IE.",
+        "⚠️ Em nota gerada a partir de uma venda, o nome e o CPF/CNPJ do cliente não podem ser trocados na nota — só a Inscrição Estadual, o contato e o endereço.",
+        "✅ Depois de corrigir, transmita a nota de novo."
+      ]
+    },
+    {
+      "id": "contador-envio-automatico",
+      "categoria": "nfe",
+      "titulo": "Como enviar as notas fiscais para o contador automaticamente todo mês?",
+      "tags": [
+        "contador",
+        "contabilidade",
+        "enviar notas para contador",
+        "e-mail mensal",
+        "xml",
+        "danfe",
+        "danfse",
+        "nfe",
+        "nfse"
+      ],
+      "passos": [
+        "Acesse **Fiscal → Contador** no menu (dentro de Vendas ou Serviços, em Configurações).",
+        "Preencha o **nome** e o **e-mail** do seu contador ou escritório de contabilidade.",
+        "Escolha o **dia do mês** em que o envio deve acontecer (por exemplo, dia 5).",
+        "Ative a chave **Envio mensal ativo** e clique em **Salvar Configuração**.",
+        "✅ A partir daí, todo dia configurado o sistema busca sozinho todas as NF-e e NFS-e autorizadas no mês anterior, monta um arquivo .zip com o PDF (DANFE/DANFSe) de cada uma, e envia por e-mail para o contador.",
+        "💡 Use o botão **Enviar agora (teste)** para disparar o envio na hora, sem esperar o dia configurado — útil para conferir se o e-mail está chegando certinho antes de deixar no automático.",
+        "⚠️ Se nenhuma nota fiscal foi emitida no mês, o e-mail ainda é enviado, avisando que não houve notas no período."
+      ]
+    },
+    {
+      "id": "estoque-inicio-cartoes",
+      "categoria": "produtos",
+      "titulo": "Onde encontro cada coisa no Estoque?",
+      "tags": [
+        "estoque",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "inventário",
+        "ajuste",
+        "separação",
+        "lotes",
+        "locais",
+        "promoções",
+        "produção",
+        "ordem de produção",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Estoque**. Abre uma tela com um cartão para cada assunto: **Inventário / Ajuste**, **Produtos**, **Separação de pedidos**, **Controle de lotes**, **Locais de estoque**, **Promoções** e **Ordens de produção** (aparecem só os que a sua empresa usa).",
+        "💡 **Separação de pedidos** fica em destaque quando há venda esperando para separar. **Promoções** e **Ordens de produção** mostram quantas estão ativas ou em aberto.",
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
+      ]
+    },
+    {
       "id": "produtos-novo",
       "categoria": "produtos",
       "titulo": "Como cadastrar um novo produto?",
@@ -531,7 +2061,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "ncm"
       ],
       "passos": [
-        "No menu lateral, clique em **Produtos** e depois em **Novo Produto**.",
+        "No menu, clique em **Produtos** e depois em **Novo Produto**.",
         "Preencha o **Nome** do produto e o **Código Interno** (código usado pela empresa).",
         "Selecione a **Categoria** do produto. Se não existir, cadastre a categoria antes (veja o artigo *Como criar uma categoria*).",
         "Informe o **Preço de Custo** e o **Preço de Venda**.",
@@ -563,6 +2093,34 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
+      "id": "producao-ordem-de-producao",
+      "categoria": "produtos",
+      "titulo": "Como produzir uma peça e dar entrada no estoque (ordem de produção)?",
+      "tags": [
+        "ordem de produção",
+        "OP",
+        "produção",
+        "fabricar",
+        "capota",
+        "sob encomenda",
+        "baixa de insumos",
+        "consumo",
+        "entrada no estoque",
+        "aguardando sinal",
+        "fábrica"
+      ],
+      "passos": [
+        "Vá em **Estoque › Ordens de produção**.",
+        "✅ Venda sob encomenda: quando uma venda deixa um produto fabricado com estoque negativo, a ordem é aberta sozinha, já ligada ao cliente e com a entrega prevista.",
+        "Para produzir para estoque (sem pedido), clique em **Nova ordem**, escolha o produto e a quantidade. A tela mostra o material necessário e o que falta no estoque.",
+        "⚠️ Ordem de venda com sinal ainda não pago aparece como **Aguardando sinal** e não pode ser iniciada — dê baixa no sinal em Contas a Receber para liberar.",
+        "Abra a ordem e clique em **Iniciar produção** quando começar o trabalho.",
+        "Ao terminar, clique em **Concluir**. Confira o **Consumo real** de cada material: se gastou mais (ou menos) que o previsto, corrija — é isso que sai do estoque.",
+        "✅ Ao confirmar, o material sai do estoque e o produto pronto entra. A ordem mostra o custo real por unidade e a diferença entre previsto e consumido.",
+        "💡 Dá para concluir mesmo com material faltando no sistema (o estoque do material fica negativo) — útil quando a compra ainda não foi lançada."
+      ]
+    },
+    {
       "id": "produtos-ficha-tecnica",
       "categoria": "produtos",
       "titulo": "Como cadastrar a ficha técnica de um produto fabricado?",
@@ -582,12 +2140,135 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "No cadastro do produto, escolha o **Formato** \"Ficha Técnica (Manufaturado)\" — use isso no produto acabado que sua empresa fabrica (ex: a capota pronta), não nos materiais que ela compra.",
         "Informe a **Perda de material (%)** na seção Ficha Técnica — o quanto costuma se perder de material no processo de fabricação (recorte, refugo). Ex: 15%.",
+        "Preencha o **Prazo de produção (dias úteis)** — ex: 7. É esse prazo que aparece no orçamento para o produto; o vendedor não consegue mudar.",
         "💡 Cadastre também os materiais usados na fabricação (resina, fibra de vidro, catalisador, etc.) como produtos comuns, com formato **Simples**, cada um com seu **Preço de Custo** preenchido.",
         "Salve o produto manufaturado. Depois de salvo, role até a seção **Insumos (materiais)** e clique em **Adicionar insumo** para informar cada material e a quantidade usada por unidade fabricada.",
-        "Na seção **Mão de obra**, clique em **Adicionar mão de obra** e escolha o tipo de funcionário envolvido (ex: Pintor, Laminador) e quantas horas ele gasta para fabricar uma unidade. Se o tipo ainda não existir, clique em **+ Novo tipo** para cadastrar o cargo e o valor por hora.",
-        "✅ Pronto! O sistema calcula sozinho o custo e o valor de venda do produto acabado, somando o custo dos insumos (já considerando a perda) com o custo da mão de obra.",
+        "💡 Para lançar vários de uma vez, clique em **Bandeja de insumos**: marque os materiais, ajuste a quantidade de cada um e clique em **Adicionar selecionados** (ou arraste para fora da bandeja). Ela mostra só produtos com **Tipo de produto** Matéria Prima — se um insumo não aparecer, corrija o tipo no cadastro dele.",
+        "⚠️ Insumo fica sempre com formato **Simples**. Se um produto já é insumo de alguma ficha, o sistema não deixa mudar o formato dele para **Manufaturado** e mostra em quais produtos (ex: capotas) ele está sendo usado.",
+        "💡 Materiais que servem para várias peças (pincel, rolo, lixa, disco) entram com a fração usada. Ex: se um pincel dura 5 peças, informe **0,2**.",
+        "💡 Se outro modelo usa quase os mesmos materiais, clique em **Copiar de outro modelo** na seção de insumos e depois só ajuste as quantidades.",
+        "Na seção **Mão de obra**, clique em **Adicionar mão de obra** e escolha o profissional (ex: Pintor, Laminador). Se ainda não existir, clique em **+ Novo tipo** e diga se ele recebe **Por peça pronta** (empreitada) ou **Por hora**, e o valor.",
+        "Quem recebe por peça: informe **1** peça por unidade fabricada. Quem recebe por hora: informe quantas horas gasta em cada unidade.",
+        "⚠️ Profissional com salário fixo mensal não entra aqui: cadastre o salário como despesa fixa em **Custos de produção**.",
+        "✅ Pronto! O sistema calcula sozinho o custo e o valor de venda do produto acabado, somando insumos (já com a perda), mão de obra e a parte das despesas fixas.",
+        "⚠️ Em produto com Ficha Técnica os campos **Valor de custo** e **Custo adicional** ficam travados: o custo vem só da ficha. Para mudar o preço, ajuste insumos, perda, mão de obra ou as despesas fixas.",
         "O card **Capacidade de produção e custo** mostra quantas unidades dá para fabricar agora com o estoque atual de cada insumo, e qual insumo está limitando a produção.",
         "⚠️ Se o preço de algum insumo mudar (por exemplo, depois de uma nova compra), clique no ícone de atualizar no card de capacidade para recalcular o custo do produto acabado."
+      ]
+    },
+    {
+      "id": "produtos-custos-producao",
+      "categoria": "produtos",
+      "titulo": "Como colocar aluguel, energia e outras despesas fixas no custo de cada peça fabricada?",
+      "tags": [
+        "despesa fixa",
+        "custo fixo",
+        "rateio",
+        "aluguel",
+        "energia",
+        "agua",
+        "contador",
+        "salario",
+        "producao media",
+        "custo de producao",
+        "capota",
+        "fabrica",
+        "diluir custo"
+      ],
+      "passos": [
+        "No menu **Estoque**, abra **Custos de produção**.",
+        "Clique em **Adicionar despesa** e cadastre cada despesa fixa do mês com o valor mensal: aluguel, energia, água, contador e salários fixos.",
+        "Em **Produção média (unidades/mês)**, informe quantas peças a fábrica faz por mês e clique em **Salvar**.",
+        "⚠️ Use a média real dos últimos 3 meses (total produzido nos 3 meses ÷ 3), não um chute. Se a produção informada for maior que a real, o custo fica menor do que deveria.",
+        "O sistema divide o total das despesas pela produção média e mostra a **Despesa fixa por unidade**. Ex: R$ 3.200 de despesas ÷ 12 peças = R$ 266,67 por peça.",
+        "✅ Esse valor entra sozinho no custo e no preço de venda de todos os produtos com Ficha Técnica, e é recalculado sempre que você muda uma despesa ou a produção média.",
+        "💡 Modelos que dão mais trabalho podem carregar uma parte maior: no cadastro do produto, seção Ficha Técnica, preencha **Peso no rateio das despesas fixas** (1 = parte igual, 1,5 = 50% a mais, 0,8 = 20% a menos).",
+        "💡 Profissional pago por peça (empreitada) não entra aqui: ele fica na seção **Mão de obra** da ficha técnica de cada modelo."
+      ]
+    },
+    {
+      "id": "produtos-mao-de-obra-valor",
+      "categoria": "produtos",
+      "titulo": "Onde cadastro ou mudo o valor do pintor, laminador ou montador?",
+      "tags": [
+        "mão de obra",
+        "mao de obra",
+        "pintor",
+        "laminador",
+        "montador",
+        "ajudante",
+        "empreitada",
+        "valor por peça",
+        "valor hora",
+        "profissional",
+        "alterar valor",
+        "editar",
+        "ficha técnica",
+        "capota"
+      ],
+      "passos": [
+        "No menu **Estoque**, abra **Profissionais**. (Também dá para chegar pelo link **editar valores dos profissionais**, na seção Mão de obra da Ficha Técnica.)",
+        "Para cadastrar um profissional novo, clique em **Novo profissional**, informe o **Nome do cargo/função**, escolha **Por peça pronta** ou **Por hora** e digite o valor.",
+        "Para mudar um valor, clique no lápis (**Editar valor**) na linha do profissional, digite o novo valor e clique no ✓ para salvar.",
+        "✅ O custo e o preço de venda de todas as peças que usam esse profissional na Ficha Técnica são recalculados na hora.",
+        "💡 Para colocar o profissional numa peça, abra o produto, vá na seção **Ficha Técnica › Mão de obra** e clique em **Adicionar mão de obra**."
+      ]
+    },
+    {
+      "id": "produtos-fabricado-margem-frete",
+      "categoria": "produtos",
+      "titulo": "Mudei a margem de lucro ou o frete. O preço da peça fabricada muda sozinho?",
+      "tags": [
+        "margem",
+        "margem de lucro",
+        "frete",
+        "frete padrão",
+        "preço",
+        "valor de venda",
+        "recalcular",
+        "capota",
+        "fabricado",
+        "ficha técnica",
+        "configurações",
+        "não mudou"
+      ],
+      "passos": [
+        "Peças com Ficha Técnica (fabricadas) usam sempre a **Margem de lucro** das **Configurações** da empresa.",
+        "Ao salvar uma nova margem nas Configurações, o sistema recalcula na hora o preço de venda de todas as peças fabricadas.",
+        "O **Frete (%)** da peça fabricada fica no cadastro dela, em **Dados financeiros**. Peça nova começa com 0%, porque o frete dos insumos já entra no custo deles. Preencha só se quiser reservar um valor para a entrega.",
+        "✅ Também recalculam sozinhos: mudar a ficha técnica, o valor de um profissional (Estoque › Profissionais), as despesas fixas, a produção média ou o imposto (Estoque › Custos de produção).",
+        "⚠️ Produtos comprados para revenda guardam a margem e o frete de quando foram cadastrados. Para aplicar a margem nova neles, use o botão **Recalcular preços** na lista de produtos.",
+        "💡 Orçamentos já feitos mantêm o preço da época. Para usar o preço novo, inclua o item de novo no orçamento."
+      ]
+    },
+    {
+      "id": "produtos-imposto-venda",
+      "categoria": "produtos",
+      "titulo": "Como colocar o imposto das notas (DAS) no preço da peça fabricada?",
+      "tags": [
+        "imposto",
+        "DAS",
+        "simples nacional",
+        "alíquota",
+        "aliquota",
+        "imposto sobre venda",
+        "nota fiscal",
+        "preço",
+        "capota",
+        "fábrica",
+        "custo de produção",
+        "tributo"
+      ],
+      "passos": [
+        "No menu **Estoque**, abra **Custos de produção** e vá até o bloco **Imposto sobre a venda**.",
+        "Em **Valor do DAS**, digite o valor da última guia do Simples que você pagou.",
+        "Em **Faturamento do mês**, digite o total das notas emitidas no mês a que essa guia se refere.",
+        "O sistema calcula a **Alíquota** sozinho. Ex.: DAS de R$ 1.800,00 ÷ faturamento de R$ 30.000,00 = 6%.",
+        "💡 Se você já sabe o percentual (o contador informou), deixe os dois valores em branco e digite direto na **Alíquota**.",
+        "Clique em **Salvar**: o preço de venda de todos os produtos com Ficha Técnica é recalculado com o imposto embutido.",
+        "✅ O imposto é calculado sobre o **preço de venda**, não sobre o custo, igual ao DAS sobre o valor da nota. Com 6%, um preço de venda de R$ 1.000,00 passa a R$ 1.063,83, e 6% desse preço (R$ 63,83) pagam o imposto sem diminuir o seu lucro.",
+        "⚠️ A alíquota do Simples muda conforme o faturamento dos últimos 12 meses. Atualize esse bloco sempre que chegar um DAS novo.",
+        "💡 Para tirar o imposto do preço, apague os campos e clique em **Salvar**."
       ]
     },
     {
@@ -605,7 +2286,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "orçamento servico"
       ],
       "passos": [
-        "Acesse **Produtos** no menu lateral.",
+        "Acesse **Produtos** no menu.",
         "Clique em **+ Novo Produto**.",
         "No topo do formulário, clique no botão **🔧 Serviço** para mudar o tipo de cadastro.",
         "Preencha o **Nome do serviço** (ex: Hora trabalhada, Limpeza de bico injetor, Km rodado).",
@@ -619,19 +2300,28 @@ export const AJUDA_CONTENT: AjudaContent = {
     {
       "id": "produtos-categoria",
       "categoria": "produtos",
-      "titulo": "Como criar uma categoria de produto?",
+      "titulo": "Como criar uma categoria de produto ou de serviço?",
       "tags": [
         "categoria",
         "grupo",
         "organizar",
-        "produto"
+        "produto",
+        "serviço",
+        "servico",
+        "excluir categoria",
+        "nome repetido",
+        "duplicada"
       ],
       "passos": [
-        "No menu lateral, clique em **Categorias**.",
+        "No menu, clique em **Categorias**.",
         "Clique em **Nova Categoria**.",
-        "Informe o **Nome** da categoria (ex: Filtros, Correias, Peças de Motor).",
+        "Em **Categoria de**, escolha **Produto** ou **Serviço**.",
+        "Informe o **Nome** da categoria (ex: Filtros, Correias, Mão de obra, Deslocamento).",
         "Clique em **Salvar**.",
-        "✅ A categoria já estará disponível ao cadastrar ou editar um produto."
+        "✅ As categorias de produto aparecem só no cadastro de produtos, e as de serviço só no cadastro de serviços.",
+        "💡 Também dá para criar a categoria direto no cadastro do produto ou serviço, pela opção **Nova categoria** da lista. Ela já nasce do tipo certo.",
+        "⚠️ Não é possível ter duas categorias com o mesmo nome no mesmo tipo. Use a que já existe.",
+        "⚠️ Uma categoria que está sendo usada não pode ser excluída. Troque a categoria desses cadastros antes, ou apenas inative a categoria."
       ]
     },
     {
@@ -646,7 +2336,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "editar"
       ],
       "passos": [
-        "No menu lateral, clique em **Produtos**.",
+        "No menu, clique em **Produtos**.",
         "Encontre o produto desejado (use a barra de pesquisa se necessário).",
         "Clique no produto e depois em **Editar** (ícone de lápis).",
         "Atualize o **Preço de Custo** e/ou o **Preço de Venda** nos campos correspondentes.",
@@ -666,7 +2356,7 @@ export const AJUDA_CONTENT: AjudaContent = {
       ],
       "passos": [
         "Para ajuste pontual de um produto: acesse **Produtos**, encontre o produto, clique em **Editar** e altere o campo **Quantidade Disponível**, depois salve.",
-        "Para ajuste em lote de vários produtos: acesse **Estoque → Inventário** no menu lateral.",
+        "Para ajuste em lote de vários produtos: acesse **Estoque → Inventário / Ajuste** no menu.",
         "Na tela de inventário, localize os produtos e informe a quantidade real contada.",
         "Confirme o ajuste. O sistema registra a diferença como entrada ou saída de estoque.",
         "⚠️ O estoque é descontado automaticamente ao confirmar uma venda e reposto automaticamente ao registrar uma compra ou devolução."
@@ -686,7 +2376,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "endereço"
       ],
       "passos": [
-        "No menu lateral, clique em **Clientes** e depois em **Novo Cliente**.",
+        "No menu, clique em **Clientes** e depois em **Novo Cliente**.",
         "Selecione o tipo: **Pessoa Física** (CPF) ou **Pessoa Jurídica** (CNPJ).",
         "Preencha o nome, CPF ou CNPJ e os dados de contato (telefone, e-mail).",
         "⚠️ O sistema confere os números do CPF e do CNPJ e não deixa salvar um documento inválido. O novo CNPJ com letras (ex: 12.ABC.345/01DE-35) também é aceito.",
@@ -709,7 +2399,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "encontrar"
       ],
       "passos": [
-        "No menu lateral, clique em **Clientes**.",
+        "No menu, clique em **Clientes**.",
         "Use a barra de pesquisa no topo da lista para buscar por nome, CPF, CNPJ ou telefone.",
         "Clique no cliente desejado para ver os detalhes ou editar os dados."
       ]
@@ -748,7 +2438,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "empresa"
       ],
       "passos": [
-        "No menu lateral, clique em **Fornecedores** e depois em **Novo Fornecedor**.",
+        "No menu, clique em **Fornecedores** e depois em **Novo Fornecedor**.",
         "Preencha o nome, CNPJ e dados de contato.",
         "Informe o endereço completo.",
         "Clique em **Salvar**.",
@@ -768,12 +2458,34 @@ export const AJUDA_CONTENT: AjudaContent = {
         "excel"
       ],
       "passos": [
-        "No menu lateral, acesse **Ferramentas → Importar Lista do Fornecedor** (ou **Importar Cotação**).",
+        "No menu, acesse **Ferramentas → Importar Lista do Fornecedor** (ou **Importar Cotação**).",
         "Selecione o fornecedor na lista.",
         "Faça o upload do arquivo enviado pelo fornecedor (Excel ou PDF de alguns fornecedores suportados).",
         "O sistema lê os itens e apresenta uma pré-visualização com os produtos identificados.",
         "Revise os itens e confirme a importação.",
         "✅ Os preços e produtos são atualizados automaticamente no cadastro."
+      ]
+    },
+    {
+      "id": "orcamentos-codigo-exibido",
+      "categoria": "vendas",
+      "titulo": "Como escolher qual código da peça aparece no orçamento do cliente?",
+      "tags": [
+        "código",
+        "código equivalente",
+        "código original",
+        "código interno",
+        "referência",
+        "part number",
+        "orçamento",
+        "trocar código"
+      ],
+      "passos": [
+        "Ao adicionar ou editar um item do orçamento, procure a faixa **Código no Orçamento**.",
+        "Escolha **Código Interno** (o seu código), **Código Original** (o do fabricante) ou **Código Equivalente**.",
+        "O código que vai aparecer para o cliente fica escrito ao lado dos botões.",
+        "💡 A escolha vale para a tela, a impressão, o PDF enviado por e-mail e a venda gerada a partir do orçamento.",
+        "⚠️ Se o botão estiver apagado, o produto não tem esse código no cadastro. Preencha o campo no cadastro do produto e escolha o produto de novo no item."
       ]
     },
     {
@@ -786,12 +2498,18 @@ export const AJUDA_CONTENT: AjudaContent = {
         "novo",
         "cliente",
         "itens",
-        "produtos"
+        "produtos",
+        "serviço",
+        "orçamento de serviço",
+        "orçamento de produto",
+        "misturar"
       ],
       "passos": [
-        "No menu lateral, clique em **Vendas**, depois no botão **Novo** (no alto da lista) e escolha **Orçamento**.",
+        "No menu, clique em **Vendas**, depois no botão **Novo** (no alto da lista) e escolha **Orçamento de produto** ou **Orçamento de serviço**.",
+        "⚠️ Produtos e serviços não ficam no mesmo orçamento: o de produto vira NF-e e o de serviço vira NFS-e. Se o cliente precisa dos dois, faça um orçamento de cada.",
+        "💡 Enquanto o orçamento ainda não tem itens, dá para trocar entre **Produto** e **Serviço** no alto da tela. Depois do primeiro item, o tipo fica fixo.",
         "Selecione o **Cliente**. Se ainda não estiver cadastrado, cadastre-o antes.",
-        "Clique em **Adicionar Item** para incluir os produtos do orçamento.",
+        "Clique em **Adicionar Item** para incluir os itens do orçamento. A busca mostra só produtos ou só serviços, conforme o tipo do orçamento.",
         "Para cada item: selecione o produto, informe a quantidade e confirme o preço.",
         "Aplique **desconto** se necessário (por item ou no total).",
         "Clique em **Salvar Orçamento**.",
@@ -840,7 +2558,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Use **Comodato** para empréstimo de equipamento, **Consignação** para mercadoria que fica com o cliente sem ser vendida ainda, **Demonstração** para levar o produto para o cliente testar, **Bonificação** para brinde/doação sem cobrança, ou **Simples Remessa** para outras saídas sem venda.",
         "Quando o item retornar, registre uma nova venda escolhendo o tipo **Retorno de Comodato**, **Devolução de Consignação**, **Retorno de Demonstração** ou **Devolução de Simples Remessa**, conforme o caso.",
         "⚠️ Essas operações não geram título financeiro (conta a receber) — só a **Venda normal** gera cobrança.",
-        "💡 O CFOP de cada tipo de operação já vem preenchido automaticamente na Nota Fiscal. Para conferir ou ajustar os códigos, acesse **Fiscal → Regras de CFOP por Operação**.",
+        "💡 O CFOP de cada tipo de operação já vem preenchido automaticamente na Nota Fiscal. Para conferir ou ajustar os códigos, acesse **Fiscal → Regras de CFOP**.",
         "✅ O estoque é decrementado normalmente em todos os tipos — só o financeiro muda."
       ]
     },
@@ -859,7 +2577,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "equipamento"
       ],
       "passos": [
-        "No menu lateral, clique em **Vendas** e depois em **Contratos**.",
+        "No menu, clique em **Vendas** e depois em **Contratos**.",
         "Clique em **Novo Contrato**.",
         "Busque e selecione o **Cliente**.",
         "Escolha o **Tipo de Contrato**: Serviço (PMP de equipamento), Fornecimento de Peças, ou Peças + Serviço.",
@@ -938,7 +2656,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "sem orçamento"
       ],
       "passos": [
-        "No menu lateral, clique em **Vendas**, depois no botão **Novo** (no alto da lista) e escolha **Venda**.",
+        "No menu, clique em **Vendas**, depois no botão **Novo** (no alto da lista) e escolha **Venda**.",
         "💡 Se a ideia é só passar preço para o cliente, escolha **Orçamento** — ele pode virar venda depois.",
         "Selecione o cliente.",
         "Adicione os produtos clicando em **Adicionar Item**.",
@@ -983,7 +2701,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nota"
       ],
       "passos": [
-        "No menu lateral, clique em **Compras → Nova Compra**.",
+        "No menu, clique em **Compras → Lançar compra**.",
         "Selecione o **Fornecedor**.",
         "Adicione os itens comprados (produto, quantidade e valor).",
         "Informe o número e a data da nota fiscal de compra.",
@@ -1001,15 +2719,71 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nota",
         "compra",
         "fornecedor",
-        "nfe"
+        "nfe",
+        "vencimento",
+        "duplicata",
+        "conta a pagar"
       ],
       "passos": [
-        "No menu lateral, clique em **Compras**.",
+        "No menu, clique em **Compras**.",
         "Clique em **Importar NF-e (XML)**.",
         "Selecione o arquivo XML da nota fiscal enviado pelo fornecedor.",
         "O sistema lê os dados e exibe os itens da nota para revisão.",
         "Revise e confirme. Os produtos e quantidades são importados automaticamente.",
-        "⚠️ Se algum produto não for encontrado no cadastro, o sistema avisa para você vincular ou cadastrar."
+        "⚠️ Se algum produto não for encontrado no cadastro, o sistema avisa para você vincular ou cadastrar.",
+        "💡 O vencimento da conta a pagar vem das duplicatas da nota. Se a nota não tiver duplicata, a conta vence na **data de emissão** da nota — se o fornecedor deu outro prazo, troque o **Vencimento (1ª parcela)** antes de confirmar."
+      ]
+    },
+    {
+      "id": "compras-xml-varias-marcas",
+      "categoria": "compras",
+      "titulo": "O mesmo código da peça existe em várias marcas. Como escolher a certa na nota de compra?",
+      "tags": [
+        "marca",
+        "multimarca",
+        "várias marcas",
+        "vincular",
+        "produto repetido",
+        "duplicado",
+        "importar nota",
+        "xml",
+        "compra"
+      ],
+      "passos": [
+        "Importe a nota de compra normalmente em **Compras** > **Importar NF-e (XML)**.",
+        "Quando o código da peça está cadastrado em mais de uma marca, o sistema tenta escolher sozinho: pela **última compra do mesmo fornecedor**, pelo **código de barras** da nota, pela **marca escrita na descrição** ou por um **orçamento ou venda recente** com uma das marcas.",
+        "✅ Se conseguir, o item já vem vinculado e mostra o motivo da escolha. Se estiver errada, é só clicar no botão da marca certa logo abaixo.",
+        "⚠️ Se não der para saber, o item aparece como **Escolher a marca…** com um botão para cada marca. Clique na marca que chegou na nota.",
+        "Enquanto houver item sem marca escolhida, o botão **Continuar** fica bloqueado e o sistema avisa quantos faltam.",
+        "💡 A escolha fica guardada: na próxima nota do mesmo fornecedor com o mesmo código, a marca já vem certa.",
+        "💡 Só use **Criar novo produto** quando for mesmo uma marca nova que ainda não está cadastrada."
+      ]
+    },
+    {
+      "id": "financeiro-inicio-cartoes",
+      "categoria": "financeiro",
+      "titulo": "Onde encontro cada coisa no Financeiro?",
+      "tags": [
+        "financeiro",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "menu",
+        "a receber",
+        "a pagar",
+        "boletos",
+        "fluxo de caixa",
+        "DRE",
+        "resultado",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Financeiro**. Abre uma tela com um cartão para cada assunto: **A receber**, **A pagar**, **Todos os títulos**, **Boletos emitidos**, **Crédito de clientes**, **Régua de cobrança**, **Fluxo de caixa** e **Resultado (DRE)**.",
+        "💡 Nos cartões **A receber** e **A pagar** aparece o que já venceu e o que vence hoje. Quando tem algo vencido, o número fica em destaque branco.",
+        "Clique no cartão para abrir o assunto.",
+        "Para voltar aos cartões, clique em **← Financeiro** no alto da tela ou no botão **Financeiro** da faixa de módulos."
       ]
     },
     {
@@ -1025,7 +2799,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pagamento"
       ],
       "passos": [
-        "No menu lateral, clique em **Financeiro → Contas a Receber**.",
+        "No menu, clique em **Financeiro → A receber**.",
         "Você verá a lista de todos os títulos em aberto, organizados por data de vencimento.",
         "Títulos vencidos aparecem destacados em vermelho.",
         "Use os filtros para buscar por cliente, período ou status (em aberto, recebido, vencido)."
@@ -1043,7 +2817,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "recebimento"
       ],
       "passos": [
-        "Acesse **Financeiro → Contas a Receber**.",
+        "Acesse **Financeiro → A receber**.",
         "Encontre o título do cliente.",
         "Clique em **Quitar** (ou no ícone de check).",
         "Confirme a data e o valor recebido.",
@@ -1062,10 +2836,66 @@ export const AJUDA_CONTENT: AjudaContent = {
         "vencimento"
       ],
       "passos": [
-        "No menu lateral, clique em **Financeiro → Contas a Pagar**.",
+        "No menu, clique em **Financeiro → A pagar**.",
         "Você verá todos os títulos de pagamento pendentes.",
         "Títulos vencidos aparecem em destaque.",
         "Use os filtros para buscar por fornecedor, data ou status."
+      ]
+    },
+    {
+      "id": "financeiro-filtrar-abertos-pagos",
+      "categoria": "financeiro",
+      "titulo": "Como ver só as contas em aberto ou só as pagas?",
+      "tags": [
+        "filtro",
+        "em aberto",
+        "pagos",
+        "pagas",
+        "recebidos",
+        "quitados",
+        "baixados",
+        "pendentes",
+        "situação",
+        "receber",
+        "pagar"
+      ],
+      "passos": [
+        "Abra **Financeiro → A receber** ou **Contas a Pagar**.",
+        "Escolha o mês (ou o período) no seletor de datas.",
+        "Ao lado das abas **Todos / Receber / Pagar**, clique em **Em aberto** para ver só o que ainda falta pagar ou receber.",
+        "Clique em **Pagos** (na aba Receber aparece **Recebidos**) para ver só o que já foi baixado no período.",
+        "💡 Um título com parcelas pagas e parcelas em aberto no mesmo período aparece nos dois filtros.",
+        "💡 O botão **PDF** gera o relatório já com o filtro escolhido.",
+        "✅ O filtro fica guardado: ao voltar para a tela, ele continua do jeito que você deixou."
+      ]
+    },
+    {
+      "id": "financeiro-lancamento-parcelado",
+      "categoria": "financeiro",
+      "titulo": "Como lançar uma despesa ou receita parcelada?",
+      "tags": [
+        "parcelas",
+        "parcelado",
+        "parcelar",
+        "despesa",
+        "receita",
+        "lançar",
+        "cartão",
+        "prestação",
+        "vezes",
+        "mensal",
+        "carnê"
+      ],
+      "passos": [
+        "Em **Financeiro**, clique em **Lançar Despesa** (ou **Lançar Receita**).",
+        "Preencha a descrição, o **Valor** e a categoria.",
+        "Em **Parcelas**, escolha em quantas vezes (de À vista até 48x).",
+        "Informe o **Vencimento da 1ª parcela** e o **Intervalo**: todo mês no mesmo dia, a cada 30, 28 ou 15 dias, ou toda semana.",
+        "Escolha se o valor digitado é **o total** (o sistema divide entre as parcelas) ou **o valor de cada parcela**.",
+        "Confira a lista de parcelas que aparece logo abaixo, com datas e valores, e clique em **Salvar Lançamento**.",
+        "💡 Se a divisão não der exata, o centavo que sobra vai para a 1ª parcela.",
+        "💡 Vencimento no dia 31 cai no último dia dos meses mais curtos (ex.: 28 de fevereiro).",
+        "✅ Cada parcela aparece no mês do seu vencimento e pode ser baixada separadamente."
       ]
     },
     {
@@ -1080,7 +2910,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "fornecedor"
       ],
       "passos": [
-        "Acesse **Financeiro → Contas a Pagar**.",
+        "Acesse **Financeiro → A pagar**.",
         "Encontre o título do fornecedor.",
         "Clique em **Quitar**.",
         "Confirme a data e o valor pago.",
@@ -1109,8 +2939,68 @@ export const AJUDA_CONTENT: AjudaContent = {
         "**Vendedor**: se uma venda a prazo for bloqueada por falta de limite, use o botão **Solicitar aumento** na mesma aba Crédito, informando o valor desejado e a justificativa.",
         "O Financeiro responde a solicitação: pode **Aprovar** (já atualiza o limite do cliente), **Negar**, ou **Pedir documentos** — nesse caso ele marca numa lista quais documentos faltam (varia conforme o cliente é pessoa física ou jurídica).",
         "💡 Quando o Financeiro pede documentos, o vendedor pode baixar um **PDF pronto** com a lista explicada, pra enviar direto ao cliente por e-mail ou WhatsApp — o botão \"Baixar PDF pra enviar ao cliente\" aparece na resposta.",
-        "O vendedor acompanha todos os pedidos que já fez, com a resposta do Financeiro, em **Vendas → Minhas Solicitações de Crédito** — sem precisar reabrir cliente por cliente.",
+        "O vendedor acompanha todos os pedidos que já fez, com a resposta do Financeiro, em **Vendas → Solicitações de crédito** — sem precisar reabrir cliente por cliente.",
         "✅ Status e limite aprovado ficam visíveis para qualquer um com acesso ao cliente; só o processo de aprovação em si (e os documentos anexados) fica restrito ao Admin/Financeiro."
+      ]
+    },
+    {
+      "id": "financeiro-ligar-receber-pagar",
+      "categoria": "financeiro",
+      "titulo": "Como ligar contas a pagar a uma venda para saber quanto sobrou?",
+      "tags": [
+        "ligar",
+        "vincular",
+        "vínculo",
+        "amarrar",
+        "custo",
+        "lucro",
+        "lucratividade",
+        "margem",
+        "sobra",
+        "resultado",
+        "negócio",
+        "frete",
+        "compra para venda",
+        "parcela",
+        "receber",
+        "pagar"
+      ],
+      "passos": [
+        "Exemplo: você comprou na Tratortem R$ 10.000 em 3x, pagou R$ 300 de frete e vendeu para a JBJ por R$ 20.000 em 3x. Ligando as contas, o sistema mostra quanto sobrou dessa venda.",
+        "✅ **Ligação automática:** quando você marca as vendas em **Vendas atendidas por esta compra** (na compra ou no CT-e do frete dela), a conta a pagar da compra e a do frete são ligadas sozinhas às contas a receber dessas vendas, divididas pelo valor de cada venda. Você não precisa fazer nada no Financeiro.",
+        "✅ **Devolução de compra:** quando você emite a NF-e de devolução de uma compra, o sistema desconta o valor devolvido do custo dessa compra nas vendas ligadas (aparece como \"devolução NF-e ...\" ao lado da compra). Os fretes continuam contando, porque foram pagos.",
+        "No **Financeiro**, abra a conta a receber da venda (clique na linha para ver as parcelas).",
+        "Para ligar a conta inteira, clique em **Ligar contas a pagar** e marque uma ou mais contas a pagar (compra, frete...). Todas as parcelas a receber ficam ligadas a todas as parcelas a pagar, com qualquer número de parcelas — o sistema divide os valores sozinho.",
+        "💡 Quando a compra ou o frete já tem a venda marcada (em **Vendas atendidas** da compra ou do CT-e), a ligação é feita sozinha — não precisa fazer nada aqui.",
+        "Para ligar uma conta avulsa (como o frete), clique em **Ações** na parcela a receber e escolha **Vincular conta a pagar**. Marque uma ou mais contas e clique em **Ligar**.",
+        "A parcela mostra as contas ligadas, e o quadro **Resultado do negócio** mostra receita, custos ligados e sobra. O aviso **paga antes de receber** aparece quando a conta a pagar vence antes do recebimento.",
+        "⚠️ A ligação serve só para calcular o lucro: ela **não** dá baixa nem abate uma conta na outra. Cada parcela continua sendo paga e recebida separadamente.",
+        "💡 Na ligação feita à mão, cada parcela a pagar só pode ser ligada a uma venda, para o custo não contar em dobro. Para trocar, clique no ícone de desfazer ligação ao lado dela e ligue de novo. A ligação à mão continua valendo para o que não tem venda marcada na compra.",
+        "✅ Em **Relatórios → Resultado por negócio** você vê o lucro de cada venda com contas ligadas. Em **Relação de contas a receber / pagar**, a coluna **Ligada a** e o filtro **Com ligação / Sem ligação** mostram as ligações. Nos dois relatórios, o botão **Baixar PDF** gera o PDF com os mesmos filtros da tela."
+      ]
+    },
+    {
+      "id": "financeiro-estornar-baixa",
+      "categoria": "financeiro",
+      "titulo": "Dei baixa na parcela errada. Como desfaço o recebimento?",
+      "tags": [
+        "estornar baixa",
+        "desfazer baixa",
+        "desfazer recebimento",
+        "baixa errada",
+        "parcela errada",
+        "voltar parcela",
+        "reabrir parcela",
+        "recebimento errado",
+        "pagamento errado"
+      ],
+      "passos": [
+        "Abra **Financeiro** e clique na linha do título para ver as parcelas.",
+        "Na parcela que foi baixada por engano, abra o menu **Ações** e escolha **Estornar baixa**.",
+        "⚠️ Informe o **motivo** (mínimo 10 caracteres). Fica gravado quem estornou, quando, o valor e a data do pagamento desfeito.",
+        "✅ A parcela volta a ficar **em aberto**, com o valor original, e o painel do Dashboard já mostra o valor certo ao recarregar a página.",
+        "💡 Depois é só usar **Informar recebimento** na parcela certa.",
+        "⚠️ Parcelas pagas com **crédito do cliente**, abatidas por **devolução de compra** ou pagas por **boleto no banco** não podem ser estornadas por aqui — fale com o suporte."
       ]
     },
     {
@@ -1155,8 +3045,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Na tela da Venda gerada, clique em **Emitir NFS-e**. O sistema cria um rascunho pré-preenchido com os dados da empresa (prestador), do cliente (tomador), o valor da venda e a descrição baseada na OS.",
         "💡 Revise os campos: **Código de Tributação Nacional**, **Alíquota ISS**, **Valor do Serviço** e **Descrição do Serviço**. Edite se necessário e clique em **Salvar**.",
         "💡 Casos especiais (isenção, imunidade, cooperativa, sociedade de profissionais, suspensão judicial do ISS) têm campos próprios em **Tributação ISS**: **Exigibilidade do ISSQN** e **Regime Especial de Tributação**. Deixe no padrão (Exigível / Nenhum) se o serviço for uma prestação comum.",
-        "⚠️ Os campos **Local de Prestação** e **Município Incidência ISSQN** vêm pré-preenchidos com a cidade do Local do Atendimento da OS, mas a regra de qual prefeitura recebe o ISS varia por tipo de serviço e por prefeitura (algumas cidades não abrem mão do imposto mesmo quando o serviço foi prestado em outro município). Confirme com seu contador antes de assinar a DPS.",
-        "💡 Se o **Código IBGE** do município não vier preenchido, digite o nome da cidade, selecione a UF ao lado e clique em **Buscar** — o sistema procura o código automaticamente.",
+        "⚠️ O campo **Local de Prestação** vem com a cidade do Local do Atendimento da OS. O **Município Incidência ISSQN** também, a não ser que a empresa esteja configurada com ISS **Sempre a cidade da empresa** (veja abaixo). A regra de qual prefeitura recebe o ISS varia por tipo de serviço e por prefeitura — confirme com seu contador.",
+        "💡 Se a sua prefeitura não aceita ISS de outra cidade (ex.: Goiânia), vá em **Configuração da Empresa**, editar, e em **Município de incidência do ISS** escolha **Sempre a cidade da empresa**. Toda NFS-e nova já sai com o ISS na cidade da empresa, e o local da prestação continua o real.",
+        "✅ Depois de autorizada, a nota mostra no **Município Incidência ISSQN** a cidade que a Receita gravou de fato.",
+        "💡 No local da prestação e no município do ISS basta digitar o nome da cidade e escolher a UF — o sistema descobre o código do município sozinho.",
         "Na tela de detalhes da NFS-e, clique em **Assinar DPS** para gerar e assinar digitalmente o Documento Provisório de Serviço.",
         "Com o status **DPS assinada**, clique em **Enviar ao SEFIN** para transmitir ao portal nacional de NFS-e.",
         "⚠️ O envio eletrônico exige certificado digital A1 configurado na empresa e que o município seja aderente ao Padrão Nacional NFS-e (nfse.gov.br).",
@@ -1182,11 +3074,36 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Use essa opção quando o serviço já foi todo controlado fora do sistema (ex: histórico digitado em planilha) e você não quer redigitar tudo como Ordem de Serviço só para poder faturar.",
         "Acesse **Serviços → Notas fiscais de serviço** e clique em **Nova** e escolha **NFS-e Avulsa**.",
-        "Busque e selecione o **cliente** (tomador do serviço), descreva o **serviço prestado** e informe o **valor**. A **competência** é opcional — se deixar em branco, usa o mês atual.",
+        "Busque e selecione o **cliente** (tomador do serviço), descreva o **serviço prestado** e informe o **valor**. Em **Competência (data do serviço)**, informe o dia em que o serviço foi feito — já vem com a data de hoje e não pode ser uma data futura.",
         "Clique em **Criar rascunho**. O sistema já preenche automaticamente os dados do prestador (sua empresa) e do tomador (cliente selecionado) com base no cadastro dele.",
         "💡 Revise os mesmos campos de qualquer NFS-e antes de emitir: **Alíquota ISS**, **Código de Tributação Nacional**, **Local de Prestação** e **Município Incidência ISSQN** — eles vêm com o padrão configurado na empresa, mas confirme com seu contador se esse serviço específico precisa de algo diferente.",
         "Depois de revisar, clique em **Assinar DPS** e depois **Enviar ao SEFIN**, igual ao fluxo normal de NFS-e.",
         "⚠️ Essa nota não gera Venda nem título financeiro automaticamente (diferente do fluxo por OS) — se o cliente ainda não pagou, lance o título manualmente em **Financeiro**."
+      ]
+    },
+    {
+      "id": "nfse-iss-retido-automatico",
+      "categoria": "nfse",
+      "titulo": "Por que a nota de serviço já veio com ISS retido pelo tomador?",
+      "tags": [
+        "iss retido",
+        "retenção de iss",
+        "retém iss na fonte",
+        "substituto tributário",
+        "responsável tributário",
+        "tomador retém",
+        "construtora",
+        "órgão público",
+        "valor líquido"
+      ],
+      "passos": [
+        "No cadastro do cliente (pessoa jurídica), marque **Retém ISS na fonte**. A partir daí, toda nota de serviço para ele — avulsa, pela OS ou pela Venda — já vem com **ISS retido pelo tomador** marcado.",
+        "💡 Use para clientes que a lei da sua cidade obriga a reter o ISS, como construtoras e órgãos públicos. Na dúvida, confira com a prefeitura ou o contador.",
+        "O sistema também consulta a lista da prefeitura no Ambiente Nacional da NFS-e. Se o cliente aparecer nela, a nota já vem marcada e o cadastro dele passa a ficar marcado sozinho.",
+        "⚠️ Goiânia ainda não publica essa lista no Ambiente Nacional — por isso, em Goiânia, marque **Retém ISS na fonte** no cadastro do cliente.",
+        "Com o ISS retido, o cliente paga o **valor líquido** (valor do serviço menos o ISS). A conta a receber da nota — ou da venda de origem — é ajustada para esse valor quando a nota é autorizada.",
+        "💡 O campo continua editável: se uma nota específica não deve ter retenção, desmarque **ISS retido pelo tomador** antes de emitir.",
+        "⚠️ Se a consulta à prefeitura não responder, nada é marcado sozinho — confira e marque à mão quando o cliente reter o ISS."
       ]
     },
     {
@@ -1214,6 +3131,34 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
+      "id": "nfse-aliquota-iss-faturamento",
+      "categoria": "nfse",
+      "titulo": "A alíquota do ISS da nota muda sozinha conforme o faturamento?",
+      "tags": [
+        "aliquota iss",
+        "alíquota",
+        "iss",
+        "simples nacional",
+        "faixa",
+        "rbt12",
+        "faturamento",
+        "mes anterior",
+        "percentual iss",
+        "retenção",
+        "nfse",
+        "nota de serviço",
+        "recalcular"
+      ],
+      "passos": [
+        "Sim, para empresas do **Simples Nacional**. Todo dia 1º o sistema recalcula a **Alíquota ISS padrão** da empresa pelo faturamento (regra do mês anterior, LC 123, art. 21, § 4º) e todas as notas do mês já nascem com ela.",
+        "Em **Configurações › Minha Empresa** aparece a conta da última atualização: faturamento do período → faixa → ISS. O botão **Recalcular agora** refaz a conta na hora.",
+        "Nota com competência de outro mês (ex.: serviço de outubro faturado em novembro) usa a alíquota daquele mês, não a do mês atual.",
+        "O faturamento de cada mês vem das notas emitidas no sistema (sem canceladas e substituídas). Se você informou o valor de algum mês em **Fiscal → Apuração do Simples → Receitas anteriores**, vale o valor informado.",
+        "⚠️ Se faltar o faturamento de meses antes de você começar a usar o sistema, a alíquota não é trocada e aparece um aviso. Informe esses meses em **Receitas anteriores** (ou importe o extrato do PGDAS-D) e clique em **Recalcular agora**.",
+        "💡 Você pode digitar outra alíquota na configuração ou na nota, se o contador orientar. O valor digitado na configuração vale até o próximo dia 1º."
+      ]
+    },
+    {
       "id": "nfse-configurar",
       "categoria": "nfse",
       "titulo": "Como configurar os dados da empresa para emitir NFS-e?",
@@ -1238,7 +3183,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "certificado"
       ],
       "passos": [
-        "Acesse **Configurações → Empresa** e localize a seção **NFS-e (Nota Fiscal de Serviço)**.",
+        "Acesse **Configurações › Minha Empresa** e localize a seção **NFS-e (Nota Fiscal de Serviço)**.",
         "Preencha a **Inscrição Municipal** da empresa junto à prefeitura.",
         "Informe o **Código de Tributação Nacional padrão** (ex: 14.01.01 para manutenção/revisão; 01.05.01 para licenciamento de software).",
         "Informe o **Código Tributação Municipal padrão**: é o código da prefeitura que corresponde ao código nacional, tirado da tabela de correlação do portal da prefeitura (em Goiânia: ISS.net → Downloads). Ex.: 01.05.01 em Goiânia = **105**.",
@@ -1275,7 +3220,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Na nota de serviço existe a pergunta **Preencher as informações IBS/CBS?** — a mesma do emissor nacional do governo.",
         "Com **Não**, a nota sai sem nenhuma informação de IBS/CBS. Para empresas do Simples Nacional e MEI isso é permitido até 01/01/2027.",
         "Com **Sim**, a nota leva os códigos de IBS/CBS (Indicador da Operação, CST e Classificação). Os valores são calculados pelo governo — você só escolhe os códigos.",
-        "💡 Para não ter que escolher em toda nota, defina a resposta padrão em **Configurações → Empresa**, seção NFS-e, campo **Preencher IBS/CBS na NFS-e?**.",
+        "💡 Para não ter que escolher em toda nota, defina a resposta padrão em **Configurações › Minha Empresa**, seção NFS-e, campo **Preencher IBS/CBS na NFS-e?**.",
         "⚠️ Com **Sim**, os códigos precisam combinar com o serviço — senão a prefeitura recusa dizendo que os códigos \"precisam estar correlacionados\". Na dúvida, confirme com o seu contador.",
         "💡 Com **Não**, só o IBS/CBS sai da nota: o **ISS**, o **NBS** e o **percentual aproximado dos tributos** continuam sendo informados normalmente.",
         "O campo **NBS (Nomenclatura Brasileira de Serviços)** é **obrigatório** em toda nota, com **Sim** ou com **Não** no IBS/CBS. Use a busca no campo para encontrar o código certo entre as mais de 800 opções, digitando parte da descrição do serviço.",
@@ -1301,13 +3246,13 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nbs"
       ],
       "passos": [
-        "Abra a nota em **Serviços → Notas**. Nota recusada fica com status **Rejeitada**, e o motivo dado pela prefeitura aparece em vermelho no topo da tela.",
+        "Abra a nota em **Serviços → Notas fiscais de serviço**. Nota recusada fica com status **Rejeitada**, e o motivo dado pela prefeitura aparece em vermelho no topo da tela.",
         "Clique em **Editar**, corrija o que o motivo indica e clique em **Salvar NFS-e**. Depois clique em **Assinar DPS** e **Enviar ao SEFIN** de novo.",
         "**\"Código de tributação não existe ou não é administrado pelo município\"**: o **Código Tributação Municipal** está errado. Ele vem da tabela de correlação da prefeitura e não é o código nacional com outros números (ex.: 01.05.01 em Goiânia = 105).",
-        "**\"Para ME/EPP é preciso informar o valor ou percentual dos tributos\"**: falta o **% Tot. Tributos SN**. Preencha na nota e também em **Configurações → Empresa** para as próximas.",
+        "**\"Para ME/EPP é preciso informar o valor ou percentual dos tributos\"**: falta o **% Tot. Tributos SN**. Preencha na nota e também em **Configurações › Minha Empresa** para as próximas.",
         "**\"Códigos precisam estar correlacionados\"**: o **Indicador da Operação** do IBS/CBS não combina com o serviço e o NBS. Peça o código certo ao contador ou, se a empresa é do Simples, marque **Não** em **Preencher as informações IBS/CBS?**.",
-        "**\"Situação perante o Simples Nacional não confere\"**: o regime tributário da empresa em **Configurações → Empresa** está diferente do cadastro na Receita. Confira com o contador.",
-        "**\"Série da DPS inválida\"**: a prefeitura só aceita algumas séries. Confirme com a prefeitura ou com o contador qual série usar e ajuste em **Configurações → Empresa**.",
+        "**\"Situação perante o Simples Nacional não confere\"**: o regime tributário da empresa em **Configurações › Minha Empresa** está diferente do cadastro na Receita. Confira com o contador.",
+        "**\"Série da DPS inválida\"**: a prefeitura só aceita algumas séries. Confirme com a prefeitura ou com o contador qual série usar e ajuste em **Configurações › Minha Empresa**.",
         "⚠️ Antes de enviar, o próprio sistema já avisa quando falta o **NBS**, o **percentual dos tributos** do Simples ou a **Situação Tributária do PIS/COFINS** com valores retidos — assim a nota nem chega a ser recusada.",
         "✅ Depois de corrigir a configuração da empresa, as próximas notas já saem certas."
       ]
@@ -1327,7 +3272,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "opções"
       ],
       "passos": [
-        "Em **Serviços → Notas**, use as setas do mês para escolher o período e a pesquisa para achar a nota pelo cliente, pelo número ou pela OS.",
+        "Em **Serviços → Notas fiscais de serviço**, use as setas do mês para escolher o período e a pesquisa para achar a nota pelo cliente, pelo número ou pela OS.",
         "💡 A coluna **Nº NFS-e** mostra o número real da nota dado pela prefeitura. A coluna **Origem** diz se a nota veio de uma OS ou se é **Avulsa**. Nota que ainda não foi autorizada aparece como **rascunho** em qualquer mês.",
         "Clique em **Opções** na linha da nota.",
         "**Visualizar PDF** abre o DANFSe (o documento da nota) numa aba nova, pronto para imprimir.",
@@ -1353,13 +3298,14 @@ export const AJUDA_CONTENT: AjudaContent = {
         "estornar nota de serviço"
       ],
       "passos": [
-        "Abra a NFS-e em **Serviços → Notas** e clique nela para ver os detalhes — ou, na listagem, clique em **Opções** na linha da nota e escolha **Cancelar no SEFIN** (abre a nota já com o formulário de cancelamento).",
+        "Abra a NFS-e em **Serviços → Notas fiscais de serviço** e clique nela para ver os detalhes — ou, na listagem, clique em **Opções** na linha da nota e escolha **Cancelar no SEFIN** (abre a nota já com o formulário de cancelamento).",
         "**Excluir** (nota que nunca foi autorizada: rascunho, DPS assinada ainda não enviada, rejeitada, ou cancelada só no sistema): no menu **Opções** da listagem ou no detalhe, clique em **Excluir**. A NFS-e é removida e a OS/Venda de origem fica livre para gerar uma nova.",
         "**Cancelar** (nota já autorizada): clique em **Cancelar no SEFIN**, escolha o **Motivo do cancelamento** (Erro na emissão, Serviço não prestado ou Outros) e escreva a justificativa.",
         "⚠️ Para nota autorizada, a justificativa precisa ter no mínimo **15 caracteres** — o contador da linha mostra quanto falta.",
         "💡 Cancele no **mesmo mês da competência** sempre que possível: assim a nota não entra na apuração do ISS e não gera imposto. Cancelamento fora do prazo da prefeitura pode não ser aceito pelo webservice.",
         "⚠️ Nota autorizada nunca pode ser excluída, só cancelada — ela já existe na prefeitura.",
-        "✅ Depois de cancelada, a NFS-e fica com status **Cancelada** e deixa de valer; a OS/Venda pode receber uma nova emissão."
+        "✅ Depois de cancelada, a NFS-e fica com status **Cancelada** e deixa de valer; a OS/Venda pode receber uma nova emissão.",
+        "✅ O cliente recebe automaticamente um e-mail avisando do cancelamento, com o motivo e o PDF da nota marcado como CANCELADA (vai para os e-mails cadastrados no cliente, com cópia para o e-mail da empresa)."
       ]
     },
     {
@@ -1419,7 +3365,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "retorno de conserto"
       ],
       "passos": [
-        "Acesse **Notas Fiscais** no menu lateral e clique em **Nova NF-e**.",
+        "Acesse **Notas Fiscais** no menu e clique em **Nova NF-e**.",
         "Na seção **Em branco**, escolha **Remessa para conserto**.",
         "Preencha o destinatário (oficina, fabricante ou assistência técnica) e os itens que serão enviados.",
         "Confira se o **CFOP** dos itens está como **5915** (dentro do estado) ou **6915** (para outro estado) — o sistema já sugere essas opções no campo CFOP.",
@@ -1438,7 +3384,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cancelamento"
       ],
       "passos": [
-        "Acesse **Notas Fiscais** no menu lateral.",
+        "Acesse **Notas Fiscais** no menu.",
         "Encontre a nota e clique nela para abrir os detalhes.",
         "No menu **Ações**, selecione **Cancelar NF-e**.",
         "Informe a justificativa do cancelamento (mínimo 15 caracteres).",
@@ -1457,7 +3403,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "erro",
         "sefaz",
         "nota",
-        "motivo"
+        "motivo",
+        "schema",
+        "225",
+        "falha no schema",
+        "caracteres",
+        "endereço grande"
       ],
       "passos": [
         "Quando uma nota é rejeitada, o motivo aparece em **destaque vermelho** na tela de emissão.",
@@ -1468,6 +3419,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "  - Nota com data de vencimento ausente em pagamento a prazo → informe a data de vencimento.",
         "  - CFOP incorreto para o tipo de operação → verifique o CFOP na seção de itens.",
         "  - Erro nos impostos (ICMS, PIS, COFINS) → verifique as regras de NCM em Configurações.",
+        "  - \"Falha no schema\" → o sistema mostra logo depois qual campo está fora do padrão (ex.: **Logradouro** do cliente com mais de 60 letras, **Bairro** vazio, **CEP** incompleto). Corrija no cadastro e na nota.",
+        "💡 Endereço de fazenda: use o **Logradouro** só para o nome da fazenda e a estrada (ex.: Fazenda Bela Vista - Vicinal 3 km 45), **S/N** no número e **Zona Rural** no bairro.",
         "Após corrigir, clique em **Transmitir ao SEFAZ** novamente.",
         "💡 A nota pode ser transmitida quantas vezes forem necessárias enquanto estiver rejeitada."
       ]
@@ -1527,16 +3480,24 @@ export const AJUDA_CONTENT: AjudaContent = {
         "estoque",
         "CFOP 6202",
         "CFOP 5202",
-        "nota externa"
+        "nota externa",
+        "abater conta a pagar",
+        "abatimento",
+        "desconto do fornecedor"
       ],
       "passos": [
         "**Se a nota de compra está no sistema:** abra a **Compra** correspondente (menu Compras) e clique em **Gerar devolução**.",
+        "💡 Também dá para começar por **Notas Fiscais → Nova → NF-e de Devolução de Compra**: busque o fornecedor, o número ou a chave e clique em **Devolver** na compra.",
+        "✅ O **ICMS**, o **IPI** e o **CFOP** de cada item já vêm preenchidos com os valores da nota do fornecedor, proporcionais à quantidade que você devolver. Se a compra ainda estiver pendente em Compras, confirme a entrada antes.",
         "**Se a compra foi feita fora do sistema** (outro ERP, ou antes da migração): vá em **Notas Fiscais → Nova → NF-e de Devolução de Compra (nota externa)** e informe o fornecedor, a chave da nota de compra referenciada e os itens com os valores de imposto.",
         "Confira os **itens e as quantidades** que estão voltando para o fornecedor.",
         "⚠️ Deixe o campo **CFOP em branco** quando não tiver certeza — o sistema escolhe sozinho pelo estado do fornecedor: **5202** (dentro de GO) ou **6202** (outro estado). Preencher um CFOP errado (ex: 5102) faz a SEFAZ rejeitar.",
         "A forma de pagamento fica automaticamente como **Sem Pagamento** — é o correto para devolução.",
         "Gere o XML, assine e transmita à SEFAZ, igual a qualquer NF-e.",
         "✅ Quando a nota é autorizada, o sistema **dá baixa automática no estoque** dos itens devolvidos — não precisa mais fazer ajuste manual.",
+        "✅ Ao autorizar, o valor devolvido **sai sozinho da conta a pagar** da compra: o sistema abate na parcela em aberto mais próxima (aparece \"−R$ … devolução\" na parcela). Se a devolução cobrir tudo que faltava pagar, a parcela fica quitada como **Devolução de compra**.",
+        "💡 O sistema reconhece a devolução por qualquer um destes sinais: finalidade **Devolução**, natureza da operação com a palavra **devolução** ou CFOP de devolução (**5202**, **6202**, **5411**, **6411**...). A compra devolvida é a da nota referenciada.",
+        "💡 Se a compra já estava paga, o valor devolvido fica como crédito com o fornecedor e só desconta o custo no **Resultado do negócio** das vendas ligadas a essa compra.",
         "💡 **Troca de garantia:** quando o cliente manda uma peça com defeito por Simples Remessa, registre essa remessa como uma **Compra** (com o cliente no lugar do fornecedor). Depois use **Gerar devolução** nessa Compra para emitir a saída da peça nova de volta ao cliente — isso fecha o ciclo e acerta o estoque das duas pontas."
       ]
     },
@@ -1613,7 +3574,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "tributação"
       ],
       "passos": [
-        "No menu superior direito, acesse **Configurações → Regras de NCM**.",
+        "Abra **Fiscal** e clique no cartão **Regras de NCM**. Também dá para abrir pelo menu da sua foto, no canto superior direito.",
         "Clique em **Nova Regra**.",
         "Informe o **NCM** (código de 8 dígitos da mercadoria).",
         "Informe a **UF de Origem** e **UF de Destino** (ou deixe em branco para aplicar a todos os estados).",
@@ -1634,7 +3595,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "correção"
       ],
       "passos": [
-        "Acesse **Minha Empresa** pelo menu superior direito.",
+        "Abra **Configurações** › **Minha Empresa**.",
         "Localize o campo **Próximo Número da NF-e** na seção Configurações Fiscais.",
         "Corrija o número para o valor correto (o próximo número a ser emitido).",
         "Salve as alterações.",
@@ -1656,12 +3617,36 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nf-e"
       ],
       "passos": [
-        "A tag **<rastro>** na NF-e é exigida pela ANVISA para produtos que requerem rastreabilidade de lote (ex: materiais odontológicos e médicos).",
-        "O preenchimento é automático: quando o pedido passa pelo fluxo de **Separação** (**Estoque → Separação de Pedidos**) e um lote é atribuído a cada item, a NF-e gerada incluirá automaticamente o lote.",
-        "Para que o **<rastro>** seja gerado corretamente, o lote precisa ter **Data de Fabricação** e **Data de Validade** preenchidas em **Estoque → Controle de Lotes**.",
-        "⚠️ Se o lote não tiver data de fabricação, a validação pré-transmissão bloqueará o envio com uma mensagem clara indicando qual item/lote está com dado faltante.",
-        "Na tela **Detalhe da NF-e**, a coluna **Lote** mostra o número do lote atribuído a cada item da nota.",
-        "💡 Para adicionar a data de fabricação a um lote existente: acesse **Estoque → Controle de Lotes**, selecione o produto, clique no ícone de editar ao lado do lote e preencha o campo **Data de Fabricação**."
+        "Produtos com rastreabilidade de lote (materiais odontológicos e médicos) levam na NF-e o lote, a quantidade de cada lote, a data de fabricação e a validade.",
+        "O preenchimento é automático: os lotes escolhidos na **Separação de Pedidos** vão para a NF-e gerada da venda. Se o item saiu de dois lotes, a nota leva os dois.",
+        "Para isso, o lote precisa ter **Data de Fabricação** e **Data de Validade** em **Estoque → Controle de Lotes**.",
+        "⚠️ Se faltar a data de fabricação ou de validade, a conferência antes do envio bloqueia a nota e mostra qual item e qual lote precisam de correção.",
+        "Na tela **Detalhe da NF-e**, a coluna **Lote** mostra o lote de cada item da nota.",
+        "💡 Para corrigir um lote: **Estoque → Controle de Lotes**, clique em editar ao lado do lote e preencha a data que falta."
+      ]
+    },
+    {
+      "id": "cte-confirmar-frete",
+      "categoria": "nfe",
+      "titulo": "Como confirmar se um frete (CT-e) é meu e gerar a conta a pagar?",
+      "tags": [
+        "cte",
+        "frete",
+        "confirmar",
+        "é nosso",
+        "não é nosso",
+        "tomador",
+        "aguardando confirmação",
+        "conta a pagar",
+        "transportadora"
+      ],
+      "passos": [
+        "Acesse **Fiscal → Fretes recebidos (CT-e)**. A lista mostra só os CT-es do mês escolhido nas setas ao lado do mês.",
+        "No filtro de pagamento, escolha **Aguardando confirmação** para ver só os fretes que ainda precisam da sua revisão naquele mês.",
+        "Clique no CT-e para abrir os detalhes e, em **Vínculo & pagamento**, clique em **Confirmar (é nosso)** para gerar a conta a pagar da transportadora, ou em **Não é nosso** quando o frete foi pago por outra empresa.",
+        "💡 Passe o mouse sobre **Confirmar (é nosso)** para ver quem está como tomador (quem paga o frete) no CT-e.",
+        "⚠️ A conta a pagar só é criada depois que você confirma. Fretes de outros meses aparecem quando você troca o mês nas setas.",
+        "💡 Fretes pagos por outra empresa (o cliente ou o fornecedor é quem paga) ficam fora da lista e dos totais. Para conferir esses, escolha **Não é nosso** no filtro de pagamento."
       ]
     },
     {
@@ -1680,34 +3665,59 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "O sistema baixa os CT-es da transportadora automaticamente e tenta identificar a venda ou nota fiscal correspondente comparando a chave de acesso da NF-e transportada.",
         "Quando a venda já foi feita mas a **NF-e ainda não foi emitida** (ou o CT-e chegou antes da nota), o sistema não consegue achar essa chave e o CT-e fica marcado como **Sem NF-e**.",
-        "Acesse **Fiscal → CT-e**, abra o CT-e em questão e role até a seção **Vincular manualmente**.",
+        "Acesse **Fiscal → Fretes recebidos (CT-e)**, abra o CT-e em questão e role até a seção **Vincular manualmente**.",
         "Escolha se quer buscar por **Venda** ou por **Nota Fiscal**, digite o número ou o nome do cliente/destinatário e clique no resultado desejado.",
         "✅ Ao vincular, o sistema cria automaticamente a despesa de frete e o título financeiro (a pagar para a transportadora), do mesmo jeito que faz na vinculação automática.",
         "💡 Se a nota fiscal ainda não existir, vincule direto pela Venda — quando a NF-e for emitida depois, o vínculo já vai estar registrado."
       ]
     },
     {
-      "id": "nfe-credito-icms-simples-csosn-101",
+      "id": "cte-frete-varias-vendas",
       "categoria": "nfe",
-      "titulo": "Como emitir a nota permitindo o cliente aproveitar o crédito de ICMS?",
+      "titulo": "Como ligar um mesmo frete a mais de uma venda?",
       "tags": [
-        "csosn 101",
-        "crédito de icms",
-        "aproveitamento de crédito",
-        "artigo 23",
-        "lc 123",
-        "simples nacional",
-        "cst",
-        "nota recusada",
-        "alíquota de crédito"
+        "cte",
+        "frete",
+        "duas vendas",
+        "várias vendas",
+        "buscar pela nota",
+        "número da nf",
+        "dividir frete",
+        "rateio",
+        "custo do frete",
+        "contas a receber",
+        "conta a pagar",
+        "transportadora"
       ],
       "passos": [
-        "Use quando o cliente (normalmente empresa do regime normal) pede para aproveitar o crédito de ICMS da sua nota.",
-        "Na tela da NF-e, na coluna **Sit. Tributária** do item, escolha **101**.",
-        "Aparece o campo **Alíquota de crédito de ICMS (CSOSN 101)**: informe a alíquota do mês que a contabilidade passar (ex.: 2,75). O sistema lembra a última usada.",
-        "✅ O valor do crédito é calculado sozinho e o texto \"PERMITE O APROVEITAMENTO DO CREDITO DE ICMS NO VALOR DE R$ ... NOS TERMOS DO ARTIGO 23 DA LC 123\" entra automático nas informações complementares.",
-        "💡 Não precisa digitar esse texto nas observações. Se já estiver digitado, o sistema troca pelo calculado para não duplicar.",
-        "⚠️ Sem a alíquota preenchida, o sistema não deixa transmitir a nota com CSOSN 101."
+        "Acesse **Fiscal → Fretes recebidos (CT-e)** e abra o frete.",
+        "Se ainda não tiver venda, vincule a primeira em **Vincular manualmente**.",
+        "No quadro da venda, em **Vendas atendidas por este frete**, clique em **+ adicionar venda** e escolha as outras vendas que foram no mesmo frete — dá para buscar pelo número da venda, pelo nome do cliente ou pelo **número da NF-e**. Para tirar uma venda, clique no **x** dela.",
+        "✅ Você não precisa informar valores: o sistema divide o frete entre as vendas pelo valor de cada uma e liga a conta a pagar do frete às contas a receber dessas vendas no Financeiro.",
+        "💡 No **Resultado do negócio** (Financeiro) e na tela de cada venda aparece só a parte do frete daquela venda.",
+        "💡 Ligar contas a pagar e a receber sem frete (ex.: uma compra feita para uma venda) continua em **Financeiro → Ações → Vincular conta a pagar**."
+      ]
+    },
+    {
+      "id": "cte-pagamento-retroativo",
+      "categoria": "nfe",
+      "titulo": "Como registrar o pagamento de um frete com a data em que realmente foi pago?",
+      "tags": [
+        "cte",
+        "frete",
+        "pagamento",
+        "data retroativa",
+        "data antiga",
+        "baixa",
+        "pagar frete",
+        "transportadora"
+      ],
+      "passos": [
+        "Acesse **Fiscal → Fretes recebidos (CT-e)** e abra o frete.",
+        "Em **Vínculo & pagamento**, clique em **Registrar pagamento**.",
+        "Informe a **Data do pagamento** (pode ser uma data passada) e o **Valor pago** e clique em **Confirmar**.",
+        "✅ Se o frete ainda não estava confirmado, o sistema confirma na hora e cria a conta a pagar já quitada na data informada.",
+        "⚠️ Fretes marcados como **Não é nosso** não têm conta a pagar e não aceitam pagamento."
       ]
     },
     {
@@ -1722,7 +3732,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "saldo"
       ],
       "passos": [
-        "No menu lateral, acesse **Estoque → Inventário**.",
+        "No menu, acesse **Estoque → Inventário / Ajuste**.",
         "A tela exibe todos os produtos com o saldo atual no sistema.",
         "Para cada produto que deseja ajustar, informe a **quantidade real contada**.",
         "O sistema calcula automaticamente a diferença (positiva ou negativa).",
@@ -1745,7 +3755,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "localização"
       ],
       "passos": [
-        "No menu lateral, acesse **Estoque → Locais de estoque**.",
+        "No menu, acesse **Estoque → Locais de estoque**.",
         "Clique em **Novo Local** para cadastrar um endereço físico.",
         "Preencha o **Código** do local (ex: A-02-03-1). Ele será usado para identificar o local nos lotes.",
         "Opcionalmente, informe **Rua**, **Coluna**, **Prateleira** e **Andar** para localização detalhada.",
@@ -1766,17 +3776,25 @@ export const AJUDA_CONTENT: AjudaContent = {
         "lote",
         "armazém",
         "anvisa",
-        "fila"
+        "fila",
+        "leitor",
+        "código de barras",
+        "bipar",
+        "dois lotes",
+        "dividir lote"
       ],
       "passos": [
-        "No menu lateral, acesse **Estoque → Separação de Pedidos**.",
+        "No menu, acesse **Estoque → Separação de Pedidos**.",
         "A tela exibe a fila com todos os pedidos aguardando separação.",
         "Clique em **Iniciar** para assumir a separação de um pedido (status muda para 'Em Separação').",
-        "Na tela de detalhe, o sistema sugere automaticamente o lote com vencimento mais próximo (FEFO) para cada produto.",
-        "Você pode trocar o lote sugerido usando o campo de seleção — todos os lotes disponíveis com saldo aparecem na lista.",
-        "Ao confirmar todos os lotes, clique em **Concluir Separação**.",
-        "⚠️ Todos os itens precisam ter um lote atribuído antes de concluir.",
-        "✅ Ao concluir, o saldo de cada lote é decrementado automaticamente.",
+        "Na tela do pedido, o sistema já preenche os lotes de cada produto começando pelo que vence primeiro, com a quantidade de cada lote e o **local** (rua, coluna, prateleira) onde buscar.",
+        "Se o lote que vence primeiro não tem a quantidade toda, o item já vem dividido em dois ou mais lotes — por exemplo, 6 de um lote e 4 do seguinte.",
+        "Para conferir com o leitor, bipe ou digite o número do lote no campo **Bipe ou digite o número do lote**: o lote aparece como **conferido**. Se bipar outro lote do mesmo produto, ele entra no lugar do sugerido.",
+        "Você pode trocar o lote no campo de seleção, mudar a quantidade, usar **Adicionar lote** ou remover um lote pela lixeira.",
+        "Ao terminar, clique em **Concluir Separação**.",
+        "⚠️ Produto marcado com **Controle de lote** só sai com a quantidade toda distribuída em lotes. Lote vencido não aparece e não pode sair.",
+        "✅ Ao concluir, o saldo de cada lote é baixado e fica registrado no extrato do lote para qual cliente ele saiu.",
+        "💡 Se a venda for excluída, voltar para orçamento ou tiver os itens alterados depois de separada, o saldo volta para os lotes e o pedido volta para a fila.",
         "💡 Este fluxo é exclusivo para empresas com o Módulo ANVISA ativo (código AFE preenchido)."
       ]
     },
@@ -1791,17 +3809,23 @@ export const AJUDA_CONTENT: AjudaContent = {
         "fefo",
         "rastreabilidade",
         "anvisa",
-        "fabricação"
+        "fabricação",
+        "extrato",
+        "recolhimento",
+        "recall",
+        "conferência",
+        "para quem vendi"
       ],
       "passos": [
-        "No menu lateral, acesse **Estoque → Controle de Lotes**.",
-        "Na aba **Por Produto**, busque o produto pelo nome ou código.",
-        "A tabela exibe todos os lotes do produto com número, fabricação, validade, quantidade e local.",
+        "No menu, acesse **Estoque → Controle de Lotes**.",
+        "A aba **Por Produto** já abre com todos os lotes que têm saldo. Para ver só um produto, busque pelo nome ou código.",
         "O badge colorido indica a situação: 🟢 verde (OK), 🟡 amarelo (próximo do vencimento), 🔴 vermelho (vencido).",
-        "Para registrar um novo lote, clique em **Novo Lote** e preencha: número, data de validade, quantidade e NF de entrada.",
-        "A aba **Alertas de Vencimento** lista todos os lotes (de qualquer produto) que estão próximos do vencimento.",
-        "💡 Na aba de alertas, clique no ícone de etiqueta (🏷️) ao lado de um lote para criar rapidamente uma promoção para aquele produto.",
-        "💡 O sistema usa a estratégia FEFO: ao dar saída de estoque, os lotes com vencimento mais próximo saem primeiro.",
+        "Os lotes entram sozinhos quando você importa a NF-e de compra e o fornecedor informou o lote na nota. Para estoque antigo, clique em **Novo Lote** e preencha número, validade, quantidade e NF de entrada.",
+        "Clique no ícone de **extrato** ao lado do lote para ver de qual fornecedor ele veio e para quais clientes saiu, com data, documento e saldo — é o que você precisa num recolhimento da ANVISA.",
+        "A aba **Alertas de Vencimento** lista os lotes de todos os produtos que estão perto de vencer ou já venceram.",
+        "💡 Clique no ícone de etiqueta (🏷️) num lote vencendo para criar rapidamente uma promoção para o produto.",
+        "A aba **Conferência com o estoque** compara o estoque de cada produto com a soma dos lotes. O que já foi vendido e ainda espera separação entra na conta.",
+        "✅ Toda segunda-feira de manhã, administrador, gerente, estoque e comprador recebem por e-mail a lista de lotes vencendo.",
         "⚠️ O prazo de alerta (padrão 90 dias) pode ser configurado nas informações da empresa."
       ]
     },
@@ -1818,7 +3842,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "vigência"
       ],
       "passos": [
-        "No menu lateral, acesse **Estoque → Promoções**.",
+        "No menu, acesse **Estoque → Promoções**.",
         "Clique em **Nova Promoção** para criar uma promoção.",
         "Selecione o **Produto** que receberá o desconto.",
         "Informe o **Desconto (%)** — por exemplo, 15 para 15% de desconto.",
@@ -1842,7 +3866,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "clínica"
       ],
       "passos": [
-        "No menu lateral, acesse **Vendas → Grupos de Clientes**.",
+        "No menu, acesse **Vendas → Grupos de Clientes**.",
         "Clique em **Novo Grupo** e informe um **Nome** para identificar o grupo (ex: 'Dr. Silva — Clínicas').",
         "No campo de busca, procure os clientes pelo nome e clique em **Adicionar** para incluir cada um.",
         "Marque o **interruptor Principal** do membro que será o **destinatário da NF-e** (obrigatório ter exatamente um).",
@@ -1854,24 +3878,28 @@ export const AJUDA_CONTENT: AjudaContent = {
     {
       "id": "vendas-faturamento-periodico",
       "categoria": "vendas",
-      "titulo": "Como faturar todas as compras de um grupo em uma única nota?",
+      "titulo": "Como faturar as vendas do mês de um cliente em uma única nota?",
       "tags": [
+        "faturar o mês",
+        "faturamento mensal",
         "faturamento periódico",
         "nota consolidada",
+        "nota única",
+        "fim do mês",
         "grupo de clientes",
-        "quinzena",
-        "mensal",
-        "nfe agrupada"
+        "nfe agrupada",
+        "clínica",
+        "convênio"
       ],
       "passos": [
-        "No menu lateral, acesse **Vendas → Faturamento Periódico**.",
-        "Clique em **Abrir Período**, selecione o **Grupo de Clientes** e defina a **data de início e fim** do período.",
-        "O sistema registrará o período como **Aberto** e monitorará as vendas elegíveis automaticamente.",
-        "Para ver quais vendas serão incluídas, clique no ícone de **seta expandir** ao lado do período.",
-        "Quando quiser gerar a NF-e, clique no ícone de **Gerar NF-e** (ícone de recibo) e confirme.",
-        "✅ Uma única NF-e será criada consolidando todos os itens das vendas do grupo no período. O destinatário será o membro **Principal** do grupo.",
-        "💡 Após a geração, a NF-e aparece no módulo **Notas Fiscais** no status **Em Digitação** — revise e transmita normalmente.",
-        "⚠️ Vendas canceladas ou já associadas a outro período não são incluídas."
+        "No menu, acesse **Vendas → Faturar o Mês**.",
+        "Em **Clientes que faturam no fim do mês**, adicione o cliente. A partir daí, as vendas dele não geram conta a receber na hora: a cobrança sai só na nota do mês.",
+        "Escolha o **mês**. A tela mostra um cartão para cada cliente (ou grupo de clientes) com as vendas do período e o total.",
+        "Marque as vendas que entram e clique em **Gerar NF-e do mês**. O sistema abre a nota criada, com todos os itens e lotes das vendas.",
+        "✅ Revise e transmita a nota normalmente. Quando ela for autorizada, é criada uma única conta a receber com o valor total.",
+        "💡 Para juntar várias unidades do mesmo cliente (filiais, consultórios), crie um **Grupo de Clientes**. A nota sai no nome do membro **Principal** do grupo.",
+        "⚠️ Venda que ainda está aguardando separação aparece desmarcada e não entra na nota até ser separada.",
+        "⚠️ Venda que já gerou conta a receber própria (feita antes de o cliente ser marcado) também não entra: fature essa pela própria venda, para não cobrar duas vezes."
       ]
     },
     {
@@ -1886,12 +3914,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "conta azul"
       ],
       "passos": [
-        "No menu lateral, acesse **Migração → Importar Dados**.",
+        "Abra **Configurações** › **Importar Dados**.",
         "Selecione o tipo de dado a importar: produtos, clientes, notas fiscais, etc.",
         "Faça o upload do arquivo (planilha Excel ou XML, conforme o tipo).",
         "O sistema valida os dados e exibe um resumo antes de importar.",
         "Confirme a importação.",
-        "💡 Para importar histórico de NF-e do Conta Azul, use **Migração → Importar Planilhas e NF-e**."
+        "💡 Para importar histórico de NF-e do Conta Azul, use **Configurações › Importar Dados**."
       ]
     },
     {
@@ -1907,7 +3935,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pedido"
       ],
       "passos": [
-        "No menu lateral, acesse **Ferramentas → Importar Lista do Cliente**.",
+        "No menu, acesse **Ferramentas → Importar Lista do Cliente**.",
         "Faça o upload do arquivo enviado pelo cliente (PDF ou Excel).",
         "O sistema tenta identificar os produtos automaticamente pelo código.",
         "Revise os itens identificados e corrija os que não foram encontrados.",
@@ -1929,13 +3957,54 @@ export const AJUDA_CONTENT: AjudaContent = {
         "favorito"
       ],
       "passos": [
-        "No menu lateral, clique em **Relatórios**.",
+        "No menu, clique em **Relatórios**.",
         "A primeira aba é a **Visão Geral**: um painel com gráficos resumidos de faturamento, DRE, orçamentos e top clientes.",
         "Na aba **Todos os relatórios**, os relatórios estão organizados em categorias: DRE, Fluxo de Caixa, Análise Financeira, Vendas, Compras e Estoque.",
         "Expanda a categoria desejada clicando sobre ela.",
         "Clique em **Abrir relatório** ao lado do item desejado.",
         "💡 Relatórios marcados como **Em breve** ainda estão em desenvolvimento.",
         "✅ Use a **estrela** para salvar relatórios favoritos na aba Favoritos."
+      ]
+    },
+    {
+      "id": "relatorios-baixar-pdf",
+      "categoria": "relatorios",
+      "titulo": "Como baixar um relatório em PDF?",
+      "tags": [
+        "pdf",
+        "baixar",
+        "imprimir",
+        "exportar",
+        "salvar relatório",
+        "enviar para contador",
+        "download"
+      ],
+      "passos": [
+        "Abra o relatório em **Relatórios** e ajuste os filtros (período, ano, busca, status) do jeito que quer ver.",
+        "Clique em **Baixar PDF**, ao lado do botão **Atualizar** (ou do seletor de ano).",
+        "✅ O PDF sai com o logo e o nome da empresa, os filtros usados, os totais e a tabela — exatamente o que está na tela.",
+        "💡 Nos relatórios com gráfico, o PDF traz a tabela com os números de cada mês."
+      ]
+    },
+    {
+      "id": "relatorios-historico-conta-azul",
+      "categoria": "relatorios",
+      "titulo": "Os relatórios mostram as vendas e compras que fiz na Conta Azul?",
+      "tags": [
+        "conta azul",
+        "histórico",
+        "notas antigas",
+        "importadas",
+        "vendas antigas",
+        "compras antigas",
+        "faturamento antigo"
+      ],
+      "passos": [
+        "Sim. As notas importadas da Conta Azul entram nos relatórios de vendas (por mês, por cliente, relação detalhada), de compras (por mês, relação, produtos por fornecedor), na Curva ABC, no Giro de estoque, no DRE e no Painel.",
+        "✅ Só entram notas de venda e de compra. Devoluções, remessas e retornos ficam de fora.",
+        "✅ Uma nota que existe na Conta Azul e também no ERP conta uma vez só.",
+        "💡 Na **Relação detalhada das vendas**, essas vendas aparecem com pagamento **Conta Azul (histórico)**. Na **Relação detalhada das compras**, a nota aparece como **NF ... · Conta Azul**.",
+        "⚠️ **Margem por mês**, **Produtos vendidos com custo e margem** e **Lucratividade por venda** mostram só as vendas do ERP, porque o custo da época das vendas antigas não foi importado."
       ]
     },
     {
@@ -2149,7 +4218,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "resumo"
       ],
       "passos": [
-        "Clique em **Relatórios** no menu lateral. A primeira aba que abre é a **Visão Geral**.",
+        "Clique em **Relatórios** no menu. A primeira aba que abre é a **Visão Geral**.",
         "O painel exibe 5 indicadores no topo: **Faturamento** e **Lucro Líquido** (últimos 12 meses), **Inadimplência** (valor em atraso), **Orçamentos em aberto** e **Ticket médio**.",
         "O gráfico de **Faturamento mensal** mostra as barras dos últimos 12 meses.",
         "O gráfico de **Situação dos Orçamentos** (donut) exibe a proporção entre abertos, aprovados, perdidos e expirados.",
@@ -2205,49 +4274,6 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
-      "id": "config-meu-contrato-cliente",
-      "categoria": "configuracoes",
-      "titulo": "Como vejo e assino o contrato da minha empresa?",
-      "tags": [
-        "meu contrato",
-        "assinar contrato",
-        "certificado digital",
-        "contrato assinado",
-        "baixar contrato",
-        "locatária"
-      ],
-      "passos": [
-        "No menu lateral, acesse **Configurações → Meu Contrato**.",
-        "Assim que a Komtec gerar o contrato da sua empresa, ele já aparece aqui pra leitura — não precisa esperar mais nada.",
-        "Leia o contrato no visualizador de PDF na tela.",
-        "Clique em **Assinar Contrato com Certificado Digital** — o sistema usa automaticamente o certificado A1 já configurado na sua conta (o mesmo usado para emitir NF-e).",
-        "✅ Assinado, o acesso da empresa ao sistema é liberado na hora.",
-        "💡 **Meu Contrato** continua disponível mesmo depois de assinado — volte aqui a qualquer momento pra baixar o PDF com a assinatura de ambas as partes."
-      ]
-    },
-    {
-      "id": "config-aviso",
-      "categoria": "configuracoes",
-      "titulo": "Como criar um aviso ou comunicado para todos os usuários?",
-      "tags": [
-        "aviso",
-        "comunicado",
-        "banner",
-        "notificação",
-        "alerta sistema",
-        "super admin"
-      ],
-      "passos": [
-        "⚠️ Apenas o **Super Admin** pode criar avisos do sistema.",
-        "No menu lateral, acesse **Configurações → Avisos**.",
-        "Clique em **Novo Aviso**.",
-        "Preencha o **Título** e o **Texto** do aviso.",
-        "Defina a **Data de Início** e a **Data de Expiração** — o aviso aparece automaticamente para todos os usuários logados durante esse período.",
-        "💡 O aviso é exibido como um banner no topo da tela para todos os tenants. Use para comunicar manutenções, novidades ou alertas importantes.",
-        "✅ Clique em **Salvar**. O banner ficará visível imediatamente."
-      ]
-    },
-    {
       "id": "transportadoras-nova",
       "categoria": "fornecedores",
       "titulo": "Como cadastrar uma transportadora?",
@@ -2260,13 +4286,40 @@ export const AJUDA_CONTENT: AjudaContent = {
         "CNPJ transportadora"
       ],
       "passos": [
-        "No menu lateral, acesse **Fornecedores → Transportadoras** (ou busque por 'Transportadoras' no menu).",
+        "No menu, acesse **Fornecedores → Transportadoras** (ou busque por 'Transportadoras' no menu).",
         "Clique em **Nova Transportadora**.",
         "Preencha o **CNPJ** da transportadora — o sistema tentará buscar os dados automaticamente pela Receita Federal.",
         "Informe a **Razão Social**, **Nome Fantasia**, **IE** (Inscrição Estadual) e **Endereço**.",
         "Adicione os dados de **Contato**: nome, telefone e e-mail.",
         "✅ Clique em **Salvar**.",
         "💡 Após cadastrada, a transportadora ficará disponível para seleção na emissão de notas fiscais (campo **Transportador** na NF-e)."
+      ]
+    },
+    {
+      "id": "financeiro-boleto-cora",
+      "categoria": "financeiro",
+      "titulo": "Como ligar a conta do banco Cora para emitir boletos?",
+      "tags": [
+        "cora",
+        "banco cora",
+        "boleto",
+        "pix",
+        "integração",
+        "certificado",
+        "pem",
+        "key",
+        "client id",
+        "conta pj",
+        "cobrança"
+      ],
+      "passos": [
+        "No app ou site do Cora, vá em **Conta → Integrações via APIs** e escolha **Integração Direta**. Anote o **Client ID** e baixe os dois arquivos: o **certificado (.pem)** e a **chave privada (.key)**.",
+        "No sistema, abra **Configurações › Minha Empresa → Contas bancárias** e edite (ou cadastre) a conta do Cora.",
+        "Em **Provedor de cobrança**, escolha **Cora**. Preencha o **Client ID** e envie o **certificado (.pem)** e a **chave privada (.key)** nos botões **Selecionar arquivo**.",
+        "Deixe o ambiente em **Produção** e salve.",
+        "💡 Ao escolher o **Provedor de cobrança** (Cora, Banco Inter, Sicoob ou Asaas) aparece o link **Passo a passo (PDF)** com o que fazer no banco e em cada campo da tela.",
+        "✅ Pronto: os boletos dessa conta saem pelo Cora com QR Code Pix junto — o cliente paga por boleto ou por Pix, e a baixa entra sozinha na sincronização.",
+        "⚠️ O Cora só emite boleto a partir de R$ 5,00. O certificado e a chave de teste não funcionam em produção (e vice-versa)."
       ]
     },
     {
@@ -2280,18 +4333,21 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Inter",
         "Asaas",
         "Sicoob",
+        "Cora",
         "emitir boleto",
         "segunda via",
         "vencimento boleto"
       ],
       "passos": [
-        "No menu lateral, acesse **Financeiro → Boletos emitidos**.",
+        "No menu, acesse **Financeiro → Boletos emitidos**.",
         "Os boletos são gerados automaticamente ao faturar uma venda com condição a prazo — se a conta bancária estiver configurada para emissão de boletos.",
         "Para emitir um boleto avulso, clique em **Novo Boleto**, selecione o **Título** (conta a receber) e confirme.",
         "💡 O sistema suporta emissão via **Banco Inter**, **Asaas** ou **Sicoob** (API). Configure o **Provedor** e as credenciais na conta bancária em **Configurações → Minha Empresa → Contas Bancárias**.",
         "Para baixar o PDF do boleto, clique no ícone de download na linha do boleto desejado.",
         "⚠️ Boletos emitidos têm validade. Se o cliente não pagar até o vencimento, será necessário emitir uma segunda via com nova data.",
-        "✅ Para boletos emitidos via **Asaas**, a baixa é automática: assim que o cliente paga, o sistema recebe a confirmação direto do banco/emissor e já marca a parcela como paga no Financeiro — sem precisar conferir e dar baixa manualmente."
+        "✅ Para boletos emitidos via **Asaas**, a baixa é automática: assim que o cliente paga, o sistema recebe a confirmação direto do banco/emissor e já marca a parcela como paga no Financeiro — sem precisar conferir e dar baixa manualmente.",
+        "✅ Nos boletos do **Banco Inter**, clique em **Atualizar** na tela de boletos: os que o cliente já pagou recebem a baixa na hora, com a **data em que o cliente pagou** e o **valor que o banco recebeu** (com multa e juros, se houver).",
+        "⚠️ Boletos emitidos direto no site ou no aplicativo do banco, fora do sistema, não estão ligados a um título: dê baixa neles manualmente em **Financeiro → A receber**."
       ]
     },
     {
@@ -2356,7 +4412,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "kit dentro de kit"
       ],
       "passos": [
-        "No menu lateral, acesse **Estoque → Produtos**.",
+        "No menu, acesse **Estoque → Produtos**.",
         "Clique em **Novo Produto** ou abra um produto existente para editar.",
         "No campo **Formato**, selecione **Kit**.",
         "✅ Uma seção de composição aparecerá abaixo do formulário.",
@@ -2381,9 +4437,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "unidades por caixa"
       ],
       "passos": [
-        "No menu lateral, acesse **Estoque → Produtos** e abra o produto desejado para editar.",
+        "No menu, acesse **Estoque → Produtos** e abra o produto desejado para editar.",
         "No campo **Unidade**, selecione **CX** (ou a unidade de embalagem usada pelo fornecedor).",
         "No campo **Unidades por embalagem (CX→UN)**, informe quantas unidades existem em cada caixa. Ex: 1 CX = 100 UN → informe **100**.",
+        "💡 O campo **Qtd/CX** aceita número com vírgula para produtos vendidos em peso ou volume. Ex: 1 balde = 3,6 LT → informe **3,6**.",
         "✅ Salve o produto.",
         "💡 Na próxima importação de NF de compra desse produto, o sistema detectará automaticamente a conversão e mostrará o badge **📦 X CX → Y UN** para confirmação.",
         "⚠️ Se deixar o valor em **1**, nenhuma conversão será aplicada — o estoque será lançado na mesma unidade da NF."
@@ -2425,13 +4482,38 @@ export const AJUDA_CONTENT: AjudaContent = {
         "preço fornecedor"
       ],
       "passos": [
-        "No menu lateral, acesse **Importação → Cotação de Fornecedor** (ou busque 'Importar Cotação').",
+        "No menu, acesse **Importação → Cotação de Fornecedor** (ou busque 'Importar Cotação').",
         "Clique em **Importar arquivo** e selecione o arquivo enviado pelo fornecedor (PDF de catálogo ou lista de preços).",
         "O sistema usará **OCR** para reconhecer os itens automaticamente.",
         "Revise os itens reconhecidos: código, descrição e preço. Corrija eventuais erros de leitura.",
         "Para cada item, o sistema tentará vincular ao produto cadastrado no seu estoque pelo código.",
         "💡 Itens não vinculados podem ser associados manualmente buscando pelo nome ou código interno.",
         "✅ Clique em **Confirmar** para salvar os preços atualizados nos produtos vinculados."
+      ]
+    },
+    {
+      "id": "importacao-cotacao-lista-outro-fornecedor",
+      "categoria": "importacao",
+      "titulo": "Como pedir a mesma cotação para outro fornecedor?",
+      "tags": [
+        "cotação",
+        "fornecedor",
+        "comparar preço",
+        "lista para cotar",
+        "pedir cotação",
+        "PDF",
+        "Excel",
+        "planilha",
+        "Palmares",
+        "Tratorpeças"
+      ],
+      "passos": [
+        "Importe a cotação do fornecedor em **Importar Cotação do Fornecedor** e avance até a tela de revisão dos itens.",
+        "Confira a **quantidade** de cada item. Itens sem quantidade impedem a geração da lista.",
+        "No rodapé, em **Lista para cotar em outro fornecedor**, clique em **PDF** ou **Excel**.",
+        "✅ O arquivo traz só **Item**, **Qtde**, **Código** e **Descrição**, com os dados da sua empresa no cabeçalho. Os preços e marcas do fornecedor original não aparecem.",
+        "💡 Se a mesma peça aparecer em mais de uma linha, ela entra uma vez só, com as quantidades somadas.",
+        "Envie o arquivo para o outro fornecedor e, quando ele responder, importe a cotação dele para comparar."
       ]
     },
     {
@@ -2450,7 +4532,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "totvs"
       ],
       "passos": [
-        "No menu lateral, acesse **Migração** e escolha a origem dos dados.",
+        "No menu, acesse **Migração** e escolha a origem dos dados.",
         "Exporte os dados do seu sistema atual: clientes, produtos e notas fiscais (consulte a documentação do sistema de origem).",
         "Na tela de migração, siga os passos guiados: importe na ordem **Clientes → Produtos → NF-e**.",
         "O sistema faz o de-para automático entre os campos do sistema de origem e o formato do ERP.",
@@ -2472,7 +4554,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "dados em massa"
       ],
       "passos": [
-        "No menu lateral, acesse **Migração → Importar Planilhas**.",
+        "Abra **Configurações** › **Importar Dados** e escolha **Importar planilha de dados**.",
         "Escolha o tipo de dado a importar: **Produtos**, **Clientes** ou **Fornecedores**.",
         "Baixe o **modelo de planilha** clicando em **Baixar modelo CSV** — use-o para garantir o formato correto.",
         "Preencha a planilha com seus dados e salve em formato CSV (separado por vírgulas).",
@@ -2485,23 +4567,27 @@ export const AJUDA_CONTENT: AjudaContent = {
     {
       "id": "importacao-historico-nfe",
       "categoria": "importacao",
-      "titulo": "Como importar o histórico de notas fiscais antigas?",
+      "titulo": "Onde vejo as notas antigas que importei de outro sistema?",
       "tags": [
-        "histórico nfe",
+        "histórico nf-e",
+        "historico",
         "notas antigas",
-        "importar notas",
-        "xml nfe",
-        "histórico fiscal",
-        "notas anteriores"
+        "xml antigo",
+        "outro sistema",
+        "migração",
+        "nf-e de compra",
+        "nf-e de venda",
+        "importar xml",
+        "importar histórico"
       ],
       "passos": [
-        "No menu lateral, acesse **Migração → Histórico de NF-e**.",
-        "Clique em **Importar XML** e selecione um ou mais arquivos XML de NF-e emitidas anteriormente.",
-        "O sistema importará as notas como registros históricos — elas **não serão retransmitidas** ao SEFAZ.",
-        "💡 Use para ter o histórico fiscal completo de notas emitidas em outros sistemas.",
-        "As notas importadas ficam disponíveis para consulta em **Fiscal → Notas Fiscais** com status **Histórico**.",
-        "⚠️ Apenas XMLs de NF-e autorizadas pelo SEFAZ são aceitos. XMLs de homologação ou canceladas são ignorados.",
-        "✅ Após importar, as notas aparecem na listagem e podem ser usadas para consulta e geração de relatórios."
+        "As notas antigas entram por **Configurações** › **Importar Dados**, na opção **Importação a partir de XMLs de Notas Fiscais**.",
+        "Para consultar, abra **Configurações** › **Histórico NF-e**.",
+        "Escolha a aba **NF-e de Compra (Entrada)** ou **NF-e de Venda (Saída)**.",
+        "Use **Buscar por parceiro...** para achar pelo nome do fornecedor ou do cliente. O total de notas e o valor somado aparecem acima da lista.",
+        "Clique numa nota para ver os detalhes. No botão de três pontos da linha você também pode **Baixar PDF** da nota.",
+        "💡 Essas notas servem de histórico (consulta, relatórios e preço de custo). Elas não são reenviadas à SEFAZ.",
+        "⚠️ O botão de remover as NF-e de saída apaga **todas** as notas de venda importadas e não pode ser desfeito. Use só para reimportar os XMLs do zero."
       ]
     },
     {
@@ -2520,8 +4606,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Ao criar ou editar um orçamento, role até a seção **Resumo Financeiro**.",
         "No campo **Desconto**, escolha o tipo: **Percentual** (ex: 10%) ou **Valor fixo** (ex: R$ 50,00).",
         "Informe o valor do desconto e pressione Enter — o total é recalculado automaticamente.",
-        "⚠️ Cada perfil de usuário tem um **limite de desconto**: Vendedor pode dar até 5%, Gerente/Financeiro até 30%, Administrador sem limite.",
-        "Se o desconto exceder seu limite, o sistema bloqueará o salvamento e orientará a solicitar aprovação ao superior.",
+        "⚠️ Cada perfil de usuário tem um **limite de desconto**, definido pelo administrador em **Configurações → Permissões** (se ninguém mudou: Vendedor 5%, Gerente/Financeiro 30%). O Administrador não tem limite.",
+        "O limite vale para tudo junto: preço digitado no item, desconto do item e desconto geral, sempre comparados com o preço de tabela do produto.",
+        "Se passar do limite, o sistema não salva e mostra qual item passou e qual é o valor mínimo permitido.",
         "💡 Descontos podem ser aplicados também **por item** — clique no ícone de etiqueta (🏷️) ao lado do item para definir o desconto individual.",
         "✅ O desconto aplicado aparece no PDF do orçamento e na nota fiscal gerada."
       ]
@@ -2562,7 +4649,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "login"
       ],
       "passos": [
-        "No menu lateral, acesse **Serviços → Técnicos** e clique em **Novo Técnico**.",
+        "No menu, acesse **Serviços → Técnicos** e clique em **Novo Técnico**.",
         "No campo **Pessoa**, digite o nome para buscar uma pessoa já cadastrada no sistema. O técnico deve ser uma pessoa cadastrada.",
         "💡 O número de registro do técnico é o ID da pessoa no sistema — use-o como referência nos documentos.",
         "Preencha a **Especialidade** (ex: Manutenção hidráulica, Eletricista).",
@@ -2635,7 +4722,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "manual"
       ],
       "passos": [
-        "No menu lateral, acesse **Serviços → Veículos** e clique em **Novo Veículo**.",
+        "No menu, acesse **Serviços → Veículos** e clique em **Novo Veículo**.",
         "Selecione o **Técnico responsável** — cada veículo pertence a um único técnico.",
         "Preencha os dados: **Placa**, **Modelo**, **Marca**, **Combustível** e **Odômetro atual** (km).",
         "Clique na aba **Manutenções Periódicas** para cadastrar o plano de manutenção conforme o manual do fabricante.",
@@ -2744,72 +4831,61 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
-      "id": "servicos-manuais-revisoes",
-      "categoria": "servicos",
-      "titulo": "Como criar as revisões da máquina a partir do manual?",
+      "id": "servicos-inicio-cartoes",
+      "categoria": "ordens-servico",
+      "titulo": "Onde encontro cada coisa em Serviços?",
       "tags": [
-        "manual",
-        "manuais",
-        "manual de operação e manutenção",
-        "manual de oficina",
-        "gerar revisões",
-        "tabela de manutenção",
-        "plano de manutenção",
-        "quadro de manutenção",
-        "peças de desgaste",
-        "óleo",
-        "balde",
-        "pdf"
+        "serviços",
+        "OS",
+        "ordem de serviço",
+        "orçamento de serviço",
+        "NFS-e",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "abas",
+        "onde fica"
       ],
       "passos": [
-        "No menu **Serviços**, clique em **Manuais**.",
-        "⚠️ Se **Manuais** não aparece no menu, o módulo **Manuais e Revisões** ainda não foi liberado para sua empresa — fale com a KomTec.",
-        "Cadastre primeiro os óleos que você compra em balde, na parte **Óleos em balde**: o **Código** (ex: KOM04E), a **Descrição na revisão**, **Como aparece no manual** (ex: 15W40, EO15W40) e os **Litros por balde**.",
-        "Em **Enviar manual**, informe o **Modelo** (ex: PC200-8), escolha o **Tipo** e selecione o PDF. Clique em **Enviar**.",
-        "💡 Manual que serve para mais de um modelo: separe com barra, ex: **PC300-8/PC350-8**.",
-        "No manual de **Operação e Manutenção**, abre a tela da **tabela de manutenção**: a página do manual fica à esquerda e a grade à direita. O sistema já abre nas páginas das tabelas (peças de desgaste, lubrificantes e quadro de manutenção).",
-        "💡 Se o sistema não achou as páginas (manual escaneado, por exemplo), digite o número da página em cima da imagem e use **Marcar página** para voltar a ela depois.",
-        "Na grade, digite uma linha para cada peça ou óleo trocado: **Código**, **Descrição**, **Qtd** e em **A cada (h)** o intervalo de troca (250, 500, 1000...). A linha em branco no fim já vira uma linha nova quando você começa a digitar.",
-        "Para óleo, escolha a unidade **L**, coloque os litros em **Qtd** e escolha o óleo em **Óleo em balde** — a revisão sai em baldes fechados (19,5 L num balde de 20 L = 1 balde).",
-        "💡 Marque **1ª troca** quando o manual manda trocar só nas primeiras horas (ex: filtro da transmissão na 250h). A troca periódica do mesmo item vai em outra linha, sem marcar.",
-        "Clique em **Gerar revisões**. O sistema salva a tabela e cria as revisões de 250h a 5000h como **Rascunho**.",
-        "⚠️ Rascunho não aparece na bandeja da OS nem do orçamento. Confira na tela **Revisões** (botão **rascunhos para conferir**) e publique.",
-        "Para publicar, clique em **Publicar** dentro da revisão, no ícone verde da lista, ou em **Publicar** na linha do manual (publica todas de uma vez).",
-        "💡 A tabela fica salva: dá para corrigir e clicar em **Gerar revisões** de novo. Isso troca só os rascunhos daquele manual — revisões já publicadas e as cadastradas à mão não são mexidas.",
-        "✅ O manual de **Oficina** fica guardado para consulta: clique no nome do arquivo para abrir o PDF."
+        "No menu, clique em **Serviços**. Abre uma tela com os cartões **Orçamentos de serviço**, **Ordens de serviço**, **Nova OS** e **Notas fiscais de serviço**.",
+        "💡 **Nova OS** é um atalho para abrir uma ordem de serviço na hora.",
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
       ]
     },
     {
-      "id": "servicos-pacotes",
-      "categoria": "servicos",
-      "titulo": "Como cadastrar uma revisão, como a de 500 horas?",
+      "id": "os-fotos-girar-recortar",
+      "categoria": "ordens-servico",
+      "titulo": "Como girar, recortar ou editar uma foto na ordem de serviço?",
       "tags": [
-        "pacote",
-        "pacote de serviço",
-        "revisão",
-        "revisão 500 horas",
-        "manutenção preventiva",
-        "kit de serviço",
-        "plano de manutenção",
-        "peças sugeridas",
-        "filtros",
-        "bandeja"
+        "foto",
+        "fotos",
+        "girar",
+        "rotacionar",
+        "deitada",
+        "de lado",
+        "recortar",
+        "cortar",
+        "imagem",
+        "atendimento",
+        "editar foto",
+        "legenda",
+        "trocar legenda",
+        "viagem",
+        "inspeção",
+        "aporte",
+        "desaporte"
       ],
       "passos": [
-        "No menu, abra **Serviços** e clique em **Revisões**.",
-        "Clique em **Nova Revisão**.",
-        "Preencha o **Nome** (ex: Revisão 500h WA200-5). Se quiser, informe também o **Modelo do equipamento** e o **Intervalo (horas)**.",
-        "💡 Quando a OS tem um equipamento do mesmo modelo, essa revisão aparece primeiro na bandeja, com o selo **deste equipamento**.",
-        "No campo **Adicionar serviço ou peça cadastrada**, busque e clique nos serviços e peças que fazem parte da revisão. Ajuste a **Qtd** de cada um.",
-        "💡 Peça que não está cadastrada nos seus produtos (ex: um filtro que você compra só quando precisa)? Use **Ou peça sem cadastro**, com o código da peça e a descrição.",
-        "⚠️ Peça sem cadastro vai para a aba Peças da OS, mas não entra no orçamento, porque o orçamento só aceita itens cadastrados.",
-        "💡 Em **Horas trabalhadas (mão de obra)** informe quantas horas a revisão leva. O **Valor da mão de obra** é calculado sozinho: horas × valor da hora cadastrado em Configurações da Empresa.",
-        "💡 Prefere um preço fechado? Digite direto no **Valor da mão de obra** — ele fica marcado como **Valor fixo** e não muda mais com as horas. Para voltar ao cálculo, clique em **usar (horas × valor da hora)**.",
-        "✅ Na OS e no orçamento, a mão de obra entra em horas trabalhadas (quantidade = horas, valor = valor da hora) ou pelo valor fixo, e continua editável para cada cliente.",
-        "Use as setas para deixar os itens na ordem que preferir e clique em **Salvar**.",
-        "💡 Ao abrir uma revisão da lista, ela aparece só para consulta. Para mudar algo, clique em **Editar**; **Cancelar** descarta as alterações.",
-        "💡 Na lista de revisões, o ícone de PDF baixa a lista do que será substituído (para levar à oficina ou mandar ao cliente), e o outro ícone baixa todas as revisões do mesmo modelo num PDF só. O PDF não mostra valores.",
-        "✅ O valor de cada item vem sempre do cadastro atual. Se você mudar o preço de um serviço, a revisão já usa o preço novo."
+        "Na ordem de serviço, em **Fotos do Atendimento**, clique em **Adicionar foto** e escolha ou tire a foto.",
+        "Se a foto ficou deitada ou de cabeça para baixo, use **Girar ←** ou **Girar →** até ela ficar em pé.",
+        "Para mostrar só uma parte da foto, clique em **Recortar**, arraste os cantos da moldura e arraste o meio para mudar o lugar. Depois clique em **Concluir recorte**.",
+        "💡 Se não gostou do recorte, clique em **Desfazer recorte** para voltar à foto inteira. Girar a foto também desfaz o recorte.",
+        "Escreva a **legenda** e clique em **Confirmar**.",
+        "✅ A foto é salva do jeito que aparece na pré-visualização, e é assim que ela sai no PDF da OS.",
+        "Para mudar uma foto já salva, clique no **lápis** em cima da miniatura (ou abra a foto e clique em **Editar foto**). Dá para trocar a **legenda**, girar e refazer o recorte. Depois clique em **Confirmar**.",
+        "💡 O recorte nunca apaga o resto da foto: ao editar, clique em **Desfazer recorte** e a foto inteira volta.",
+        "💡 Funciona do mesmo jeito nas **Fotos da Viagem** (relatório de viagem da OS) e nas **Fotos da inspeção** de aporte/desaporte."
       ]
     },
     {
@@ -2826,7 +4902,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "equipamento"
       ],
       "passos": [
-        "Acesse **Serviços → Ordens de serviço** no menu lateral.",
+        "Acesse **Serviços → Ordens de serviço** no menu.",
         "Clique em **Nova OS**.",
         "Selecione o **Técnico responsável** pelo atendimento.",
         "Informe a **Descrição do equipamento** — seja específico (modelo, chassi, número de série).",
@@ -3020,9 +5096,37 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
+      "id": "os-corrigir-dados-equipamento",
+      "categoria": "ordens-servico",
+      "titulo": "Como corrigir a série, modelo ou horímetro do equipamento numa OS já feita?",
+      "tags": [
+        "corrigir equipamento",
+        "editar equipamento",
+        "série errada",
+        "chassi",
+        "horímetro",
+        "modelo",
+        "placa",
+        "frota",
+        "motor",
+        "OS concluída",
+        "OS faturada",
+        "permissão"
+      ],
+      "passos": [
+        "Abra a OS e vá na aba **Equipamento**.",
+        "No quadro **Dados do Equipamento**, clique em **Corrigir dados** (canto direito).",
+        "Ajuste o que estiver errado: marca, tipo, modelo, placa, série/chassi, frota, horímetro ou dados do motor.",
+        "Clique em **Salvar correção**.",
+        "✅ Só os dados do equipamento mudam — relatório técnico, registros, peças e valores da OS continuam iguais. O relatório da OS já sai com os dados corrigidos.",
+        "💡 Funciona em qualquer etapa, inclusive OS concluída ou faturada.",
+        "⚠️ O botão só aparece para o **Administrador** e para os perfis que a empresa liberar em **Configurações › Permissões**, na linha **Corrigir dados do equipamento da OS**, coluna **Editar**."
+      ]
+    },
+    {
       "id": "os-servicos-valor-fixo",
       "categoria": "ordens-servico",
-      "titulo": "Como lançar um serviço de valor fixo na OS (ex: revisar bomba hidráulica)?",
+      "titulo": "Como lançar um serviço feito na OS (ex: revisar bomba hidráulica)?",
       "tags": [
         "serviço",
         "valor fixo",
@@ -3035,13 +5139,81 @@ export const AJUDA_CONTENT: AjudaContent = {
         "demonstrativo"
       ],
       "passos": [
-        "Abra a OS e vá na aba **Peças e Serviços**.",
-        "Clique em **Adicionar item** e escolha o tipo **Serviço de valor fixo** (em vez de Peça).",
-        "Digite o nome do serviço no campo de busca — se ele já estiver cadastrado no catálogo de produtos (tipo Serviço), selecione a sugestão e o valor vem preenchido automaticamente.",
-        "💡 Não achou no catálogo? Digite o nome do serviço e informe o **Valor unitário** manualmente — não precisa estar cadastrado antes.",
-        "Ajuste a quantidade se o mesmo serviço foi feito mais de uma vez (ex: revisar 2 comandos hidráulicos) e clique em **Adicionar**.",
-        "✅ O serviço aparece na lista da OS com a etiqueta **SERVIÇO**, junto com as peças identificadas.",
-        "✅ Esses serviços entram automaticamente no total da tela **Revisar Faturamento** e no **Demonstrativo de Valores** — sem precisar informar de novo em outro lugar."
+        "Abra a OS e vá na aba **Registros** › **Serviços**.",
+        "Digite o nome do serviço no campo **Serviço** — se ele estiver cadastrado no catálogo (tipo Serviço), selecione a sugestão. Também dá para usar a **Bandeja de serviços**.",
+        "💡 Não achou no catálogo? Digite só o nome do serviço — não precisa estar cadastrado antes.",
+        "Clique em **Adicionar**. Não há quantidade: lance o serviço do jeito que foi feito (ex: **Revisão 2000 horas**).",
+        "⚠️ A tela da OS e o relatório da OS não mostram valor nem quantidade dos serviços — o técnico só informa o que foi feito.",
+        "✅ O preço do serviço (do cadastro, ou digitado para os serviços sem cadastro) é conferido e ajustado na tela **Revisar Faturamento** — lá também dá para mudar a quantidade, se um serviço foi feito mais de uma vez — e entra no **Demonstrativo de Valores**."
+      ]
+    },
+    {
+      "id": "servicos-manuais-revisoes",
+      "categoria": "servicos",
+      "titulo": "Como criar as revisões da máquina a partir do manual?",
+      "tags": [
+        "manual",
+        "manuais",
+        "manual de operação e manutenção",
+        "manual de oficina",
+        "gerar revisões",
+        "tabela de manutenção",
+        "plano de manutenção",
+        "quadro de manutenção",
+        "peças de desgaste",
+        "óleo",
+        "balde",
+        "pdf"
+      ],
+      "passos": [
+        "No menu **Serviços**, clique em **Manuais**.",
+        "⚠️ Se **Manuais** não aparece no menu, o módulo **Manuais e Revisões** ainda não foi liberado para sua empresa — fale com a KomTec.",
+        "Cadastre primeiro os óleos que você compra em balde, na parte **Óleos em balde**: o **Código** (ex: KOM04E), a **Descrição na revisão**, **Como aparece no manual** (ex: 15W40, EO15W40) e os **Litros por balde**.",
+        "Em **Enviar manual**, informe o **Modelo** (ex: PC200-8), escolha o **Tipo** e selecione o PDF. Clique em **Enviar**.",
+        "💡 Manual que serve para mais de um modelo: separe com barra, ex: **PC300-8/PC350-8**.",
+        "No manual de **Operação e Manutenção**, abre a tela da **tabela de manutenção**: a página do manual fica à esquerda e a grade à direita. O sistema já abre nas páginas das tabelas (peças de desgaste, lubrificantes e quadro de manutenção).",
+        "💡 Se o sistema não achou as páginas (manual escaneado, por exemplo), digite o número da página em cima da imagem e use **Marcar página** para voltar a ela depois.",
+        "Na grade, digite uma linha para cada peça ou óleo trocado: **Código**, **Descrição**, **Qtd** e em **A cada (h)** o intervalo de troca (250, 500, 1000...). A linha em branco no fim já vira uma linha nova quando você começa a digitar.",
+        "Para óleo, escolha a unidade **L**, coloque os litros em **Qtd** e escolha o óleo em **Óleo em balde** — a revisão sai em baldes fechados (19,5 L num balde de 20 L = 1 balde).",
+        "💡 Marque **1ª troca** quando o manual manda trocar só nas primeiras horas (ex: filtro da transmissão na 250h). A troca periódica do mesmo item vai em outra linha, sem marcar.",
+        "Clique em **Gerar revisões**. O sistema salva a tabela e cria as revisões de 250h a 5000h como **Rascunho**.",
+        "⚠️ Rascunho não aparece na bandeja da OS nem do orçamento. Confira na tela **Revisões** (botão **rascunhos para conferir**) e publique.",
+        "Para publicar, clique em **Publicar** dentro da revisão, no ícone verde da lista, ou em **Publicar** na linha do manual (publica todas de uma vez).",
+        "💡 A tabela fica salva: dá para corrigir e clicar em **Gerar revisões** de novo. Isso troca só os rascunhos daquele manual — revisões já publicadas e as cadastradas à mão não são mexidas.",
+        "✅ O manual de **Oficina** fica guardado para consulta: clique no nome do arquivo para abrir o PDF."
+      ]
+    },
+    {
+      "id": "servicos-pacotes",
+      "categoria": "servicos",
+      "titulo": "Como cadastrar uma revisão, como a de 500 horas?",
+      "tags": [
+        "pacote",
+        "pacote de serviço",
+        "revisão",
+        "revisão 500 horas",
+        "manutenção preventiva",
+        "kit de serviço",
+        "plano de manutenção",
+        "peças sugeridas",
+        "filtros",
+        "bandeja"
+      ],
+      "passos": [
+        "No menu, abra **Serviços** e clique em **Revisões**.",
+        "Clique em **Nova Revisão**.",
+        "Preencha o **Nome** (ex: Revisão 500h WA200-5). Se quiser, informe também o **Modelo do equipamento** e o **Intervalo (horas)**.",
+        "💡 Quando a OS tem um equipamento do mesmo modelo, essa revisão aparece primeiro na bandeja, com o selo **deste equipamento**.",
+        "No campo **Adicionar serviço ou peça cadastrada**, busque e clique nos serviços e peças que fazem parte da revisão. Ajuste a **Qtd** de cada um.",
+        "💡 Peça que não está cadastrada nos seus produtos (ex: um filtro que você compra só quando precisa)? Use **Ou peça sem cadastro**, com o código da peça e a descrição.",
+        "⚠️ Peça sem cadastro vai para a aba Peças da OS, mas não entra no orçamento, porque o orçamento só aceita itens cadastrados.",
+        "💡 Em **Horas trabalhadas (mão de obra)** informe quantas horas a revisão leva. O **Valor da mão de obra** é calculado sozinho: horas × valor da hora cadastrado em Configurações da Empresa.",
+        "💡 Prefere um preço fechado? Digite direto no **Valor da mão de obra** — ele fica marcado como **Valor fixo** e não muda mais com as horas. Para voltar ao cálculo, clique em **usar (horas × valor da hora)**.",
+        "✅ Na OS e no orçamento, a mão de obra entra em horas trabalhadas (quantidade = horas, valor = valor da hora) ou pelo valor fixo, e continua editável para cada cliente.",
+        "Use as setas para deixar os itens na ordem que preferir e clique em **Salvar**.",
+        "💡 Ao abrir uma revisão da lista, ela aparece só para consulta. Para mudar algo, clique em **Editar**; **Cancelar** descarta as alterações.",
+        "💡 Na lista de revisões, o ícone de PDF baixa a lista do que será substituído (para levar à oficina ou mandar ao cliente), e o outro ícone baixa todas as revisões do mesmo modelo num PDF só. O PDF não mostra valores.",
+        "✅ O valor de cada item vem sempre do cadastro atual. Se você mudar o preço de um serviço, a revisão já usa o preço novo."
       ]
     },
     {
@@ -3372,32 +5544,6 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
-      "id": "os-deslocamento-preenchido",
-      "categoria": "ordens-servico",
-      "titulo": "Como lançar o deslocamento (ida e volta) na OS sem digitar tudo de novo?",
-      "tags": [
-        "deslocamento",
-        "trecho",
-        "viagem",
-        "ida e volta",
-        "km",
-        "odômetro",
-        "destino",
-        "cidade",
-        "uf",
-        "registros"
-      ],
-      "passos": [
-        "Abra a OS, vá na aba **Registros** e escolha **Deslocamento**. Clique em **Adicionar**.",
-        "No **primeiro trecho (ida)** o sistema já preenche a cidade de saída com a cidade da sua empresa e o **Destino** com o **local de atendimento** informado na criação da OS (local, cidade e UF).",
-        "Nos **trechos seguintes**, a saída já vem com a cidade, a UF, o local e o **odômetro** de onde o trecho anterior chegou.",
-        "✅ Se o trecho anterior chegou no local de atendimento, o novo trecho é tratado como **volta**: o destino já vem com o ponto de partida do primeiro trecho.",
-        "Confira as datas, preencha as horas e o **Odômetro chegada** e clique em **Salvar**.",
-        "💡 Tudo continua editável — se a rota foi diferente (ex.: passou em outro cliente no caminho), é só alterar os campos antes de salvar.",
-        "💡 Nas **Despesas de viagem**, o campo **Cidade/UF** também já vem com a cidade do local de atendimento."
-      ]
-    },
-    {
       "id": "pneus-cadastrar",
       "categoria": "pneus",
       "titulo": "Como cadastrar um pneu novo no sistema?",
@@ -3412,7 +5558,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "OTR"
       ],
       "passos": [
-        "Acesse **Equipamentos → Pneus** no menu lateral.",
+        "Acesse **Equipamentos → Pneus** no menu.",
         "Clique em **Novo Pneu**.",
         "Informe a **Dimensão** (ex: 29.5R25 ou 33:00 R 51) — campo obrigatório.",
         "Informe a **Marca** e o **Modelo** do pneu.",
@@ -3634,6 +5780,31 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
+      "id": "equipamentos-inicio-cartoes",
+      "categoria": "equipamentos",
+      "titulo": "Onde encontro cada coisa em Equipamentos?",
+      "tags": [
+        "equipamentos",
+        "máquinas",
+        "alertas",
+        "manutenção",
+        "paradas",
+        "comboio",
+        "tanques",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Equipamentos**. Abre uma tela com os cartões **Todos os equipamentos**, **Alertas de manutenção**, **Máquinas paradas**, **Relatórios**, **Comboio de lubrificação**, **Tanques do pátio** e **Notificações**.",
+        "💡 **Alertas de manutenção** fica em destaque quando há manutenção vencida e **Máquinas paradas** mostra quantas estão paradas agora.",
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
+      ]
+    },
+    {
       "id": "maquina-parada-registrar",
       "categoria": "equipamentos",
       "titulo": "Como registrar um equipamento que quebrou na oficina?",
@@ -3647,7 +5818,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "parada"
       ],
       "passos": [
-        "Acesse **Equipamentos → Máquinas Paradas** no menu lateral.",
+        "Acesse **Equipamentos → Máquinas Paradas** no menu.",
         "Clique em **Nova Parada** e busque o equipamento por frota, modelo, placa ou patrimônio.",
         "Descreva o **motivo da parada** (ex: motor fundido, vazamento hidráulico).",
         "Escolha quem vai consertar: **Oficina Interna** ou **Fornecedor Externo**. Se for fornecedor, selecione o fornecedor e a especialidade (retífica, hidráulica, etc.).",
@@ -3716,7 +5887,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pedidos"
       ],
       "passos": [
-        "Acesse **Configurações > Marketplaces** no menu lateral.",
+        "Acesse **Configurações > Marketplaces** no menu.",
         "No card da Shopee, clique em **Conectar Shopee**.",
         "Você será redirecionado para a página da Shopee para autorizar o acesso. Faça login na sua conta de vendedor e clique em **Confirmar**.",
         "Após autorizar, o sistema retorna automaticamente ao ERP com a conexão ativa.",
@@ -3780,7 +5951,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pedidos"
       ],
       "passos": [
-        "Acesse **Configurações > Marketplaces** no menu lateral.",
+        "Acesse **Configurações > Marketplaces** no menu.",
         "No card do Mercado Livre, clique em **Conectar Mercado Livre**.",
         "Você será redirecionado para a página do Mercado Livre para autorizar o acesso. Faça login na sua conta de vendedor e clique em **Autorizar**.",
         "Após autorizar, o sistema retorna automaticamente ao ERP com a conexão ativa.",
@@ -3802,7 +5973,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "seller central"
       ],
       "passos": [
-        "Acesse **Configurações > Marketplaces** no menu lateral.",
+        "Acesse **Configurações > Marketplaces** no menu.",
         "No card da Amazon, clique em **Conectar Amazon**.",
         "Você será redirecionado para o Seller Central da Amazon para autorizar o acesso. Faça login na sua conta de vendedor e confirme a autorização.",
         "Após autorizar, o sistema retorna automaticamente ao ERP com a conexão ativa.",
@@ -3833,6 +6004,29 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
+      "id": "almoxarifado-inicio-cartoes",
+      "categoria": "almoxarifado",
+      "titulo": "Onde encontro cada coisa no Almoxarifado?",
+      "tags": [
+        "almoxarifado",
+        "requisição",
+        "material",
+        "solicitação de compra",
+        "estoque mínimo",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Almoxarifado**. Abre uma tela com os cartões **Painel**, **Requisições de material** e **Solicitações de compra**.",
+        "💡 Os cartões mostram quantas requisições estão em aberto, quantos itens estão abaixo do mínimo e quantas compras estão pendentes.",
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
+      ]
+    },
+    {
       "id": "almoxarifado-painel",
       "categoria": "almoxarifado",
       "titulo": "O que mostra o Painel do Almoxarifado?",
@@ -3846,7 +6040,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "solicitação de compra"
       ],
       "passos": [
-        "Acesse **Almoxarifado → Painel** no menu lateral para ver uma visão geral de tudo que está em aberto.",
+        "Acesse **Almoxarifado → Painel** no menu para ver uma visão geral de tudo que está em aberto.",
         "Os cartões no topo mostram: quantas requisições de material estão em aberto, quantas estão aguardando compra, quantas Solicitações de Compra aguardam aprovação e quantos itens estão com estoque abaixo do mínimo.",
         "A tabela **Estoque Abaixo do Mínimo** lista os produtos que precisam de reposição — só aparecem aqui produtos que têm um estoque mínimo configurado no cadastro.",
         "A lista **Solicitações de Compra Pendentes** mostra quem está aguardando aprovação de gerente; clique em qualquer linha pra ir direto pra tela de aprovação.",
@@ -3880,6 +6074,30 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Depois de aprovada, quando a mercadoria chegar e for conferida, quem recebe clica em **Concluir** para fechar a solicitação.",
         "⚠️ Item sem cadastro de produto (descrição livre) pode entrar na Solicitação de Compra normalmente. Se quiser cadastrar o produto antes, clique em **Cadastrar produto** ao lado do item — é um cadastro enxuto (sem custo, sem código interno manual) que já vincula o produto criado ao item automaticamente, com opção de registrar códigos equivalentes por marca (ex: mesmo filtro com código diferente na Komatsu, na MAN, na Tecfil).",
         "⚠️ A Solicitação de Compra é só um controle interno — ela não gera automaticamente uma Nota Fiscal de compra. Quando a peça chegar com nota fiscal do fornecedor, o lançamento da compra continua sendo feito normalmente em **Compras**, separado deste fluxo."
+      ]
+    },
+    {
+      "id": "patrimonio-inicio-cartoes",
+      "categoria": "patrimonio",
+      "titulo": "Onde encontro cada coisa no Patrimônio?",
+      "tags": [
+        "patrimônio",
+        "bens",
+        "movimentação",
+        "inspeção",
+        "aporte",
+        "desaporte",
+        "início",
+        "inicio",
+        "cartões",
+        "cartoes",
+        "abas",
+        "onde fica"
+      ],
+      "passos": [
+        "No menu, clique em **Patrimônio**. Abre uma tela com os cartões **Bens cadastrados**, **Lista geral**, **Movimentações** e **Inspeções aporte/desaporte**.",
+        "💡 As inspeções de aporte e desaporte (vistoria na entrega e na devolução) ficam aqui.",
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
       ]
     },
     {
@@ -3933,23 +6151,6 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
-      "id": "configuracoes-maquininha-cartao",
-      "categoria": "configuracoes",
-      "titulo": "Como cadastrar a maquininha de cartão?",
-      "tags": ["maquininha", "cartão", "cartao", "stone", "pos", "pix", "débito", "credito", "pagamento", "cobrar"],
-      "passos": [
-        "⚠️ A maquininha Stone precisa estar registrada num **CNPJ**, não em CPF de pessoa física. Se ela foi comprada/registrada no CPF de alguém, é preciso transferir o cadastro pra um CNPJ junto à Stone antes de seguir — sem isso, a Stone não libera as credenciais.",
-        "⚠️ As credenciais (Secret Key e Recipient ID) não vêm no suporte comum da maquininha ou do aplicativo — é preciso pedir acesso ao **Connect 2.0** direto pela Stone, pelo formulário **partner.stone.com.br/formulario** (é um cadastro de parceria de tecnologia, não um chamado de suporte). A Stone avalia e entra em contato com os próximos passos.",
-        "Acesse **Configurações → Minha Empresa** e role até a seção **Maquininhas de Cartão**.",
-        "Clique em **Nova Maquininha**.",
-        "Escolha o **Provedor** (hoje só a Stone processa cobrança de verdade — Cielo, Rede, GetNet e PagBank/PagSeguro já aparecem na lista, com campos de credencial pra deixar preenchido, mas ainda não cobram).",
-        "Preencha o **Apelido** (ex: \"Caixa 1\") e o **Número de Série** impresso na maquininha.",
-        "💡 Não precisa ter a Secret Key (Stone) ou o token de integração (demais operadoras) em mãos ainda pra salvar — dá pra cadastrar só com apelido e número de série, e completar a credencial depois. Sem a credencial, o cadastro fica salvo mas não consegue cobrar ainda.",
-        "Clique em **Salvar Maquininha**.",
-        "💡 Dá pra cadastrar mais de uma maquininha — na hora de cobrar, o sistema pergunta qual delas vai receber a cobrança."
-      ]
-    },
-    {
       "id": "vendas-cobrar-maquininha",
       "categoria": "vendas",
       "titulo": "Como cobrar o cliente com cartão na maquininha?",
@@ -4000,6 +6201,620 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Clique em **Baixar PDF** para salvar ou em **Imprimir** para mandar direto para a impressora.",
         "⚠️ A logo e o slogan que aparecem ao fundo vêm da **Configuração da Empresa**. Se a logo não aparecer, cadastre-a lá.",
         "✅ A etiqueta sai em folha A4, pronta para colar na embalagem."
+      ]
+    },
+    {
+      "id": "nfe-credito-icms-simples-csosn-101",
+      "categoria": "nfe",
+      "titulo": "Como emitir a nota permitindo o cliente aproveitar o crédito de ICMS?",
+      "tags": [
+        "csosn 101",
+        "crédito de icms",
+        "aproveitamento de crédito",
+        "artigo 23",
+        "lc 123",
+        "simples nacional",
+        "cst",
+        "nota recusada",
+        "alíquota de crédito"
+      ],
+      "passos": [
+        "Use quando o cliente (normalmente empresa do regime normal) pede para aproveitar o crédito de ICMS da sua nota.",
+        "Na tela da NF-e, na coluna **Sit. Tributária** do item, escolha **101**.",
+        "Aparece o campo **Alíquota de crédito de ICMS (CSOSN 101)**: informe a alíquota do mês que a contabilidade passar (ex.: 2,75). O sistema lembra a última usada.",
+        "✅ O valor do crédito é calculado sozinho e o texto \"PERMITE O APROVEITAMENTO DO CREDITO DE ICMS NO VALOR DE R$ ... NOS TERMOS DO ARTIGO 23 DA LC 123\" entra automático nas informações complementares.",
+        "💡 Não precisa digitar esse texto nas observações. Se já estiver digitado, o sistema troca pelo calculado para não duplicar.",
+        "⚠️ Sem a alíquota preenchida, o sistema não deixa transmitir a nota com CSOSN 101."
+      ]
+    },
+    {
+      "id": "os-deslocamento-preenchido",
+      "categoria": "ordens-servico",
+      "titulo": "Como lançar o deslocamento (ida e volta) na OS sem digitar tudo de novo?",
+      "tags": [
+        "deslocamento",
+        "trecho",
+        "viagem",
+        "ida e volta",
+        "km",
+        "odômetro",
+        "destino",
+        "cidade",
+        "uf",
+        "registros"
+      ],
+      "passos": [
+        "Abra a OS, vá na aba **Registros** e escolha **Deslocamento**. Clique em **Adicionar**.",
+        "No **primeiro trecho (ida)** o sistema já preenche a cidade de saída com a cidade da sua empresa e o **Destino** com o **local de atendimento** informado na criação da OS (local, cidade e UF).",
+        "Nos **trechos seguintes**, a saída já vem com a cidade, a UF, o local e o **odômetro** de onde o trecho anterior chegou.",
+        "✅ Se o trecho anterior chegou no local de atendimento, o novo trecho é tratado como **volta**: o destino já vem com o ponto de partida do primeiro trecho.",
+        "Confira as datas, preencha as horas e o **Odômetro chegada** e clique em **Salvar**.",
+        "💡 Tudo continua editável — se a rota foi diferente (ex.: passou em outro cliente no caminho), é só alterar os campos antes de salvar.",
+        "💡 Nas **Despesas de viagem**, o campo **Cidade/UF** também já vem com a cidade do local de atendimento."
+      ]
+    },
+    {
+      "id": "inspecao-aporte-desaporte",
+      "categoria": "patrimonio",
+      "titulo": "Como fazer a inspeção de chegada ou saída de um equipamento?",
+      "tags": [
+        "aporte",
+        "desaporte",
+        "inspeção",
+        "checklist",
+        "chegada",
+        "saída",
+        "entrega",
+        "devolução",
+        "equipamento novo",
+        "formulário em branco",
+        "imprimir",
+        "horímetro",
+        "km"
+      ],
+      "passos": [
+        "Acesse **Patrimônio → Inspeções Aporte/Desaporte** e clique em **Nova Inspeção**.",
+        "Escolha o **Tipo**: **Aporte** quando o equipamento chega, **Desaporte** quando ele sai.",
+        "No aporte de um equipamento que ainda não está no sistema, deixe marcado **Novo (ainda não está na base)** e preencha marca, modelo, série, ano, **Rodagem** (pneu ou esteira), placa, frota e patrimônio. Se ele já estiver cadastrado, marque **Já cadastrado** e escolha na lista.",
+        "No desaporte, escolha o equipamento na lista. O **Horímetro** (ou **Km**) já vem preenchido com o do último abastecimento: confira no painel e corrija se mudou.",
+        "Escolha a **Categoria do checklist** (ex: Maquinários / Veículos), se ela não vier preenchida.",
+        "Clique em **Preencher no sistema** para marcar o checklist na tela, ou em **Imprimir em branco** para levar o formulário a campo e preencher à mão.",
+        "💡 Cada item tem o seu jeito de marcar: peças usam **Normal / Regular / Crítico / Ausente** e os problemas daquela peça (ex.: filtro de ar: **Sujo**, **Amassado**, **Rasgado**); medições (pressão, temperatura) usam **Baixa / Normal / Alta** e o valor lido; e itens como alarmes e faróis usam **Funciona / Com falha / Não funciona**.",
+        "💡 A rodagem vem do cadastro do equipamento. Se ele ainda não tiver, a tela pergunta uma vez em **Rodagem do equipamento** e grava no cadastro. A inspeção mostra só os itens da rodagem: equipamento de pneu não mostra roletes, sapatas e corrente de esteira, e equipamento de esteira não mostra pneus, estepe e macaco.",
+        "💡 No desaporte, cada item mostra como estava no aporte. O que piorou fica destacado em vermelho e o PDF sai com as duas colunas lado a lado, mais as horas trabalhadas (ou km rodados) entre a entrada e a saída.",
+        "💡 Depois de criada, dá para corrigir o **Horímetro** (ou **Km**) e a **Data da inspeção** no quadro **Dados da inspeção**, no topo da tela. O link **Usar o do último abastecimento** preenche o valor sozinho e **Editar dados do equipamento** abre o cadastro (marca, série, placa etc.).",
+        "✅ No aporte de equipamento novo, ele já fica cadastrado em **Equipamentos**, e no desaporte é só escolher ele na lista."
+      ]
+    },
+    {
+      "id": "inspecao-checklist-itens",
+      "categoria": "patrimonio",
+      "titulo": "Como mudar o que pode ser marcado em cada item da inspeção?",
+      "tags": [
+        "checklist",
+        "itens do checklist",
+        "ocorrências",
+        "problemas",
+        "vazamento",
+        "sujo",
+        "medição",
+        "pressão",
+        "funcionamento",
+        "aporte",
+        "desaporte"
+      ],
+      "passos": [
+        "Acesse **Patrimônio → Itens do Checklist**.",
+        "Escolha a categoria no topo (ex: **Maquinários / Veículos**).",
+        "Em cada item, escolha a **Avaliação**: **Peça / componente**, **Medição** ou **Funcionamento**.",
+        "Use **Mostrar itens de: Todos / Pneu / Esteira** no topo para ver só os itens de um tipo de equipamento. Os itens que valem só para pneu ou só para esteira têm uma etiqueta **Pneu** ou **Esteira** ao lado do nome, que dá para trocar se precisar.",
+        "Nas peças, ajuste as **Ocorrências**: clique no **x** para tirar um problema que não faz sentido ou em **+ adicionar** para incluir outro.",
+        "💡 Use **Aporte em branco**, **Desaporte em branco** ou **Baixar lista (PDF)** no topo da tela para imprimir.",
+        "✅ Cada mudança é salva na hora e vale para as próximas inspeções e formulários impressos.",
+        "⚠️ Inspeções já feitas não mudam."
+      ]
+    },
+    {
+      "id": "licitacoes-montar-perfil",
+      "categoria": "licitacoes",
+      "titulo": "Como escolher quais licitações o sistema vai procurar para mim?",
+      "tags": [
+        "licitação",
+        "licitações",
+        "edital",
+        "pregão",
+        "PNCP",
+        "perfil de interesse",
+        "palavras-chave",
+        "governo",
+        "prefeitura",
+        "órgão público",
+        "ramo"
+      ],
+      "passos": [
+        "Abra **Licitações** no menu e clique em **Perfil de interesse**.",
+        "No alto aparece o **ramo da empresa**, lido das atividades do CNPJ. Embaixo das caixas de texto ficam as sugestões de palavras, montadas pelo ramo e pelos produtos que você mais vende: clique numa sugestão para incluir.",
+        "Em **Palavras-chave**, escreva uma palavra ou expressão por linha (ex.: **capota**, **fibra de vidro**, **locação de sistema**). Plural e acento não importam.",
+        "Em **Palavras de exclusão**, coloque o que parece mas não é do seu ramo (ex.: **capota marítima**). Item com essas palavras é ignorado.",
+        "Marque os **estados** onde a empresa atende. Sem nenhum marcado, a busca é no Brasil inteiro.",
+        "Se quiser, informe a **faixa de valor** dos itens que interessam.",
+        "Deixe ligado **Monitorar editais todos os dias** e clique em **Salvar**.",
+        "💡 O edital só entra na lista quando algum **item** dele tem uma das palavras-chave. Isso corta muito ruído, como uma picape que vem com capota.",
+        "✅ A busca roda sozinha todo dia de manhã. Para ver na hora, use **Buscar agora** na lista."
+      ]
+    },
+    {
+      "id": "licitacoes-acompanhar",
+      "categoria": "licitacoes",
+      "titulo": "Como acompanhar uma licitação que me interessou?",
+      "tags": [
+        "licitação",
+        "edital",
+        "acompanhar",
+        "situação",
+        "proposta",
+        "ganhei",
+        "descartar",
+        "prazo",
+        "anotações"
+      ],
+      "passos": [
+        "Em **Licitações**, a aba **Abertos** mostra os editais que ainda recebem proposta, do que mais combina com o seu ramo para o que menos combina.",
+        "A coluna **Combina** vai de 0 a 100. Sobe quando vários itens batem, quando a palavra está no objeto do edital, quando o item é igual ao que você já vende e quando o item é exclusivo para microempresa (ME/EPP).",
+        "Clique no edital para ver os **itens do seu ramo**, com quantidade e valor estimado.",
+        "Em **Andamento**, marque como **Tenho interesse**, **Vou participar**, **Proposta enviada**, **Ganhei**, **Não ganhei** ou **Descartado**.",
+        "Use **Anotações** para guardar documentos pedidos, preço que pretende ofertar ou contato no órgão.",
+        "⚠️ Fique de olho no prazo: a lista avisa quando faltam 3 dias ou menos.",
+        "💡 A aba **Em andamento** junta tudo que você marcou como interesse, participação ou proposta enviada."
+      ]
+    },
+    {
+      "id": "licitacoes-enviar-proposta",
+      "categoria": "licitacoes",
+      "titulo": "Consigo enviar a proposta da licitação pelo sistema?",
+      "tags": [
+        "proposta",
+        "enviar proposta",
+        "licitação",
+        "pregão",
+        "compras.gov",
+        "plataforma",
+        "lance"
+      ],
+      "passos": [
+        "Não. O sistema procura e organiza os editais, mas a proposta é enviada na plataforma que o órgão escolheu (Compras.gov.br, BLL, Licitações-e, Portal de Compras Públicas e outras).",
+        "No edital, clique em **Abrir edital no PNCP**: lá estão os arquivos do edital e a indicação da plataforma.",
+        "⚠️ Cada plataforma pede cadastro próprio da empresa. Faça o cadastro com antecedência, porque alguns levam dias para serem aprovados.",
+        "✅ Depois de enviar, volte ao sistema e marque **Proposta enviada** para não perder o acompanhamento."
+      ]
+    },
+    {
+      "id": "licitacoes-documentos-certidoes",
+      "categoria": "licitacoes",
+      "titulo": "Como ver o edital e as certidões que a licitação pede?",
+      "tags": [
+        "edital",
+        "certidões",
+        "certidão",
+        "habilitação",
+        "documentos",
+        "CND",
+        "FGTS",
+        "CNDT",
+        "falência",
+        "atestado",
+        "SICAF",
+        "plataforma",
+        "baixar edital",
+        "prova de conceito"
+      ],
+      "passos": [
+        "Em **Licitações**, abra o edital e clique em **Ler edital e listar exigências**. O sistema baixa o edital no PNCP e lê o texto (leva de 5 a 30 segundos).",
+        "Em **Documentos do edital** ficam todos os arquivos publicados (edital, termo de referência, anexos, retificações): clique para baixar.",
+        "O botão **Plataforma da proposta** abre o processo no site onde a proposta é enviada (Compras.gov.br, BLL, Portal de Compras Públicas e outros).",
+        "Em **Habilitação** aparecem as certidões e documentos pedidos, separados por grupo: jurídica, fiscal e trabalhista, econômico-financeira, técnica e declarações.",
+        "Clique no nome do documento para ver a **frase do edital** onde ele foi pedido.",
+        "Marque a caixinha dos documentos que a empresa **já tem em dia**. O contador mostra quantos estão prontos.",
+        "Use **Ler a seção de habilitação do edital** para ler o trecho completo sem abrir o PDF.",
+        "💡 Retificações também são lidas: se uma alteração do edital passou a pedir prova de conceito, por exemplo, ela aparece na lista.",
+        "⚠️ A lista é montada a partir do texto do edital e pode ter falta ou sobra. Confira sempre no edital completo antes de enviar a proposta.",
+        "⚠️ Edital escaneado (imagem) ou em ZIP/Word não pode ser lido automaticamente: o sistema avisa e você abre o arquivo pelo link."
+      ]
+    },
+    {
+      "id": "licitacoes-aviso-email",
+      "categoria": "licitacoes",
+      "titulo": "Como receber por e-mail as licitações que combinam com a empresa?",
+      "tags": [
+        "e-mail",
+        "email",
+        "aviso",
+        "alerta",
+        "notificação",
+        "licitação",
+        "edital",
+        "nota",
+        "combina"
+      ],
+      "passos": [
+        "Abra **Licitações** › **Perfil de interesse** e desça até **Aviso por e-mail**.",
+        "Deixe marcado **Avisar por e-mail** e escolha a **nota mínima** (de 50 a 90). A nota é a mesma da coluna **Combina** da lista.",
+        "O aviso vai para o **e-mail da empresa** cadastrado em Configurações › Empresa. Clique em **Salvar**.",
+        "✅ Depois de cada busca (todo dia de manhã ou no Buscar agora), chega um único e-mail com a lista dos editais novos acima da nota, com valor estimado, prazo e links para o ERP e para o edital.",
+        "💡 Cada edital é avisado **uma vez só**. Edital descartado ou com prazo encerrado não é enviado.",
+        "💡 Os editais que encerram em até 3 dias aparecem primeiro, com o aviso em vermelho.",
+        "💡 70 é um bom começo. Se vierem e-mails demais, suba a nota; se não chegar nada por muitos dias, baixe para 60.",
+        "⚠️ Sem e-mail no cadastro da empresa, o aviso não é enviado e a tela do perfil mostra um alerta."
+      ]
+    },
+    {
+      "id": "compra-lotes-nfe-fornecedor",
+      "categoria": "compras",
+      "titulo": "Os lotes da nota do fornecedor entram sozinhos no estoque?",
+      "tags": [
+        "lote",
+        "rastro",
+        "importar nota",
+        "nf-e de compra",
+        "validade",
+        "anvisa",
+        "entrada"
+      ],
+      "passos": [
+        "Sim, para empresas com o Módulo ANVISA ativo. Ao importar a NF-e de compra, cada item que o fornecedor mandou com lote mostra uma etiqueta roxa com o número do lote, a quantidade e a validade.",
+        "Ao confirmar a importação, os lotes são criados em **Estoque → Controle de Lotes** com a validade, a data de fabricação e o custo da nota. Se o lote já existia, a quantidade é somada a ele.",
+        "Se você converter caixas em unidades na importação, a quantidade dos lotes também é convertida.",
+        "✅ O produto que chega com lote passa a ter **Controla lote (ANVISA)** marcado no cadastro.",
+        "⚠️ Se a compra for excluída, os lotes dela saem do saldo. Se algum desses lotes já foi vendido, a exclusão é bloqueada."
+      ]
+    },
+    {
+      "id": "produto-controla-lote",
+      "categoria": "produtos",
+      "titulo": "Como faço para um produto só sair com lote?",
+      "tags": [
+        "controla lote",
+        "anvisa",
+        "lote obrigatório",
+        "produto",
+        "rastreabilidade"
+      ],
+      "passos": [
+        "Abra o cadastro do produto e marque **Controla lote (ANVISA)**.",
+        "Com essa marcação, a separação do pedido só é concluída quando a quantidade toda do produto estiver distribuída em lotes dentro da validade.",
+        "💡 O campo aparece só para empresas com o Módulo ANVISA ativo, e é marcado sozinho quando a nota do fornecedor chega com lote."
+      ]
+    },
+    {
+      "id": "orcamento-vitrine-promocoes",
+      "categoria": "vendas",
+      "titulo": "Como ver no orçamento os produtos em promoção ou perto de vencer?",
+      "tags": [
+        "promoção",
+        "vitrine",
+        "ofereça também",
+        "vencimento",
+        "validade",
+        "lote vencendo",
+        "oferecer",
+        "desconto",
+        "orçamento"
+      ],
+      "passos": [
+        "Ao montar um orçamento de produto, aparece acima da lista de itens a faixa amarela **Ofereça também**.",
+        "Ela mostra os produtos em promoção (preço de tabela riscado e preço da promoção) e os que têm lote perto do vencimento, com o lote, a validade e a quantidade.",
+        "Clique em **Incluir com promoção** para colocar o produto no orçamento já com o preço da promoção.",
+        "💡 A faixa pode ser recolhida clicando no título. Ela some quando não há nada para oferecer.",
+        "⚠️ Lote vencido e produto sem estoque não aparecem.",
+        "💡 O prazo de \"perto do vencimento\" é o mesmo do aviso de lotes da empresa (90 dias se não for alterado)."
+      ]
+    },
+    {
+      "id": "painel-lotes-vencendo",
+      "categoria": "produtos",
+      "titulo": "Como sei quais lotes precisam de promoção ou sair da venda?",
+      "tags": [
+        "lote vencido",
+        "vencendo",
+        "validade",
+        "promoção",
+        "painel",
+        "aviso",
+        "gerente"
+      ],
+      "passos": [
+        "No **Dashboard**, o cartão de lotes separa o que precisa de atenção em três linhas.",
+        "Em vermelho, **vencidos**: retire da venda (eles já não saem na separação).",
+        "Em laranja, **vencendo sem promoção**: avalie criar uma promoção para vender antes de vencer.",
+        "Em amarelo, **em promoção**: já estão sendo oferecidos aos vendedores no orçamento.",
+        "Clique no cartão para abrir **Estoque → Controle de Lotes**, onde há o botão para criar a promoção do lote.",
+        "✅ Toda segunda de manhã a mesma lista também chega por e-mail para administradores, gerentes, estoque e compras."
+      ]
+    },
+    {
+      "id": "vendedor-painel",
+      "categoria": "vendas",
+      "titulo": "O que o vendedor vê no painel?",
+      "tags": [
+        "painel do vendedor",
+        "dashboard vendedor",
+        "orçamentos para cobrar",
+        "clientes para reativar",
+        "mais vendidos",
+        "vendedor",
+        "meta"
+      ],
+      "passos": [
+        "Ao entrar, o vendedor vê as vendas dele (hoje e no mês) e quanto isso representa do total da empresa.",
+        "Também vê o total de vendas e de orçamentos da empresa no mês. Nenhum valor do financeiro (contas a pagar ou a receber) aparece para o vendedor.",
+        "**Orçamentos para cobrar**: os orçamentos abertos dele que vencem nos próximos 7 dias, com o telefone do cliente.",
+        "**Clientes para reativar**: clientes que compraram dele e estão há mais de 60 dias sem pedido.",
+        "**Mais vendidos da empresa** (últimos 30 dias) e **Ofereça também** (promoções e lotes perto do vencimento) ajudam a oferecer mais itens no pedido.",
+        "💡 Clique no orçamento ou no cliente da lista para abrir direto."
+      ]
+    },
+    {
+      "id": "vendas-links-whatsapp-origem",
+      "categoria": "vendas",
+      "titulo": "Como saber de onde vêm os clientes que me chamam no WhatsApp?",
+      "tags": [
+        "whatsapp",
+        "link",
+        "link curto",
+        "origem",
+        "instagram",
+        "facebook",
+        "panfleto",
+        "divulgação",
+        "marketing",
+        "propaganda",
+        "rádio",
+        "qr code",
+        "de onde veio",
+        "campanha"
+      ],
+      "passos": [
+        "Abra **Vendas › Links de WhatsApp** (empresas só de serviço: **Serviços › Links de WhatsApp**) e clique em **Novo link**.",
+        "Em **Onde vai divulgar** escreva o lugar (ex.: Instagram, Panfleto da feira) ou toque numa das sugestões.",
+        "Confira o **WhatsApp que vai receber** — já vem o telefone da empresa, mas pode ser o de um vendedor.",
+        "Ao tocar numa sugestão, a **Frase que já vem escrita** é preenchida sozinha (ex.: \"Olá! Ouvi vocês na rádio.\"). Você pode trocar pela sua.",
+        "Clique em **Salvar** e depois no botão de copiar para colocar o link na bio, no post ou no anúncio.",
+        "✅ Quem clicar abre o WhatsApp da empresa com a frase pronta — você já sabe de onde a pessoa veio antes de responder.",
+        "💡 Crie um link para cada lugar (Instagram, Facebook, panfleto, cartão de visita). Assim a lista mostra qual divulgação traz mais gente.",
+        "⚠️ A contagem mostra quantas pessoas **abriram** o WhatsApp pelo link, não quantas mandaram mensagem ou compraram."
+      ]
+    },
+    {
+      "id": "vendas-links-whatsapp-qr-code",
+      "categoria": "vendas",
+      "titulo": "Como colocar um QR Code do WhatsApp no panfleto ou no balcão?",
+      "tags": [
+        "qr code",
+        "qrcode",
+        "panfleto",
+        "cartão de visita",
+        "imprimir",
+        "balcão",
+        "whatsapp",
+        "código"
+      ],
+      "passos": [
+        "Em **Vendas › Links de WhatsApp**, crie um link só para o material impresso (ex.: \"Panfleto\").",
+        "Clique no ícone de **QR Code** ao lado do link e depois em **Baixar imagem do QR Code**.",
+        "Mande a imagem para a gráfica ou cole na arte do panfleto, cartão ou adesivo do balcão.",
+        "✅ Quem apontar a câmera do celular abre o WhatsApp da empresa direto, e o clique entra na contagem do panfleto.",
+        "💡 Se o material sair de circulação, use o botão de **desativar**: quem abrir verá que o link não está mais disponível."
+      ]
+    },
+    {
+      "id": "simples-apuracao-mensal",
+      "categoria": "nfe",
+      "titulo": "Como sei quanto vou pagar de DAS e o que digitar no PGDAS-D?",
+      "tags": [
+        "simples nacional",
+        "das",
+        "pgdas",
+        "pgdas-d",
+        "imposto do mês",
+        "guia do simples",
+        "vencimento do das",
+        "feriado",
+        "apuração",
+        "rbt12",
+        "alíquota",
+        "anexo",
+        "faturamento do mês",
+        "declaração mensal",
+        "fator r"
+      ],
+      "passos": [
+        "No menu **Fiscal**, abra **Apuração do Simples** e escolha o **Mês** (o sistema já abre no mês passado, que é o que vence no dia 20).",
+        "Os quadros do topo mostram a **Receita** do mês, o **RBT12** (faturamento dos 12 meses anteriores), o **DAS estimado** e o **Vencimento**.",
+        "💡 O **Vencimento** já considera fim de semana e feriado nacional: se o dia 20 cair num dia sem banco (como 20/11, Consciência Negra), a data passa para o primeiro dia útil seguinte, igual à guia do PGDAS-D.",
+        "Em **O que digitar no PGDAS-D** aparecem as atividades que você deve marcar no portal e a receita de cada uma. Clique na linha para ver o valor de cada imposto.",
+        "Em **Notas do mês** você confere nota por nota o que entrou na receita e o que ficou de fora (remessas, devoluções de compra, canceladas e notas de homologação).",
+        "💡 Se você começou a usar o sistema há menos de 12 meses, informe o faturamento dos meses anteriores em **Receitas anteriores** — o valor de cada mês está no extrato do PGDAS-D. Sem isso, a alíquota calculada fica menor que a real.",
+        "⚠️ É uma prévia para conferência: nada é enviado à Receita. Confira com o seu contador antes de transmitir a declaração."
+      ]
+    },
+    {
+      "id": "simples-revisao-5-anos",
+      "categoria": "nfe",
+      "titulo": "Paguei Simples Nacional a mais nos últimos anos? Como confiro?",
+      "tags": [
+        "simples nacional",
+        "restituição",
+        "pago a mais",
+        "revisão",
+        "retificar",
+        "retificação",
+        "pgdas-d",
+        "extrato",
+        "das",
+        "5 anos",
+        "anexo errado",
+        "recuperar imposto"
+      ],
+      "passos": [
+        "No portal do Simples Nacional, entre no **PGDAS-D**, abra **Consultar Declarações**, escolha o ano e clique em **Imprimir Extrato** em cada mês. Salve os PDFs numa pasta.",
+        "No menu **Fiscal**, abra **Revisão dos últimos 5 anos** e clique em **Importar extratos do PGDAS-D**. Selecione todos os PDFs de uma vez.",
+        "Os quadros do topo mostram o total declarado, quanto deveria ter sido e a diferença, separada em **Receita Federal**, **ISS da prefeitura** e **ICMS do estado**.",
+        "Na tabela, cada mês mostra como a receita foi declarada e o valor correto. Clique no mês para ver imposto por imposto.",
+        "Na coluna **Pagamento**, confira se o mês foi pago. O extrato só reconhece o DAS gerado na própria declaração — se você pagou por outro DAS (por exemplo, em atraso), marque **Pago**.",
+        "⚠️ Ao corrigir venda de mercadoria declarada como serviço, o ISS sai e entra o ICMS do estado, com multa e juros. O quadro **ICMS que passa a ser devido** mostra esse valor.",
+        "⚠️ O prazo para pedir de volta é de 5 anos. Meses em vermelho na coluna **Prazo** vencem nos próximos 3 meses.",
+        "💡 Use **Imprimir** para levar o relatório ao seu contador antes de retificar as declarações."
+      ]
+    },
+    {
+      "id": "nfe-homologacao-sem-valor",
+      "categoria": "nfe",
+      "titulo": "O que significa a etiqueta \"Homologação – sem valor fiscal\" na nota?",
+      "tags": [
+        "homologação",
+        "homologacao",
+        "teste",
+        "sem valor fiscal",
+        "nota de teste",
+        "ambiente",
+        "produção",
+        "nota não vale"
+      ],
+      "passos": [
+        "A nota foi emitida no ambiente de teste da SEFAZ. Para a SEFAZ ela não existe: não serve como documento para o cliente e não conta no faturamento.",
+        "Isso acontece quando a empresa está configurada em **homologação** (usado para testes) no momento da emissão.",
+        "⚠️ Se a venda foi real, volte a configuração para **produção** e emita uma nova nota para o cliente.",
+        "✅ Essas notas ficam fora do total de notas emitidas e da apuração do Simples automaticamente."
+      ]
+    },
+    {
+      "id": "nfe-dados-pagamento-cartao-pix",
+      "categoria": "nfe",
+      "titulo": "Como informar na nota os dados do pagamento em cartão ou PIX?",
+      "tags": [
+        "cartão",
+        "pix",
+        "maquininha",
+        "tef",
+        "autorização",
+        "comprovante",
+        "goiás",
+        "in 1608",
+        "pagamento eletrônico",
+        "vincular pagamento"
+      ],
+      "passos": [
+        "Na emissão da NF-e, em **Dados sobre a Nota Fiscal**, escolha a **Forma de pagamento** (cartão de crédito, débito ou PIX).",
+        "No bloco **Dados do pagamento**, em **Como foi recebido**, escolha **Integrado ao sistema** ou **Não integrado (maquininha avulsa)**.",
+        "Copie do comprovante a **Data do pagamento**, o **Código de autorização** (cartão) ou o **Identificador da transação** (PIX), o **CNPJ da maquininha** ou do banco e o **CNPJ de quem recebeu** (sua empresa).",
+        "No cartão, informe também a **Bandeira** e o **Terminal**, se aparecerem no comprovante.",
+        "⚠️ Em Goiás, a IN 1.608/2025 exige que pagamento em cartão e PIX esteja vinculado à nota. Boleto não entra na regra.",
+        "💡 O PIX por chave (estático) não aceita esses dados na NF-e — só o PIX gerado com QR Code dinâmico.",
+        "✅ Os dados saem no XML da nota e o sistema avisa antes de transmitir se faltar algo em pagamento por cartão ou PIX.",
+        "💡 Se a venda foi cobrada na maquininha Stone ligada ao sistema, a nota já nasce com esses dados preenchidos."
+      ]
+    },
+    {
+      "id": "nfe-pagamento-depois-da-nota-econf",
+      "categoria": "nfe",
+      "titulo": "Como registrar na nota um PIX ou cartão que o cliente pagou depois?",
+      "tags": [
+        "conciliação financeira",
+        "econf",
+        "pagamento depois",
+        "pix depois",
+        "venda a prazo",
+        "goiás",
+        "in 1608",
+        "vincular pagamento",
+        "nota já emitida"
+      ],
+      "passos": [
+        "Abra a nota fiscal já autorizada em **Notas fiscais de produto** → **Detalhes**.",
+        "Na seção **Pagamentos recebidos depois da nota**, clique em **Registrar pagamento**.",
+        "Escolha a **Forma de pagamento**, confira o **Valor pago** e a **Data do pagamento** e copie do comprovante o **Identificador da transação** (PIX) ou o **Código de autorização** (cartão).",
+        "Informe o **CNPJ do banco** ou da maquininha e o **CNPJ de quem recebeu** (sua empresa).",
+        "Clique em **Registrar na SEFAZ** e depois em **Confirmar e enviar à SEFAZ**.",
+        "✅ O registro aparece na lista com o protocolo da SEFAZ e o botão **XML** para baixar o arquivo.",
+        "⚠️ Em Goiás (IN 1.608/2025) é obrigatório para PIX e cartão pagos depois da emissão. Boleto não precisa.",
+        "💡 Registrou errado? Use **Cancelar** na linha do pagamento e registre de novo."
+      ]
+    },
+    {
+      "id": "listas-quantas-linhas-por-pagina",
+      "categoria": "clientes",
+      "titulo": "Como escolho quantas linhas aparecem na lista?",
+      "tags": [
+        "linhas",
+        "página",
+        "paginação",
+        "exibindo",
+        "automático",
+        "quantidade",
+        "lista",
+        "tela pequena",
+        "TV",
+        "notebook",
+        "rodapé",
+        "clientes",
+        "fornecedores",
+        "produtos",
+        "categorias"
+      ],
+      "passos": [
+        "No rodapé da lista, ao lado de **Exibindo**, fica a quantidade de linhas por página.",
+        "Em **Automático**, o sistema mostra as linhas que cabem na sua tela. O número entre parênteses diz quantas são.",
+        "💡 No notebook e na TV a quantidade pode ser diferente: cada tela mostra o que cabe, sem esconder a última linha.",
+        "Se preferir um número fixo, escolha **10**, **20**, **50** ou **100**. Aí a lista pode ficar maior que a tela e você rola para ver o resto.",
+        "✅ Cada lista lembra a sua escolha na próxima vez que você abrir."
+      ]
+    },
+    {
+      "id": "checklist-abrir-fechar-secoes",
+      "categoria": "patrimonio",
+      "titulo": "Como abro e fecho as seções dos itens do checklist?",
+      "tags": [
+        "checklist",
+        "itens do checklist",
+        "seção",
+        "motor",
+        "transmissão",
+        "abrir",
+        "fechar",
+        "aporte",
+        "desaporte",
+        "inspeção"
+      ],
+      "passos": [
+        "Abra **Cadastros** › **Itens do checklist**.",
+        "As seções (Motores, Transmissões, Comandos finais...) começam fechadas, com a quantidade de itens ao lado.",
+        "Clique no nome da seção para abrir e ver os itens. Clique de novo para fechar.",
+        "💡 Use **Abrir todas** ou **Fechar todas**, acima das seções, para fazer isso de uma vez."
+      ]
+    },
+    {
+      "id": "fiscal-painel-clientes",
+      "categoria": "nfe",
+      "titulo": "Como ver o Simples de todos os meus clientes numa tela só?",
+      "tags": [
+        "painel dos clientes",
+        "contador",
+        "escritório contábil",
+        "clientes",
+        "DAS de todos",
+        "fechamento do mês",
+        "alertas",
+        "fator r",
+        "sublimite",
+        "faixa"
+      ],
+      "passos": [
+        "Primeiro, cadastre a empresa de cada cliente em **Escritório › Clientes › Novo cliente**. Se o cliente já usa o KomTec Pro, clique em **Cliente que já usa o sistema**: o administrador dele aprova pelo e-mail.",
+        "Abra **Fiscal › Painel dos clientes** e escolha o **Mês** que você quer fechar.",
+        "A tabela mostra, para cada empresa, a **Receita do mês**, o **RBT12**, a **Faixa**, o **DAS estimado** e o **Vencimento**.",
+        "⚠️ A coluna **Alertas** avisa quando o fator r está abaixo de 28%, quando a empresa está perto da próxima faixa ou do sublimite de R$ 3,6 milhões e quando o DAS está vencendo.",
+        "💡 Use **Pesquisar por nome ou CNPJ** para achar um cliente, ou marque **Só empresas com alerta** para ver só quem precisa de atenção.",
+        "✅ Clique na linha de uma empresa para abrir a **Apuração do Simples** dela, já dentro da empresa certa (a faixa azul no topo mostra qual é)."
       ]
     }
   ]
