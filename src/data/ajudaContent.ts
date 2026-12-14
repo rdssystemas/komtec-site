@@ -1,4 +1,4 @@
-// Gerado a partir de komtec-frontend/src/data/ajuda.json (última sincronização: 2026-12-04).
+// Gerado a partir de komtec-frontend/src/data/ajuda.json (última sincronização: 2026-12-14).
 // Ao atualizar a Central de Ajuda do sistema, sincronizar aqui também (ver CLAUDE.md).
 
 export interface AjudaArtigo {
@@ -142,6 +142,12 @@ export const AJUDA_CONTENT: AjudaContent = {
       "label": "Recursos Humanos",
       "icone": "🪪",
       "descricao": "Funcionários, férias, benefícios, movimento do mês, ponto, holerite e rescisão."
+    },
+    {
+      "id": "contabilidade",
+      "label": "Contabilidade",
+      "icone": "📒",
+      "descricao": "Contabilidade"
     }
   ],
   "artigos": [
@@ -392,6 +398,204 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 Não precisa ter a Secret Key (Stone) ou o token de integração (demais operadoras) em mãos ainda pra salvar — dá pra cadastrar só com apelido e número de série, e completar a credencial depois. Sem a credencial, o cadastro fica salvo mas não consegue cobrar ainda.",
         "Clique em **Salvar Maquininha**.",
         "💡 Dá pra cadastrar mais de uma maquininha — na hora de cobrar, o sistema pergunta qual delas vai receber a cobrança."
+      ]
+    },
+    {
+      "id": "contabil-plano-de-contas",
+      "categoria": "contabilidade",
+      "titulo": "Como montar o plano de contas da empresa?",
+      "tags": [
+        "plano de contas",
+        "contas contábeis",
+        "contabilidade",
+        "modelo",
+        "conta analítica",
+        "conta sintética",
+        "natureza",
+        "ativo",
+        "passivo"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Plano de contas**.",
+        "Se a empresa ainda não tem plano, escolha um modelo pronto: **Comércio**, **Prestação de serviços** ou **Comércio e serviços**. As contas são criadas na hora.",
+        "Para criar uma conta nova, clique no **+** da conta onde ela vai ficar. O sistema já sugere o próximo **Código**; preencha o **Nome** e salve.",
+        "💡 **Sintética** é a conta que agrupa outras (ex.: DISPONÍVEL). **Analítica** é a que recebe lançamento (ex.: CAIXA GERAL).",
+        "💡 A **Natureza** já vem certa pelo grupo. Mude só nas contas redutoras, como (-) DEPRECIAÇÃO ACUMULADA, que é credora dentro do ativo.",
+        "⚠️ Conta que já tem lançamento não pode ser excluída. Use o botão de **Inativar**: ela some dos lançamentos novos e o histórico continua."
+      ]
+    },
+    {
+      "id": "contabil-novo-lancamento",
+      "categoria": "contabilidade",
+      "titulo": "Como fazer um lançamento contábil?",
+      "tags": [
+        "lançamento",
+        "lancamento contabil",
+        "débito",
+        "crédito",
+        "partidas dobradas",
+        "escrituração",
+        "histórico",
+        "razão"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Novo lançamento**.",
+        "Preencha a **Data** e o **Histórico**. Ao digitar o histórico, aparecem os textos prontos dos históricos padrão.",
+        "Em cada linha, procure a **Conta** pelo código ou pelo nome, escolha **Débito** ou **Crédito** e digite o **Valor**.",
+        "💡 Para lançar em várias contas, clique em **Linha**. A linha nova já vem com o valor que falta para fechar.",
+        "💡 O botão **=** ao lado do valor põe naquela linha a diferença que falta.",
+        "✅ Quando o total a débito for igual ao total a crédito, aparece **Fechado** e o botão **Salvar** é liberado.",
+        "⚠️ Só contas analíticas e ativas recebem lançamento."
+      ]
+    },
+    {
+      "id": "contabil-consultar-lancamentos",
+      "categoria": "contabilidade",
+      "titulo": "Como encontrar, corrigir ou excluir um lançamento?",
+      "tags": [
+        "lançamentos",
+        "buscar lançamento",
+        "corrigir lançamento",
+        "excluir lançamento",
+        "filtro",
+        "conta",
+        "período"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Lançamentos**. A lista abre com o mês atual.",
+        "Use os filtros de **De**, **Até**, **Conta** ou o campo de **Número, histórico ou lote**.",
+        "Clique no lançamento para abrir. Corrija o que precisar e clique em **Salvar**, ou use **Excluir** no fim da página.",
+        "💡 Cada lançamento tem um número que não se repete na empresa, mesmo depois de um lançamento ser excluído."
+      ]
+    },
+    {
+      "id": "contabil-historicos-padrao",
+      "categoria": "contabilidade",
+      "titulo": "Como cadastrar textos prontos para o histórico?",
+      "tags": [
+        "histórico padrão",
+        "historico",
+        "texto pronto",
+        "lançamento"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Históricos padrão**.",
+        "Clique em **Novo histórico**, escreva o texto (ex.: PAGAMENTO DE ALUGUEL) e salve.",
+        "✅ No lançamento, comece a digitar o histórico e escolha o texto pronto na lista."
+      ]
+    },
+    {
+      "id": "contabil-importar-ecd",
+      "categoria": "contabilidade",
+      "titulo": "Como trazer o plano de contas e os saldos do sistema antigo?",
+      "tags": [
+        "sped",
+        "ecd",
+        "importar ecd",
+        "escrituração contábil digital",
+        "sistema antigo",
+        "migrar",
+        "plano de contas",
+        "saldo inicial",
+        "tron",
+        "domínio",
+        "arquivo txt"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Importar SPED ECD**.",
+        "Clique em **Escolher o arquivo da ECD (.txt)** e escolha a ECD do ano anterior, o mesmo arquivo que foi transmitido ao SPED.",
+        "Confira o nome da empresa, o **CNPJ** e o período. Se o CNPJ for de outra empresa, aparece um aviso.",
+        "💡 Deixe marcado **Ignorar contas com saldo zero ou inativas**: as contas sem saldo e sem movimento no ano ficam de fora e o plano novo nasce limpo.",
+        "Escolha **Plano de contas e saldo inicial** (empresa nova no sistema) ou **Só o saldo inicial, no plano atual**.",
+        "✅ Quando aparecer **Fechado** (devedor igual a credor), clique em **Importar** e confirme.",
+        "⚠️ O plano atual só pode ser trocado enquanto a empresa não tiver nenhum lançamento.",
+        "💡 Os lançamentos do ano antigo não são importados: só o plano e os saldos do último mês do arquivo."
+      ]
+    },
+    {
+      "id": "contabil-saldo-inicial",
+      "categoria": "contabilidade",
+      "titulo": "Como informar os saldos com que a contabilidade começa?",
+      "tags": [
+        "saldo inicial",
+        "saldo de abertura",
+        "implantação",
+        "importar balancete",
+        "balancete csv",
+        "planilha",
+        "saldos anteriores",
+        "começar a contabilidade"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Saldo inicial**.",
+        "Em **Data do saldo**, use normalmente o último dia do ano anterior (por exemplo, 31/12).",
+        "Digite o **Saldo** de cada conta e marque se ele é **Devedor** ou **Credor**. A tela já sugere o lado normal de cada conta.",
+        "💡 Para não digitar conta por conta, clique em **Importar balancete (CSV)** e escolha o balancete salvo em planilha (CSV). O sistema acha as contas pelo código e preenche os saldos.",
+        "⚠️ Os códigos das contas no arquivo precisam ser os mesmos do plano de contas. Os códigos que não existem no plano aparecem numa lista para você criar ou corrigir.",
+        "✅ Quando o total devedor for igual ao total credor, aparece **Fechado: devedor = credor**. Aí clique em **Salvar saldo inicial**.",
+        "⚠️ A data do saldo inicial precisa ser anterior ou igual ao primeiro lançamento da empresa."
+      ]
+    },
+    {
+      "id": "contabil-razao",
+      "categoria": "contabilidade",
+      "titulo": "Como ver tudo o que entrou e saiu de uma conta?",
+      "tags": [
+        "razão",
+        "razao",
+        "extrato da conta",
+        "movimento da conta",
+        "saldo da conta",
+        "contrapartida"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Razão**.",
+        "Procure a **Conta** pelo código ou pelo nome e escolha o período em **De** e **Até**.",
+        "A primeira linha mostra o **Saldo anterior**. Depois vem cada lançamento, com a conta do outro lado (**Contrapartida**) e o saldo depois dele.",
+        "💡 **D** quer dizer saldo devedor e **C** quer dizer saldo credor.",
+        "💡 Clique numa linha para abrir o lançamento."
+      ]
+    },
+    {
+      "id": "contabil-balancete",
+      "categoria": "contabilidade",
+      "titulo": "Como tirar o balancete do mês?",
+      "tags": [
+        "balancete",
+        "balancete de verificação",
+        "saldos",
+        "conferir contabilidade",
+        "pdf balancete",
+        "imprimir balancete"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Balancete**.",
+        "Escolha o período em **De** e **Até**. O balancete mostra o **Saldo anterior**, os **Débitos**, os **Créditos** e o **Saldo atual** de cada conta.",
+        "💡 As contas sintéticas aparecem em destaque e somam as contas de dentro delas.",
+        "💡 Clique numa conta analítica para abrir o razão dela no mesmo período.",
+        "✅ Quando estiver tudo certo, aparece **Balancete fechado: débitos = créditos**.",
+        "Para imprimir ou mandar por e-mail, clique em **PDF**."
+      ]
+    },
+    {
+      "id": "contabil-fechamento",
+      "categoria": "contabilidade",
+      "titulo": "Como fechar o mês para ninguém mexer nos lançamentos?",
+      "tags": [
+        "fechamento",
+        "fechar mês",
+        "bloquear mês",
+        "travar lançamentos",
+        "reabrir mês",
+        "mês fechado"
+      ],
+      "passos": [
+        "No menu, clique em **Contabilidade** e depois em **Fechamento**.",
+        "Em **Fechar até o fim de**, escolha o mês e clique em **Fechar**. Os meses anteriores que ainda estiverem abertos fecham junto.",
+        "✅ Depois de fechado, ninguém consegue lançar, alterar ou excluir lançamento com data até o fim desse mês.",
+        "⚠️ Feche só depois de conferir o balancete do mês.",
+        "Para corrigir algo, use **Reabrir a partir de**: o mês escolhido e os seguintes voltam a aceitar mudanças. Depois feche de novo.",
+        "💡 Fechar e reabrir dependem da permissão do seu perfil."
       ]
     },
     {
@@ -730,6 +934,592 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Escolha o **Perfil** (o que a pessoa pode fazer), defina a senha e clique em **Salvar**.",
         "💡 Só aparecem funcionários que ainda não têm usuário e que não estão desligados.",
         "⚠️ Com o RH ligado, todo usuário precisa ser um funcionário. O contador de um escritório de fora não entra por aqui: ele acessa pelo vínculo do escritório."
+      ]
+    },
+    {
+      "id": "rh-esocial-enviar-s1000",
+      "categoria": "rh",
+      "titulo": "Como envio as informações da empresa para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-1000",
+        "empregador",
+        "cadastro do empregador",
+        "enviar",
+        "transmitir",
+        "evento",
+        "governo",
+        "produção restrita",
+        "teste"
+      ],
+      "passos": [
+        "Abra **Recursos Humanos** e clique no cartão **eSocial**.",
+        "Confira a **Classificação tributária**: para o Simples Nacional fora do Anexo IV é a **01**. Ajuste o **Início da validade** (mês e ano) e marque **Microempresa ou EPP** quando for o caso. Clique em **Salvar dados**.",
+        "Clique em **Gerar S-1000**. O sistema monta o evento, assina com o certificado digital A1 da empresa e confere no esquema oficial do governo antes de deixar enviar.",
+        "Clique em **Enviar pendentes**. O eSocial recebe o lote e devolve um protocolo.",
+        "Espere alguns segundos e clique em **Consultar resultado**. O botão avisa a partir de que horas a consulta está liberada.",
+        "✅ Evento **Aceito** mostra o número do recibo. Evento **Rejeitado** mostra o motivo logo abaixo da linha: corrija o dado e clique em **Reenviar**.",
+        "💡 O S-1000 só é enviado uma vez. Depois de aceito, o botão **Gerar S-1000** some e aparece **Empresa já cadastrada no eSocial**. Ele só volta depois de uma limpeza dos dados de teste.",
+        "💡 Precisa mudar o **Início da validade** (ex.: a empresa está no eSocial desde antes)? Troque a data, clique em **Salvar dados** e depois em **Gerar S-1000 com o novo início**. Com ele aceito, clique em **Gerar tabelas**: o estabelecimento, a lotação e as rubricas recebem o novo início. Só depois envie admissões anteriores à data antiga.",
+        "⚠️ Por enquanto o eSocial do sistema funciona só no ambiente de testes do governo (produção restrita). O que for enviado ali não vale para a empresa de verdade.",
+        "💡 Precisa do certificado digital A1 da empresa cadastrado em **Configurações › Certificado digital**.",
+        "💡 Depois de **Enviar pendentes**, o botão fica parado até você clicar em **Consultar resultado** na hora mostrada pelo relógio. Assim um lote não atropela o outro."
+      ]
+    },
+    {
+      "id": "rh-esocial-limpar-testes",
+      "categoria": "rh",
+      "titulo": "Como apago o que enviei no ambiente de testes do eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "limpar",
+        "apagar",
+        "testes",
+        "produção restrita",
+        "remover empregador",
+        "classTrib 00",
+        "recomeçar"
+      ],
+      "passos": [
+        "Abra **Recursos Humanos › eSocial**.",
+        "Clique em **Limpar dados de teste** e confirme em **Sim, criar o evento de limpeza**.",
+        "Clique em **Enviar pendentes** e depois em **Consultar resultado**.",
+        "✅ O eSocial apaga todos os eventos de teste da empresa, inclusive o S-1000, e você pode começar de novo.",
+        "⚠️ Isso só existe no ambiente de testes. Na produção nada é apagado por aqui."
+      ]
+    },
+    {
+      "id": "rh-esocial-tabelas-rubricas",
+      "categoria": "rh",
+      "titulo": "Como envio o estabelecimento, a lotação e as rubricas para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-1005",
+        "S-1010",
+        "S-1020",
+        "rubricas",
+        "verbas",
+        "lotação",
+        "lotacao",
+        "estabelecimento",
+        "CNAE",
+        "FPAS",
+        "terceiros",
+        "incidência",
+        "natureza",
+        "tabelas"
+      ],
+      "passos": [
+        "Abra **Recursos Humanos › eSocial**. O **S-1000** (informações do empregador) precisa estar **Aceito** antes das tabelas.",
+        "No bloco do empregador, informe o **CNAE preponderante** (7 dígitos, o da atividade principal no cartão CNPJ), o **FPAS** (515 para comércio e serviços em geral) e clique em **Salvar dados**. No Simples Nacional o **Código de terceiros** vai sempre 0000.",
+        "Clique em **Ver e ajustar rubricas** e confira com o contador a **Natureza** e as incidências de **INSS**, **IRRF** e **FGTS** de cada verba. Clique numa rubrica para mudar.",
+        "Volte e clique em **Gerar tabelas**. O sistema gera o estabelecimento (S-1005), a lotação (S-1020) e uma rubrica por verba (S-1010), assina e confere no esquema oficial.",
+        "Clique em **Enviar pendentes** e depois em **Consultar resultado**.",
+        "💡 Se mudar uma rubrica ou o CNAE depois de aceitos, ela aparece como **Alterada — reenviar**: é só clicar em **Gerar tabelas** de novo que o sistema manda a alteração.",
+        "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial (produção restrita)."
+      ]
+    },
+    {
+      "id": "rh-esocial-admissao",
+      "categoria": "rh",
+      "titulo": "Como envio a admissão de um funcionário para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-2200",
+        "admissão",
+        "admissao",
+        "cadastramento inicial",
+        "funcionário",
+        "jornada",
+        "6x1",
+        "escala",
+        "sindicato",
+        "horário"
+      ],
+      "passos": [
+        "Antes, as tabelas do empregador precisam estar aceitas: o **estabelecimento (S-1005)** aparece como **Em dia** em **Recursos Humanos › eSocial**.",
+        "Nos dados do empregador, informe o **CNPJ do sindicato da categoria** e clique em **Salvar dados**.",
+        "Na ficha do funcionário (**Recursos Humanos › Funcionários › Editar**), preencha o **Tipo de jornada** e os **Dias e horários** (ex.: Seg a sex 08:00-12:00 e 13:00-17:48). 💡 Logo abaixo do campo, **Usar um modelo** preenche o texto e o tipo de jornada com o horário calculado pelas horas semanais da ficha. Confira também **raça/cor**, **grau de instrução**, **CBO** e o endereço com **CEP**.",
+        "Volte ao **eSocial**: no bloco **Trabalhadores**, cada funcionário mostra em vermelho o que ainda falta na ficha.",
+        "Na linha do funcionário, clique em **Gerar admissão** (o envio é sempre um por um, para você escolher quem vai). Depois clique em **Enviar pendentes** e, na hora indicada, em **Consultar resultado**.",
+        "⚠️ Nos testes (produção restrita), use só funcionários fictícios: não mande dados de pessoas reais.",
+        "💡 Quem foi admitido antes do início do eSocial da empresa vai como **cadastramento inicial**; quem entrou depois vai como **admissão**. O sistema decide sozinho pela data.",
+        "⚠️ Pela regra nova do fim da escala 6x1 (NT 08/2026), quem for admitido a partir de **16/12/2026** só pode ter jornada 12x36, turno de revezamento, demais tipos ou os tipos novos com dois descansos semanais.",
+        "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial (produção restrita)."
+      ]
+    },
+    {
+      "id": "rh-ficha-documentos-pcd",
+      "categoria": "rh",
+      "titulo": "Onde coloco título de eleitor, reservista, CNH e deficiência do funcionário?",
+      "tags": [
+        "título de eleitor",
+        "titulo",
+        "reservista",
+        "CNH",
+        "carteira de motorista",
+        "habilitação",
+        "CTPS",
+        "carteira de trabalho",
+        "cônjuge",
+        "conjuge",
+        "esposa",
+        "marido",
+        "PcD",
+        "deficiência",
+        "deficiente",
+        "reabilitado",
+        "cota",
+        "dependente incapaz",
+        "inválido"
+      ],
+      "passos": [
+        "Abra o funcionário e clique em **Editar**. Na aba **Dados pessoais**, desça até **Documentos da ficha de registro**.",
+        "Preencha o **Título de eleitor** (12 números, com zona e seção), o **Certificado de reservista** (aparece para homens), a **CNH** com categoria e validade e, se ele ainda tiver a carteira de papel, a **CTPS física**.",
+        "💡 Esses documentos ficam só na ficha de registro: o eSocial não pede mais título, reservista, CNH nem CTPS.",
+        "💡 Com a **Validade da CNH** preenchida, o aviso de vencimento aparece nos prazos do RH 30 dias antes.",
+        "Se o funcionário for casado ou viver em união estável, aparece o campo **Nome do cônjuge**. Se o cônjuge for dependente no IR, cadastre-o também na aba **Dependentes**.",
+        "Em **Pessoa com deficiência (PcD)**, marque o tipo de deficiência ou **Reabilitado ou readaptado pelo INSS**. Isso vai na admissão do eSocial (S-2200).",
+        "⚠️ A marcação **Conta para a cota de PcD** só é enviada ao eSocial para quem foi admitido antes de 26/10/2026. Nas admissões novas, o próprio eSocial calcula a cota.",
+        "Na aba **Dependentes**, marque **Incapaz** quando o dependente tiver incapacidade física ou mental para o trabalho. Isso também vai ao eSocial.",
+        "✅ Clique em **Salvar**."
+      ]
+    },
+    {
+      "id": "rh-ficha-chave-pix",
+      "categoria": "rh",
+      "titulo": "Como cadastro a chave Pix do funcionário?",
+      "tags": [
+        "pix",
+        "chave pix",
+        "salário",
+        "pagamento",
+        "celular",
+        "cpf",
+        "cnpj",
+        "e-mail",
+        "chave aleatória",
+        "ficha"
+      ],
+      "passos": [
+        "Na ficha do funcionário, aba **Contrato e pagamento**, em **Pagamento do salário**, escolha a **Forma** **Pix**.",
+        "Em **Tipo da chave**, escolha **CPF**, **Celular**, **E-mail**, **CNPJ** ou **Chave aleatória**.",
+        "Digite a **Chave Pix**: o campo coloca os pontos, traços e parênteses sozinho.",
+        "💡 Escolhendo **CPF**, o CPF do funcionário já vem preenchido.",
+        "⚠️ Celular vai com DDD (11 números). Chave aleatória tem 32 letras e números; pode colar com ou sem traços.",
+        "✅ Ao salvar, o sistema confere a chave (CPF e CNPJ válidos, e-mail completo) e mostra o tipo na visualização da ficha."
+      ]
+    },
+    {
+      "id": "rh-esocial-desligamento",
+      "categoria": "rh",
+      "titulo": "Como envio o desligamento de um funcionário para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-2299",
+        "desligamento",
+        "demissão",
+        "demissao",
+        "rescisão",
+        "rescisao",
+        "verbas rescisórias",
+        "aviso prévio",
+        "motivo"
+      ],
+      "passos": [
+        "A admissão do funcionário (S-2200) precisa estar **aceita** no eSocial.",
+        "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Desligamento (S-2299)** na linha do funcionário.",
+        "Informe o **Último dia de trabalho**, o **Tipo de desligamento** e o **Aviso prévio**, e clique em **Calcular e ver as verbas**.",
+        "Confira a tabela: cada verba aparece com o código da rubrica do eSocial e o valor, igual ao cálculo da tela de Rescisão.",
+        "Se não houver nada impedindo, clique em **Gerar S-2299**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "💡 O motivo vai pela tabela oficial do eSocial: sem justa causa 02, justa causa 01, pedido de demissão 07, acordo 33, fim da experiência 06.",
+        "✅ Quando o eSocial aceita o desligamento, a ficha do funcionário passa sozinha para **Desligado**, com a data da saída e o motivo. Se a ficha já estava desligada, nada muda nela.",
+        "⚠️ O eSocial só aceita desligamento com data até 10 dias depois de hoje.",
+        "⚠️ Os valores são prévia: confira com o contador antes de enviar. Por enquanto tudo vai para o ambiente de testes do eSocial."
+      ]
+    },
+    {
+      "id": "rh-decimo-terceiro",
+      "categoria": "rh",
+      "titulo": "Como calculo e pago o 13º salário dos funcionários?",
+      "tags": [
+        "13º",
+        "13o",
+        "décimo terceiro",
+        "decimo terceiro",
+        "gratificação natalina",
+        "1ª parcela",
+        "2ª parcela",
+        "primeira parcela",
+        "segunda parcela",
+        "adiantamento",
+        "avos",
+        "INSS 13º",
+        "IR 13º",
+        "recibo 13º"
+      ],
+      "passos": [
+        "Abra **Recursos Humanos › 13º salário** e escolha o ano. Cada funcionário ativo aparece com os **avos** (meses com 15 dias ou mais de serviço), o 13º do ano, o INSS, o IR e o líquido da 2ª parcela.",
+        "A **1ª parcela** (metade, sem INSS e IR) vai até 30 de novembro. Se ela foi paga junto com as férias, o sistema já desconta sozinho. Se foi paga em outro dia, informe o **valor** e a **data** e clique em **Salvar**.",
+        "Informe a data em que a **2ª parcela** foi (ou será) paga. O prazo é 20 de dezembro; quando cai no fim de semana, pague antes.",
+        "Clique em **Recibo 1ª** ou **Recibo 2ª** para imprimir o recibo no mesmo formato do holerite, em duas vias.",
+        "💡 As horas extras e comissões do ano entram pela média de janeiro a novembro.",
+        "💡 Meses em que o funcionário ficou afastado pelo INSS (doença ou acidente) não entram: o 13º desse período é pago pelo INSS.",
+        "⚠️ Quem foi desligado no ano não aparece aqui: o 13º proporcional vai na rescisão.",
+        "⚠️ É um cálculo para conferência. A folha oficial continua com o contador."
+      ]
+    },
+    {
+      "id": "rh-esocial-decimo-terceiro",
+      "categoria": "rh",
+      "titulo": "Como envio o 13º salário para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "13º",
+        "13o",
+        "décimo terceiro",
+        "folha anual",
+        "S-1200 anual",
+        "S-1299 anual",
+        "fechamento do 13º",
+        "gratificação natalina",
+        "DCTFWeb 13º",
+        "corrigir folha",
+        "retificação",
+        "retificar"
+      ],
+      "passos": [
+        "Primeiro confira o 13º em **Recursos Humanos › 13º salário** e registre a data em que a 2ª parcela foi paga.",
+        "Em **Recursos Humanos › eSocial**, clique em **Abrir o 13º**. Para cada funcionário aparece a folha do 13º com as rubricas: o 13º, o desconto da 1ª parcela, o INSS e o IR.",
+        "Clique em **Gerar S-1200 do 13º** em cada funcionário. Depois, na tela do eSocial, **Enviar pendentes** e **Consultar resultado**.",
+        "Com a folha do 13º aceita, abra **Pagamentos** do mês em que a 2ª parcela foi paga (normalmente dezembro), confira a data do **13º salário** e gere o S-1210.",
+        "Por fim, volte em **Abrir o 13º** e clique em **Fechar o 13º**. O pagamento do 13º fecha junto com o mês de dezembro, no **Fechamento do mês**.",
+        "💡 O prazo da folha do 13º é 20 de dezembro; quando cai no fim de semana, envie antes.",
+        "⚠️ A 1ª parcela paga junto com as férias já vai na folha mensal das férias. A paga fora das férias ainda precisa ser conferida com o contador.",
+        "💡 13º já aceito com erro? Corrija no RH › 13º salário e clique em **Corrigir S-1200 do 13º** (se o 13º estiver fechado, reabra antes)."
+      ]
+    },
+    {
+      "id": "rh-esocial-alteracao",
+      "categoria": "rh",
+      "titulo": "Como envio para o eSocial a mudança de salário, cargo ou jornada de um funcionário?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-2206",
+        "alteração contratual",
+        "alteracao",
+        "aumento",
+        "reajuste",
+        "promoção",
+        "cargo",
+        "salário",
+        "jornada",
+        "6x1",
+        "escala 6x1",
+        "prorrogação",
+        "experiência"
+      ],
+      "passos": [
+        "Primeiro altere a ficha do funcionário em **Recursos Humanos › Funcionários** (cargo, salário, tipo de jornada, horários...). O eSocial recebe o contrato inteiro como está na ficha.",
+        "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Alteração (S-2206)** na linha do funcionário.",
+        "Confira a **Data da alteração** e clique em **Conferir**. A tela mostra **o que mudou** desde o último envio aceito e o contrato completo que vai ao eSocial.",
+        "Se não houver nada impedindo, clique em **Gerar S-2206**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "💡 **Efeito no salário desde** só se usa em reajuste de convenção, acordo ou lei com valor retroativo. Nos demais casos, deixe em branco.",
+        "💡 Prorrogação da experiência: informe na ficha os dias do 2º período e use como data da alteração o dia seguinte ao fim do 1º período.",
+        "⚠️ O eSocial não aceita duas alterações do mesmo funcionário com a mesma data, nem data mais de 180 dias à frente."
+      ]
+    },
+    {
+      "id": "rh-esocial-dados-pessoais",
+      "categoria": "rh",
+      "titulo": "Como envio para o eSocial a mudança de endereço, estado civil ou dependentes de um funcionário?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-2205",
+        "alteração cadastral",
+        "dados pessoais",
+        "endereço",
+        "mudança de endereço",
+        "estado civil",
+        "casamento",
+        "divórcio",
+        "dependente",
+        "filho",
+        "escolaridade",
+        "grau de instrução",
+        "telefone",
+        "e-mail",
+        "deficiência",
+        "PcD",
+        "nome social"
+      ],
+      "passos": [
+        "Primeiro altere a ficha do funcionário em **Recursos Humanos › Funcionários** (endereço, estado civil, escolaridade, dependentes, deficiência, telefone ou e-mail). O eSocial recebe os dados pessoais inteiros como estão na ficha.",
+        "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Dados pessoais (S-2205)** na linha do funcionário.",
+        "Informe a **Data da alteração** (o dia em que o dado mudou de verdade, como o dia da mudança ou do casamento) e clique em **Conferir**. A tela mostra **o que mudou** desde o último envio aceito.",
+        "Se não houver nada impedindo, clique em **Gerar S-2205**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "💡 A lista de dependentes vai inteira: quem sair da ficha sai também do eSocial.",
+        "⚠️ CPF e data de nascimento não mudam por aqui. Se a data de nascimento estiver errada, a tela avisa: é preciso corrigir a admissão.",
+        "⚠️ O eSocial não aceita duas alterações de dados pessoais do mesmo funcionário com a mesma data, nem data mais de 180 dias à frente."
+      ]
+    },
+    {
+      "id": "rh-esocial-fim-6x1",
+      "categoria": "rh",
+      "titulo": "O que preciso mandar ao eSocial por causa do fim da escala 6x1?",
+      "tags": [
+        "6x1",
+        "escala 6x1",
+        "fim da 6x1",
+        "jornada",
+        "42 horas",
+        "duas folgas",
+        "DSR",
+        "eSocial",
+        "S-2206",
+        "15/01/2027",
+        "EC 141"
+      ],
+      "passos": [
+        "Desde 16/12/2026 a jornada passa a ter duas folgas por semana e no máximo 42 horas. Quem estava no eSocial com jornada de uma folga precisa de uma alteração de contrato (S-2206) até **15/01/2027**.",
+        "Em **Recursos Humanos › eSocial**, os funcionários nessa situação aparecem com um aviso em amarelo no bloco **Trabalhadores**.",
+        "Abra a ficha do funcionário e troque o **Tipo de jornada** por um dos tipos de duas folgas (ou 12x36, turno de revezamento ou demais tipos). Ajuste as **horas semanais** e a **descrição dos horários**.",
+        "💡 Na descrição dos horários, durante a transição o eSocial aceita o texto: Horário de trabalho durante período de transição - EC 141/2026.",
+        "Volte ao eSocial e clique em **Alteração (S-2206)**. A data já vem como **16/12/2026**. Clique em **Gerar S-2206** e envie.",
+        "✅ Quem já estava com 12x36, turno de revezamento ou demais tipos de jornada e até 42 horas não precisa mandar nada."
+      ]
+    },
+    {
+      "id": "rh-esocial-afastamento",
+      "categoria": "rh",
+      "titulo": "Como envio um afastamento (atestado, licença) para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-2230",
+        "afastamento",
+        "atestado",
+        "doença",
+        "acidente de trabalho",
+        "licença-maternidade",
+        "licença-paternidade",
+        "serviço militar",
+        "INSS",
+        "15 dias"
+      ],
+      "passos": [
+        "Lance o afastamento no RH, na ficha do funcionário › **Afastamentos**, com o tipo, o início e o fim.",
+        "Em **Recursos Humanos › eSocial**, o bloco **Afastamentos** mostra os afastamentos de quem já tem a admissão aceita.",
+        "Clique em **Gerar afastamento** (ou **Gerar início do afastamento**, se ainda não se sabe o fim). Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Quando o funcionário voltar, registre a volta no RH e clique em **Gerar fim do afastamento**.",
+        "💡 Doença de até 15 dias não precisa ir ao eSocial, a não ser que a mesma doença se repita em 60 dias e passe de 15 dias somando tudo. Preencha o **CID** para o sistema perceber a repetição.",
+        "💡 Acidente de trabalho vai sempre, mesmo de um dia. Casamento, falecimento na família e doação de sangue não vão ao eSocial.",
+        "⚠️ Licença-paternidade só tem código no eSocial a partir de 01/01/2027.",
+        "⚠️ O eSocial não aceita afastamento com início no futuro, nem dois afastamentos abertos ao mesmo tempo."
+      ]
+    },
+    {
+      "id": "rh-esocial-exames",
+      "categoria": "rh",
+      "titulo": "Como envio o exame médico (ASO) para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-2220",
+        "ASO",
+        "exame",
+        "exame admissional",
+        "exame periódico",
+        "exame demissional",
+        "saúde do trabalhador",
+        "monitoramento",
+        "SST",
+        "PCMSO",
+        "corrigir exame",
+        "retificação",
+        "prazo"
+      ],
+      "passos": [
+        "Lance o ASO na ficha do funcionário, aba **Exames (ASO)**. A admissão do funcionário (S-2200) precisa estar **aceita** no eSocial.",
+        "Em **RH › eSocial**, no bloco **Exames ocupacionais (S-2220)**, cada ASO aparece com o tipo, a data, o resultado e o **prazo**.",
+        "Clique em **Gerar S-2220**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "⚠️ Prazo: até o dia **15 do mês seguinte** ao ASO. Quando o prazo passa, ele aparece em vermelho.",
+        "💡 ASO já aceito com erro nos exames, no resultado ou no médico? Corrija na ficha com **Alterar**. No eSocial ele aparece como **Alterado no RH — corrigir**: clique em **Corrigir S-2220** e envie.",
+        "⚠️ ASO com data anterior ao início da empresa no eSocial não é enviado: o eSocial não recebe.",
+        "💡 Se a empresa tem PCMSO, informe uma vez o **Médico coordenador do PCMSO** (nome, CRM, UF e, se quiser, CPF) na configuração do eSocial: ele vai junto em todos os exames enviados depois. É opcional.",
+        "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial."
+      ]
+    },
+    {
+      "id": "rh-esocial-socio",
+      "categoria": "rh",
+      "titulo": "Como envio o sócio e o pró-labore para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-2300",
+        "sócio",
+        "socio",
+        "pró-labore",
+        "pro-labore",
+        "prolabore",
+        "categoria 723",
+        "contribuinte individual",
+        "TSVE",
+        "folha do sócio",
+        "S-1200",
+        "S-1210"
+      ],
+      "passos": [
+        "Cadastre o sócio na ficha com o **Tipo de vínculo** **Sócio (pró-labore)**, com os dados pessoais completos, o cargo e o CBO.",
+        "Em **RH › eSocial**, clique em **Gerar tabelas** e envie: a rubrica **1300 (pró-labore)** precisa estar aceita antes da primeira folha.",
+        "No bloco **Sócios com pró-labore (S-2300)**, clique em **Gerar S-2300**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "⚠️ Se aparecer **Falta na ficha**, complete o que está listado na ficha do sócio e volte.",
+        "✅ Com o S-2300 aceito, o sócio aparece na **folha do mês**: clique em **Ver e gerar** como num empregado. Vão o pró-labore, o INSS de 11% e o IRRF, na categoria 723.",
+        "Depois informe o pagamento em **Pagamentos** (S-1210) e feche o mês normalmente.",
+        "💡 Para o sócio, o eSocial exige o S-2300 antes de qualquer pró-labore (categoria 723).",
+        "💡 Quando o sócio sair, marque **Desligado** com a data na aba **Situação** da ficha. No eSocial aparece **Gerar saída (S-2399)**. O pró-labore do último mês vai normalmente na folha do mês.",
+        "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial."
+      ]
+    },
+    {
+      "id": "rh-esocial-excluir-evento",
+      "categoria": "rh",
+      "titulo": "Como excluo no eSocial um evento enviado por engano?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-3000",
+        "excluir",
+        "exclusão",
+        "apagar evento",
+        "evento errado",
+        "cancelar envio",
+        "desfazer",
+        "folha enviada por engano"
+      ],
+      "passos": [
+        "Em **RH › eSocial**, na lista de eventos, clique em **Detalhes** no evento **aceito** que quer excluir.",
+        "Clique em **Excluir no eSocial (S-3000)** e confirme em **Sim, gerar S-3000**.",
+        "Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "✅ Com a exclusão aceita, o evento deixa de valer: o item volta a aparecer como não enviado e pode ser gerado de novo, se precisar.",
+        "⚠️ Folha (S-1200) com pagamento (S-1210) aceito: exclua ou corrija antes o pagamento. Mês fechado: reabra antes.",
+        "⚠️ Evento corrigido depois (retificação): exclua a versão mais nova.",
+        "💡 Para só corrigir valores, prefira **Corrigir** (retificação): a exclusão é para o que foi enviado por engano."
+      ]
+    },
+    {
+      "id": "rh-esocial-folha-mes",
+      "categoria": "rh",
+      "titulo": "Como envio a folha do mês para o eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-1200",
+        "folha",
+        "folha de pagamento",
+        "remuneração",
+        "holerite",
+        "competência",
+        "rubrica",
+        "DCTFWeb",
+        "FGTS Digital",
+        "corrigir folha",
+        "retificação",
+        "retificar"
+      ],
+      "passos": [
+        "Lance o movimento do mês (faltas, horas extras, benefícios) em **RH › Movimento do mês**. A folha do eSocial usa o mesmo cálculo do holerite.",
+        "Em **RH › eSocial**, clique em **Abrir a folha do mês**. Escolha o mês com as setas.",
+        "Na linha do funcionário, clique em **Ver e gerar**: aparecem as verbas com o código da rubrica, os totais, o líquido e as bases do INSS, FGTS e IRRF.",
+        "Se não houver nada em vermelho, clique em **Gerar S-1200**. Depois volte à tela do eSocial e clique em **Enviar pendentes** e **Consultar resultado**.",
+        "💡 Rubrica que aparece como \"ainda não aceita\" precisa ir antes ao eSocial: na tela do eSocial, clique em **Gerar tabelas** e envie.",
+        "⚠️ Funcionário desligado no mês não tem folha: as verbas vão no desligamento (S-2299).",
+        "💡 Férias entram sozinhas: no mês em que as férias são pagas (2 dias antes do início) aparece um quadro **Pagamento das férias** com o adiantamento, o abono, o 13º adiantado, o INSS e o IRRF do recibo. No mês do gozo, a folha mostra as **Férias** e o **1/3** dos dias do mês e o **Desconto do adiantamento de férias** no mesmo valor.",
+        "💡 Antes da primeira folha com férias, clique em **Gerar tabelas** na tela do eSocial e envie: as rubricas de férias precisam estar aceitas.",
+        "💡 A **1ª parcela do 13º** registrada em **RH › 13º** (paga fora das férias) entra sozinha na folha do mês em que foi paga, num quadro próprio com a data do pagamento. Depois informe esse pagamento em **Pagamentos**.",
+        "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial.",
+        "💡 Folha já aceita com erro? Corrija o movimento ou a ficha, abra a folha do funcionário em **Ver e corrigir** e clique em **Corrigir S-1200**. O eSocial troca a folha inteira pela nova (se o mês estiver fechado, reabra antes; se o líquido mudou, corrija também o pagamento)."
+      ]
+    },
+    {
+      "id": "rh-esocial-pagamentos",
+      "categoria": "rh",
+      "titulo": "Como informo ao eSocial a data em que o salário foi pago?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-1210",
+        "pagamento",
+        "pagamentos",
+        "data do pagamento",
+        "salário pago",
+        "líquido",
+        "liquido",
+        "rescisão paga",
+        "IRRF",
+        "imposto de renda",
+        "DIRF",
+        "dependentes",
+        "5º dia útil",
+        "quinto dia útil",
+        "corrigir pagamento",
+        "retificação",
+        "retificar",
+        "data errada",
+        "pagamento esquecido"
+      ],
+      "passos": [
+        "A folha do mês (S-1200) ou o desligamento (S-2299) do funcionário precisa estar **aceito** no eSocial.",
+        "Em **RH › eSocial**, clique em **Abrir os pagamentos**. Escolha com as setas o **mês em que o dinheiro foi pago**, que nem sempre é o mês da folha.",
+        "💡 Exemplo: a folha de dezembro paga em 6 de janeiro é informada em **janeiro**. A folha paga dentro do próprio mês é informada no mesmo mês.",
+        "Cada funcionário aparece com o que falta informar (**Folha** ou **Rescisão**), o **Líquido** e a **Data do pagamento** já sugerida. Confira e ajuste a data se precisar.",
+        "Clique em **Gerar S-1210**. Depois volte à tela do eSocial e clique em **Enviar pendentes** e **Consultar resultado**.",
+        "⚠️ A data tem de ser dentro do mês escolhido, e o eSocial não aceita pagamento de mês futuro. Pode ser uma data mais adiante, desde que ainda seja no mês atual.",
+        "⚠️ É um envio por funcionário por mês. Se esquecer um pagamento depois de gerar, use **Corrigir S-1210** (abaixo).",
+        "💡 Desconto de plano de saúde ou de pensão alimentícia vai junto, mas o eSocial pede dados do benefício: no cadastro do funcionário, em **Benefícios**, preencha o **CNPJ da operadora** do plano (e o **Registro ANS**, se tiver) e o **CPF de quem recebe a pensão**.",
+        "✅ Quando o IR do holerite usou a dedução dos dependentes, ela vai junto no pagamento, como pede a Receita.",
+        "💡 Pagamento já aceito com data errada ou faltando um pagamento no mês? Abra o mês, troque a data, marque o que faltou (ou desmarque o que não foi pago) e clique em **Corrigir S-1210**. O eSocial troca o pagamento aceito pelo novo.",
+        "⚠️ Se o mês já foi fechado (S-1299), reabra o mês antes de corrigir."
+      ]
+    },
+    {
+      "id": "rh-esocial-fechamento",
+      "categoria": "rh",
+      "titulo": "Como fecho o mês no eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "S-1299",
+        "S-1298",
+        "fechamento",
+        "fechar o mês",
+        "fechar folha",
+        "reabrir",
+        "reabertura",
+        "DCTFWeb",
+        "FGTS Digital",
+        "sem movimento",
+        "competência"
+      ],
+      "passos": [
+        "Primeiro envie e deixe **aceitos** a folha (S-1200), os pagamentos (S-1210) e as rescisões do mês.",
+        "Em **RH › eSocial**, clique em **Abrir o fechamento** e escolha o mês com as setas.",
+        "Confira a lista **Eventos do mês**: tudo precisa estar como **aceito**. Se algo estiver na fila ou aguardando, envie e consulte antes.",
+        "Leia os avisos em amarelo. Funcionário ativo sem folha no mês não impede o fechamento, mas para incluir a folha depois será preciso reabrir.",
+        "Clique em **Fechar** e confirme em **Sim, gerar o S-1299**. Depois volte à tela do eSocial e clique em **Enviar pendentes** e **Consultar resultado**.",
+        "✅ Com o fechamento aceito, o mês aparece como **Fechado**. Na produção, é ele que leva o INSS e o IRRF para a DCTFWeb e libera a guia do FGTS Digital.",
+        "⚠️ Com o mês fechado, folha, pagamento e desligamento daquele mês ficam travados. Para corrigir, clique em **Reabrir**, faça as correções e feche de novo.",
+        "💡 Mês sem funcionário e sem pagamento também pode ser fechado (sem movimento). O eSocial só pede esse fechamento na primeira competência do ano em que isso acontece.",
+        "⚠️ Prazo: até o dia 15 do mês seguinte."
       ]
     },
     {
@@ -1195,6 +1985,79 @@ export const AJUDA_CONTENT: AjudaContent = {
       ]
     },
     {
+      "id": "rh-exames-aso",
+      "categoria": "rh",
+      "titulo": "Onde lanço o exame médico (ASO) do funcionário?",
+      "tags": [
+        "ASO",
+        "aso",
+        "exame",
+        "exame admissional",
+        "exame periódico",
+        "exame demissional",
+        "exame de retorno",
+        "atestado de saúde ocupacional",
+        "médico do trabalho",
+        "clínica",
+        "PCMSO",
+        "NR-07",
+        "NR 7",
+        "CRM",
+        "audiometria",
+        "S-2220",
+        "eSocial",
+        "saúde ocupacional",
+        "apto",
+        "inapto"
+      ],
+      "passos": [
+        "Abra o funcionário em **RH › Funcionários** e vá na aba **Exames (ASO)**.",
+        "Clique em **Novo ASO** e copie do papel da clínica: o **Tipo do exame** (admissional, periódico, retorno ao trabalho, mudança de função ou demissional), a **Data do ASO** e o **Resultado** (apto ou inapto).",
+        "Preencha o **Médico que assinou o ASO**, o **CRM** e a **UF do CRM**. No próximo ASO, o médico do anterior já vem preenchido.",
+        "Em **Exames feitos**, digite parte do nome do exame (ex.: \"audiometria\", \"hemograma\", \"acuidade\") e escolha na lista: o código oficial do eSocial entra sozinho. A avaliação clínica (código 0295) já vem na primeira linha. Use **Mais um exame** para os outros.",
+        "💡 Na audiometria, diga se é a **inicial** (a primeira, de referência) ou **sequencial** (as seguintes).",
+        "Confira o **Próximo exame periódico**: o sistema sugere 12 meses depois do ASO. Use os atalhos **12 meses** ou **24 meses** conforme o PCMSO da empresa (anual para quem trabalha exposto a risco, a cada 2 anos para os demais).",
+        "Clique em **Salvar** e depois em **Anexar ASO** para guardar o PDF ou a foto do atestado.",
+        "✅ O ASO mais recente marca o documento do exame como entregue na aba **Documentos**, com a validade do próximo periódico. Quando estiver para vencer, o aviso aparece na lista de funcionários e no painel.",
+        "⚠️ O admissional é um só e tem de ser o primeiro exame. Nenhum ASO pode ter data futura.",
+        "⚠️ Resultado **inapto** quer dizer que a pessoa não pode trabalhar nessa função: fale com o médico do trabalho e com o contador antes de seguir.",
+        "💡 Os exames lançados aqui vão ao eSocial (S-2220) pela tela **RH › eSocial**, no bloco **Exames ocupacionais**.",
+        "⚠️ Depois que o ASO vai ao eSocial, o tipo e a data não mudam mais, e ele não pode ser excluído por aqui. Exames, resultado e médico podem ser corrigidos com **Alterar**: a correção vai ao eSocial."
+      ]
+    },
+    {
+      "id": "rh-socio-pro-labore",
+      "categoria": "rh",
+      "titulo": "Como cadastro o sócio que recebe pró-labore?",
+      "tags": [
+        "pró-labore",
+        "pro-labore",
+        "prolabore",
+        "sócio",
+        "socio",
+        "retirada",
+        "dono",
+        "administrador",
+        "contribuinte individual",
+        "INSS 11%",
+        "recibo de pró-labore",
+        "Simples",
+        "Anexo IV"
+      ],
+      "passos": [
+        "Em **RH › Funcionários**, clique em **Novo funcionário** e preencha os **Dados pessoais** do sócio, como de um empregado.",
+        "Na aba **Contrato e pagamento**, em **Tipo de vínculo**, escolha **Sócio (pró-labore)**.",
+        "Informe o **Início como sócio**, o **Cargo** (ex.: sócio administrador), o código da profissão (**CBO**) e o **Pró-labore mensal**.",
+        "Salve. Na ficha do sócio somem as abas que não valem para ele: férias, benefícios, exames e crachá.",
+        "Clique em **Prévia do pró-labore** para ver o mês: o **INSS de 11%** (até o teto), o **IRRF** e o líquido. Use **Baixar PDF** para o **Recibo de Pró-labore**.",
+        "💡 Os dependentes cadastrados na aba **Dependentes** com \"deduz do IR\" entram no cálculo do IRRF. Se for melhor, o sistema usa o desconto simplificado.",
+        "⚠️ Sócio não tem FGTS, 13º, férias nem rescisão, e não entra no movimento do mês nem no custo da folha.",
+        "⚠️ Empresa do Simples no **Anexo IV** paga também 20% de INSS patronal sobre o pró-labore, fora do recibo. Nos Anexos I a III não há essa parte.",
+        "💡 Para achar os sócios na lista de funcionários, use o filtro **Só sócios**.",
+        "💡 Quando o sócio deixar de receber pró-labore, marque **Desligado** na aba **Situação**."
+      ]
+    },
+    {
       "id": "rh-desligar-funcionario",
       "categoria": "rh",
       "titulo": "O funcionário saiu da empresa. O que faço no cadastro?",
@@ -1369,7 +2232,11 @@ export const AJUDA_CONTENT: AjudaContent = {
         "DSR",
         "hora extra",
         "prévia",
-        "quanto vai receber"
+        "quanto vai receber",
+        "recibo de pagamento",
+        "imprimir holerite",
+        "duas vias",
+        "todos os funcionários"
       ],
       "passos": [
         "Abra o funcionário em **RH › Funcionários** e clique em **Prévia do holerite**.",
@@ -1379,7 +2246,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 O DSR (descanso semanal remunerado) sobre horas extras e comissões é calculado pelos domingos e feriados do mês.",
         "Clique em **Baixar PDF** para guardar ou mandar ao funcionário para conferência.",
         "💡 No mês das férias, a prévia paga só os dias trabalhados (os dias de férias saem no recibo de férias). O INSS do mês é calculado sobre o salário mais as férias, descontando o que já saiu no recibo.\", \"⚠️ É uma prévia: adicional noturno, insalubridade e regras da convenção coletiva não entram. A folha oficial continua sendo a do seu contador.",
-        "⚠️ Sem salário na ficha (aba **Contrato e pagamento**) a prévia não é calculada."
+        "⚠️ Sem salário na ficha (aba **Contrato e pagamento**) a prévia não é calculada.",
+        "Para imprimir, clique em **Baixar PDF**: sai o **Recibo de Pagamento Mensal** em duas vias (empresa e funcionário), com o código de cada verba, as bases do INSS, FGTS e IRRF e o campo de assinatura.",
+        "💡 Para imprimir de todos de uma vez, abra **RH › Movimento do mês** e clique em **Holerites do mês (PDF)**: um funcionário por folha."
       ]
     },
     {
@@ -1537,22 +2406,28 @@ export const AJUDA_CONTENT: AjudaContent = {
     {
       "id": "nfse-emitida-em-outro-sistema",
       "categoria": "nfse",
-      "titulo": "Emiti uma nota de serviço em outro sistema (como a Nota Control). Ela aparece aqui?",
+      "titulo": "Emiti uma nota de serviço em outro sistema (portal nacional ou da prefeitura). Ela aparece aqui?",
       "tags": [
         "nota control",
         "outro sistema",
         "emissor da prefeitura",
+        "emissor nacional",
+        "portal nacional",
+        "gov.br",
         "nota emitida fora",
         "importar nfs-e",
         "numeração",
         "dps",
         "conta a receber",
-        "iss.net"
+        "iss.net",
+        "ligar à os",
+        "vincular os"
       ],
       "passos": [
-        "Sim. Ao abrir **Notas fiscais de serviço**, o sistema consulta a prefeitura e traz as notas emitidas em outro sistema no mês atual e no anterior.",
+        "Sim. Várias vezes por dia, e também ao abrir **Notas fiscais de serviço**, o sistema busca as notas emitidas fora dele: no **portal nacional da NFS-e** (Emissor Nacional) e no sistema da prefeitura. Entram as do mês atual e do anterior.",
         "✅ Elas aparecem na lista com a origem **Outro sistema**, com o número, o cliente e os valores da nota oficial.",
-        "✅ Cada nota autorizada já gera a **conta a receber** no Financeiro, pelo valor líquido. O vencimento fica para daqui a 28 dias — ajuste no Financeiro se o combinado for outro.",
+        "✅ Cada nota autorizada gera a **conta a receber** no Financeiro, pelo valor líquido, com vencimento para daqui a 28 dias. Se não quiser, mude em **Configurações › Minha Empresa** a opção **Nota emitida fora do ERP gera conta a receber?** para **Não**.",
+        "💡 Se a nota é de uma **ordem de serviço**, abra a nota e clique em **Ligar à OS**. Ela passa a aparecer na OS, a OS fica como faturada e, com a opção marcada, a conta a receber da OS vira a da nota — sem cobrar duas vezes.",
         "✅ Se o cliente ainda não tiver cadastro, ele é cadastrado com os dados da nota.",
         "💡 A numeração também acompanha: a linha **Última nota na prefeitura** mostra o último número usado e o próximo que o sistema vai usar. Rascunhos com número já usado lá fora são renumerados sozinhos.",
         "⚠️ Nota cancelada no outro sistema entra como **Cancelada**, sem conta a receber.",
@@ -1615,7 +2490,7 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "No menu, clique em **Cadastros**. Abre uma tela com um cartão para cada cadastro: **Clientes**, **Fornecedores**, **Produtos**, **Serviços**, **Técnicos**, **Centros de custo** e os demais que a sua empresa usa.",
         "Clique no cartão para abrir o cadastro.",
-        "Para voltar aos cartões, clique em **← Cadastros** no alto da tela ou no botão **Cadastros** da faixa de módulos.",
+        "Para voltar aos cartões, clique em **← Cadastros** no alto da tela ou na aba **Cadastros** do menu do topo.",
         "💡 Cada pessoa vê só os cadastros que o seu perfil permite, igual ao menu de antes."
       ]
     },
@@ -2046,6 +2921,29 @@ export const AJUDA_CONTENT: AjudaContent = {
         "No menu, clique em **Estoque**. Abre uma tela com um cartão para cada assunto: **Inventário / Ajuste**, **Produtos**, **Separação de pedidos**, **Controle de lotes**, **Locais de estoque**, **Promoções** e **Ordens de produção** (aparecem só os que a sua empresa usa).",
         "💡 **Separação de pedidos** fica em destaque quando há venda esperando para separar. **Promoções** e **Ordens de produção** mostram quantas estão ativas ou em aberto.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
+      ]
+    },
+    {
+      "id": "produtos-codigo-interno-aleatorio",
+      "categoria": "produtos",
+      "titulo": "Como o sistema cria o código interno do produto?",
+      "tags": [
+        "código interno",
+        "codigo",
+        "iniciais",
+        "aleatório",
+        "atualizar código",
+        "código antigo",
+        "etiqueta"
+      ],
+      "passos": [
+        "Se o campo **Código interno** ficar em branco, o sistema cria o código com as **iniciais da empresa** seguidas de 9 números aleatórios (ex.: KO482915307).",
+        "O **Código original** do fabricante não faz mais parte do código interno.",
+        "Produtos antigos, que ainda têm o final do código original no código interno, recebem o código novo quando você edita e salva qualquer campo deles.",
+        "💡 Para trocar todos de uma vez, na lista de **Produtos** abra **Ações** e clique em **Atualizar códigos internos**. Só usuários administradores veem esse botão.",
+        "✅ Só o **Código interno** muda: código original, preço, estoque e o restante do cadastro continuam iguais.",
+        "⚠️ As etiquetas já impressas com o código antigo deixam de valer. Imprima as etiquetas de novo depois de atualizar.",
+        "💡 Código interno digitado à mão não é trocado."
       ]
     },
     {
@@ -3184,7 +4082,7 @@ export const AJUDA_CONTENT: AjudaContent = {
       ],
       "passos": [
         "Acesse **Configurações › Minha Empresa** e localize a seção **NFS-e (Nota Fiscal de Serviço)**.",
-        "Preencha a **Inscrição Municipal** da empresa junto à prefeitura.",
+        "Preencha a **Inscrição Municipal** da empresa junto à prefeitura. Ela fica no quadro **Dados da Empresa**, ao lado da Inscrição Estadual.",
         "Informe o **Código de Tributação Nacional padrão** (ex: 14.01.01 para manutenção/revisão; 01.05.01 para licenciamento de software).",
         "Informe o **Código Tributação Municipal padrão**: é o código da prefeitura que corresponde ao código nacional, tirado da tabela de correlação do portal da prefeitura (em Goiânia: ISS.net → Downloads). Ex.: 01.05.01 em Goiânia = **105**.",
         "⚠️ O código municipal não é o nacional com outros números — se estiver errado, a prefeitura recusa a nota dizendo que o código \"não existe ou não é administrado pelo município\".",
@@ -4797,7 +5695,7 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse **Minha Empresa** e clique em **Editar Dados**.",
         "Role até a seção **Serviços e Manutenção**.",
-        "Informe a **Inscrição Municipal** — obrigatória para emitir Nota Fiscal de Serviços.",
+        "Confira a **Inscrição Municipal** no quadro **Dados da Empresa**, ao lado da Inscrição Estadual — ela é obrigatória para emitir Nota Fiscal de Serviços.",
         "Ative o campo **Emite NF de Serviços** se a empresa tiver permissão para isso.",
         "Escolha o **Modelo de atribuição de O.S.**: **Exclusiva** (a empresa designa um técnico específico) ou **Aberta** (qualquer técnico pode assumir a ordem).",
         "⚠️ Esta escolha define como todas as Ordens de Serviço serão atribuídas — não pode ser alterada depois sem contato com o suporte.",
