@@ -27,7 +27,7 @@ export function Diferenciais({ content }: { content: DiferenciaisContent }) {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {content.items.map(item => {
             const Icon = getIcon(item.icone);
             return (
@@ -35,13 +35,14 @@ export function Diferenciais({ content }: { content: DiferenciaisContent }) {
                 key={item.titulo}
                 className="group relative rounded-2xl overflow-hidden border border-gray-800 hover:border-gray-600 hover:-translate-y-1 hover:shadow-2xl transition-all duration-300 cursor-default"
               >
-                <div className="relative h-72 overflow-hidden">
+                {/* 14/12/2026: imagens quadradas (1920x1920) mostradas inteiras, sem corte */}
+                <div className="relative aspect-square overflow-hidden">
                   <img
                     src={item.imagem}
                     alt={item.titulo}
                     loading="lazy"
                     decoding="async"
-                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                   />
                   <div className={`absolute top-4 left-4 w-10 h-10 rounded-xl flex items-center justify-center border backdrop-blur-sm ${item.destaque}`}>
                     <Icon className={`w-5 h-5 ${item.iconeCorTexto}`} />
