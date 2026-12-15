@@ -4,6 +4,7 @@ import { WhatsAppButton } from '../components/WhatsAppButton';
 import { BackToTop } from '../components/BackToTop';
 import { ArrowRight } from 'lucide-react';
 import { AJUDA_CONTENT } from '../data/ajudaContent';
+import { artigosRelacionados } from '../data/ajudaRelacionados';
 
 interface Props {
   categoriaId: string;
@@ -43,8 +44,10 @@ export function AjudaArtigo({ categoriaId, artigoId }: Props) {
     );
   }
 
-  const outrosDoModulo = AJUDA_CONTENT.artigos
-    .filter(a => a.categoria === categoriaId && a.id !== artigoId)
+  // Relacionados pelos assuntos em comum (mesma regra do HTML gerado para o Google); completa com o módulo.
+  const relacionados = artigosRelacionados(artigo, AJUDA_CONTENT.artigos);
+  const outrosDoModulo = [...relacionados, ...AJUDA_CONTENT.artigos
+    .filter(a => a.categoria === categoriaId && a.id !== artigoId && !relacionados.includes(a))]
     .slice(0, 5);
 
   return (
@@ -114,13 +117,13 @@ export function AjudaArtigo({ categoriaId, artigoId }: Props) {
         {outrosDoModulo.length > 0 && (
           <div className="mt-16 pt-10 border-t border-gray-100">
             <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-4">
-              Outros artigos de {categoria.label}
+              Veja também
             </p>
             <ul className="space-y-1">
               {outrosDoModulo.map(a => (
                 <li key={a.id}>
                   <a
-                    href={`/ajuda/${categoria.id}/${a.id}`}
+                    href={`/ajuda/${a.categoria}/${a.id}`}
                     className="flex items-center gap-2 text-sm text-gray-600 hover:text-orange-700 py-1.5 group"
                   >
                     <ArrowRight className="w-3.5 h-3.5 text-gray-300 group-hover:text-orange-500 shrink-0" />

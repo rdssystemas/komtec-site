@@ -66,7 +66,8 @@ export function Contato() {
                 </div>
                 <div>
                   <p className="text-xs text-gray-400">WhatsApp</p>
-                  <p className="text-sm font-medium text-gray-800">Atendimento rápido pelo chat</p>
+                  <p className="text-sm font-medium text-gray-800">Atendimento comercial pelo chat</p>
+                  <p className="text-xs text-gray-500">Já é cliente? O suporte é pelo próprio sistema, em Suporte KomTec.</p>
                 </div>
               </div>
               <div className="flex items-center gap-3">

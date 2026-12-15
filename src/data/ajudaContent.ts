@@ -1,4 +1,4 @@
-// Gerado a partir de komtec-frontend/src/data/ajuda.json (última sincronização: 2026-12-14).
+// Gerado a partir de komtec-frontend/src/data/ajuda.json (última sincronização: 2026-12-15).
 // Ao atualizar a Central de Ajuda do sistema, sincronizar aqui também (ver CLAUDE.md).
 
 export interface AjudaArtigo {
@@ -190,6 +190,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "acesso compartilhado"
       ],
       "passos": [
+        "Clique no **seu nome**, no canto superior direito da tela.",
         "Clique no seu nome no canto superior direito e escolha **Empresas do Grupo** (visível para o Administrador da Empresa).",
         "Clique em **Vincular empresa** e informe o **e-mail do administrador** da outra empresa que você quer acessar.",
         "💡 O administrador da outra empresa recebe um e-mail e precisa confirmar o vínculo — sem essa confirmação, nenhum acesso é liberado.",
@@ -276,100 +277,11 @@ export const AJUDA_CONTENT: AjudaContent = {
         "segurança"
       ],
       "passos": [
+        "Clique no **seu nome**, no canto superior direito da tela, e escolha **Alterar Senha**.",
         "Clique no seu nome no canto superior direito da tela.",
         "Selecione **Alterar Senha**.",
         "Informe sua senha atual e depois a nova senha (duas vezes para confirmar).",
         "Clique em **Salvar**. Sua nova senha entra em vigor imediatamente."
-      ]
-    },
-    {
-      "id": "config-meus-dispositivos",
-      "categoria": "configuracoes",
-      "titulo": "Como vejo e desconecto os dispositivos conectados na minha conta?",
-      "tags": [
-        "dispositivos",
-        "sessão",
-        "sessões",
-        "login",
-        "celular perdido",
-        "roubado",
-        "navegador",
-        "desconectar",
-        "logout",
-        "segurança"
-      ],
-      "passos": [
-        "Clique no seu nome no canto superior direito da tela e selecione **Alterar Senha** (a tela também mostra seus dados de segurança).",
-        "Na seção **Dispositivos conectados**, você vê todos os navegadores/aparelhos com sessão ativa na sua conta, com o último uso de cada um.",
-        "💡 Cada navegador conta como um dispositivo separado, mesmo no mesmo computador — Chrome e Brave, por exemplo, aparecem como duas sessões diferentes.",
-        "Para encerrar o acesso de um dispositivo, clique no ícone de lixeira ao lado dele e confirme.",
-        "⚠️ Se o dispositivo que você perdeu ou teve roubado não aparecer na lista (por já ter passado do limite de 30 dias), troque sua senha imediatamente — isso encerra todas as sessões de uma vez."
-      ]
-    },
-    {
-      "id": "config-2fa",
-      "categoria": "configuracoes",
-      "titulo": "Como funciona a verificação em duas etapas (2FA) por e-mail?",
-      "tags": [
-        "2fa",
-        "dois fatores",
-        "e-mail",
-        "email",
-        "verificação",
-        "segurança",
-        "otp",
-        "código",
-        "autenticação"
-      ],
-      "passos": [
-        "💡 A verificação em duas etapas é automática e obrigatória em todo login: após digitar a senha correta, o sistema envia um código de 6 dígitos para o seu e-mail cadastrado.",
-        "Não é preciso ativar nada — não existe opção de desligar o 2FA, ele protege sua conta mesmo que a senha seja descoberta.",
-        "Na tela de login, confira sua caixa de entrada, insira o código recebido no campo indicado e clique em **Verificar**. O código expira em 5 minutos.",
-        "⚠️ Se o código não chegar, aguarde 60 segundos e clique em **Reenviar código**. Verifique também a caixa de spam e se o e-mail cadastrado está correto no seu perfil.",
-        "⚠️ Após 3 tentativas com código incorreto, o acesso fica bloqueado por 15 minutos por segurança."
-      ]
-    },
-    {
-      "id": "config-meu-contrato-cliente",
-      "categoria": "configuracoes",
-      "titulo": "Como vejo e assino o contrato da minha empresa?",
-      "tags": [
-        "meu contrato",
-        "assinar contrato",
-        "certificado digital",
-        "contrato assinado",
-        "baixar contrato",
-        "locatária"
-      ],
-      "passos": [
-        "No menu lateral, acesse **Configurações → Meu Contrato**.",
-        "Assim que a Komtec gerar o contrato da sua empresa, ele já aparece aqui pra leitura — não precisa esperar mais nada.",
-        "Leia o contrato no visualizador de PDF na tela.",
-        "Clique em **Assinar Contrato com Certificado Digital** — o sistema usa automaticamente o certificado A1 já configurado na sua conta (o mesmo usado para emitir NF-e).",
-        "✅ Assinado, o acesso da empresa ao sistema é liberado na hora.",
-        "💡 **Meu Contrato** continua disponível mesmo depois de assinado — volte aqui a qualquer momento pra baixar o PDF com a assinatura de ambas as partes."
-      ]
-    },
-    {
-      "id": "config-aviso",
-      "categoria": "configuracoes",
-      "titulo": "Como criar um aviso ou comunicado para todos os usuários?",
-      "tags": [
-        "aviso",
-        "comunicado",
-        "banner",
-        "notificação",
-        "alerta sistema",
-        "super admin"
-      ],
-      "passos": [
-        "⚠️ Apenas o **Super Admin** pode criar avisos do sistema.",
-        "No menu lateral, acesse **Configurações → Avisos**.",
-        "Clique em **Novo Aviso**.",
-        "Preencha o **Título** e o **Texto** do aviso.",
-        "Defina a **Data de Início** e a **Data de Expiração** — o aviso aparece automaticamente para todos os usuários logados durante esse período.",
-        "💡 O aviso é exibido como um banner no topo da tela para todos os tenants. Use para comunicar manutenções, novidades ou alertas importantes.",
-        "✅ Clique em **Salvar**. O banner ficará visível imediatamente."
       ]
     },
     {
@@ -389,6 +301,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cobrar"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Minha Empresa** e role até a seção **Maquininhas de Cartão**.",
         "⚠️ A maquininha Stone precisa estar registrada num **CNPJ**, não em CPF de pessoa física. Se ela foi comprada/registrada no CPF de alguém, é preciso transferir o cadastro pra um CNPJ junto à Stone antes de seguir — sem isso, a Stone não libera as credenciais.",
         "⚠️ As credenciais (Secret Key e Recipient ID) não vêm no suporte comum da maquininha ou do aplicativo — é preciso pedir acesso ao **Connect 2.0** direto pela Stone, pelo formulário **partner.stone.com.br/formulario** (é um cadastro de parceria de tecnologia, não um chamado de suporte). A Stone avalia e entra em contato com os próximos passos.",
         "Acesse **Configurações → Minha Empresa** e role até a seção **Maquininhas de Cartão**.",
@@ -416,7 +329,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "passivo"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Plano de contas**.",
+        "Acesse o menu **Contabilidade › Plano de contas**.",
         "Se a empresa ainda não tem plano, escolha um modelo pronto: **Comércio**, **Prestação de serviços** ou **Comércio e serviços**. As contas são criadas na hora.",
         "Para criar uma conta nova, clique no **+** da conta onde ela vai ficar. O sistema já sugere o próximo **Código**; preencha o **Nome** e salve.",
         "💡 **Sintética** é a conta que agrupa outras (ex.: DISPONÍVEL). **Analítica** é a que recebe lançamento (ex.: CAIXA GERAL).",
@@ -439,7 +352,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "razão"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Novo lançamento**.",
+        "Acesse o menu **Contabilidade › Novo lançamento**.",
         "Preencha a **Data** e o **Histórico**. Ao digitar o histórico, aparecem os textos prontos dos históricos padrão.",
         "Em cada linha, procure a **Conta** pelo código ou pelo nome, escolha **Débito** ou **Crédito** e digite o **Valor**.",
         "💡 Para lançar em várias contas, clique em **Linha**. A linha nova já vem com o valor que falta para fechar.",
@@ -462,7 +375,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "período"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Lançamentos**. A lista abre com o mês atual.",
+        "Acesse o menu **Contabilidade › Lançamentos**. A lista abre com o mês atual.",
         "Use os filtros de **De**, **Até**, **Conta** ou o campo de **Número, histórico ou lote**.",
         "Clique no lançamento para abrir. Corrija o que precisar e clique em **Salvar**, ou use **Excluir** no fim da página.",
         "💡 Cada lançamento tem um número que não se repete na empresa, mesmo depois de um lançamento ser excluído."
@@ -479,7 +392,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "lançamento"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Históricos padrão**.",
+        "Acesse o menu **Contabilidade › Históricos padrão**.",
         "Clique em **Novo histórico**, escreva o texto (ex.: PAGAMENTO DE ALUGUEL) e salve.",
         "✅ No lançamento, comece a digitar o histórico e escolha o texto pronto na lista."
       ]
@@ -502,7 +415,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "arquivo txt"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Importar SPED ECD**.",
+        "Acesse o menu **Contabilidade › Importar SPED ECD**.",
         "Clique em **Escolher o arquivo da ECD (.txt)** e escolha a ECD do ano anterior, o mesmo arquivo que foi transmitido ao SPED.",
         "Confira o nome da empresa, o **CNPJ** e o período. Se o CNPJ for de outra empresa, aparece um aviso.",
         "💡 Deixe marcado **Ignorar contas com saldo zero ou inativas**: as contas sem saldo e sem movimento no ano ficam de fora e o plano novo nasce limpo.",
@@ -527,7 +440,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "começar a contabilidade"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Saldo inicial**.",
+        "Acesse o menu **Contabilidade › Saldo inicial**.",
         "Em **Data do saldo**, use normalmente o último dia do ano anterior (por exemplo, 31/12).",
         "Digite o **Saldo** de cada conta e marque se ele é **Devedor** ou **Credor**. A tela já sugere o lado normal de cada conta.",
         "💡 Para não digitar conta por conta, clique em **Importar balancete (CSV)** e escolha o balancete salvo em planilha (CSV). O sistema acha as contas pelo código e preenche os saldos.",
@@ -549,7 +462,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "contrapartida"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Razão**.",
+        "Acesse o menu **Contabilidade › Razão**.",
         "Procure a **Conta** pelo código ou pelo nome e escolha o período em **De** e **Até**.",
         "A primeira linha mostra o **Saldo anterior**. Depois vem cada lançamento, com a conta do outro lado (**Contrapartida**) e o saldo depois dele.",
         "💡 **D** quer dizer saldo devedor e **C** quer dizer saldo credor.",
@@ -569,7 +482,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "imprimir balancete"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Balancete**.",
+        "Acesse o menu **Contabilidade › Balancete**.",
         "Escolha o período em **De** e **Até**. O balancete mostra o **Saldo anterior**, os **Débitos**, os **Créditos** e o **Saldo atual** de cada conta.",
         "💡 As contas sintéticas aparecem em destaque e somam as contas de dentro delas.",
         "💡 Clique numa conta analítica para abrir o razão dela no mesmo período.",
@@ -590,7 +503,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "mês fechado"
       ],
       "passos": [
-        "No menu, clique em **Contabilidade** e depois em **Fechamento**.",
+        "Acesse o menu **Contabilidade › Fechamento**.",
         "Em **Fechar até o fim de**, escolha o mês e clique em **Fechar**. Os meses anteriores que ainda estiverem abertos fecham junto.",
         "✅ Depois de fechado, ninguém consegue lançar, alterar ou excluir lançamento com data até o fim desse mês.",
         "⚠️ Feche só depois de conferir o balancete do mês.",
@@ -617,6 +530,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pis"
       ],
       "passos": [
+        "Acesse o menu **RH › Movimento do mês**.",
         "No relógio de ponto (ou no programa dele), gere o arquivo **AFD** do período e salve no computador.",
         "Abra **RH**, clique em **Movimento do mês** e escolha o mês.",
         "Clique para colar ou importar as novidades e escolha **Importar ponto (AFD)**.",
@@ -642,6 +556,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "viagem"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › MDF-e (viagens)**.",
         "Monte a viagem normalmente e clique em **Emitir**. Na confirmação, clique em **SEFAZ fora do ar? Emitir em contingência**.",
         "✅ O MDF-e fica **Em contingência**. Imprima o **DAMDFE**: ele sai com a faixa **EMITIDO EM CONTINGÊNCIA** e o QR-Code, e a viagem pode sair.",
         "💡 CT-e emitidos em contingência também podem entrar no MDF-e em contingência.",
@@ -666,7 +581,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "grupo de empresas"
       ],
       "passos": [
-        "Abra **Fiscal** e clique no cartão **Painel dos clientes**.",
+        "Acesse o menu **Fiscal › Painel dos clientes**.",
         "Escolha o **Mês**. No topo aparecem quantas **Empresas** estão no painel, o **DAS estimado (soma)** de todas e quantas estão **Com alerta**.",
         "A lista mostra, por empresa, a **Receita do mês**, o **RBT12** (receita dos últimos 12 meses), a **Faixa** do Simples, o **DAS estimado** e o **Vencimento**.",
         "Use **Pesquisar por nome ou CNPJ** para achar uma empresa.",
@@ -716,7 +631,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "celular"
       ],
       "passos": [
-        "Entre com o seu usuário de técnico e clique em **Minhas OS** no menu.",
+        "Entre com o seu usuário de técnico e acesse o menu **Minhas OS**.",
         "Aparecem só as ordens de serviço atribuídas a você.",
         "Use os filtros **Todas**, **Abertas**, **Em Andamento** e **Concluídas**.",
         "Clique numa OS para abrir e registrar o atendimento.",
@@ -755,6 +670,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "TAC"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › MDF-e (viagens)**.",
         "Primeiro emita os **CT-e** da carga. O MDF-e junta os CT-e autorizados de uma mesma viagem.",
         "No menu, abra **Fiscal** e clique no cartão **MDF-e (viagens)**. Depois clique em **Nova viagem (MDF-e)**.",
         "Em **CT-e da viagem**, marque os CT-e que vão no caminhão.",
@@ -791,6 +707,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "FS-DA"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › CT-e emitidos**.",
         "Preencha o CT-e normalmente e clique em **Emitir**.",
         "Se a SEFAZ não responder, aparece o quadro **Emitir em contingência**. Você também pode abrir esse quadro pelo link **SEFAZ fora do ar? Emitir em contingência**, na confirmação da emissão.",
         "Confira o **Motivo da contingência** (mínimo 15 letras) e clique em **Emitir em contingência**.",
@@ -815,6 +732,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "rejeição 739"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › CT-e emitidos** e abra o CT-e que precisa ser corrigido.",
         "⚠️ Antes de tudo, o cliente que paga o frete (tomador) precisa registrar na SEFAZ o evento **Prestação do serviço em desacordo** sobre o CT-e errado. Sem isso a SEFAZ recusa a substituição.",
         "Abra o CT-e **autorizado** com erro e clique em **Substituir**. Leia o aviso e clique em **Criar o CT-e substituto**.",
         "O rascunho vem igual ao original. Remetente, destinatário, trajeto e chaves das NF-e ficam travados, porque a SEFAZ exige que sejam os mesmos.",
@@ -840,7 +758,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "complementar CT-e"
       ],
       "passos": [
-        "Abra o CT-e já **autorizado** que vai receber o complemento.",
+        "Acesse o menu **Fiscal › CT-e emitidos** e abra o CT-e já autorizado que vai receber o complemento.",
         "Clique em **Complementar valor**. O sistema cria um rascunho novo, ligado ao CT-e original.",
         "Remetente, destinatário, quem paga o frete, trajeto e carga vêm do original e ficam travados. A SEFAZ exige que sejam iguais.",
         "Informe o **Valor do frete** só com a diferença a cobrar (ex.: a estadia de R$ 350,00) e, se usar, os componentes que somam esse valor.",
@@ -871,6 +789,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "modelo 57"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › CT-e emitidos** e clique em **Novo CT-e**.",
         "O CT-e aparece para empresas com o módulo **Transporte de cargas** liberado. Antes, preencha o **RNTRC** em **Configurações › Minha Empresa**, seção **Transporte de cargas**.",
         "No menu, abra **Fiscal** e clique no cartão **CT-e emitidos**. Depois clique em **Novo CT-e**.",
         "Em **Quem participa**, escolha o **Remetente** (dono da carga) e o **Destinatário** (quem recebe) pelo nome, CNPJ ou CPF. O trajeto sai do endereço de cada um.",
@@ -928,6 +847,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "perfil"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Primeiro cadastre a pessoa em **RH › Funcionários**.",
         "Abra **Configurações › Usuários** e clique em **Novo usuário**.",
         "No campo **Funcionário**, pesquise pelo nome, CPF ou matrícula e escolha a pessoa. O nome, o e-mail e o celular vêm da ficha.",
@@ -954,7 +874,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "teste"
       ],
       "passos": [
-        "Abra **Recursos Humanos** e clique no cartão **eSocial**.",
+        "Acesse o menu **RH › eSocial**.",
         "Confira a **Classificação tributária**: para o Simples Nacional fora do Anexo IV é a **01**. Ajuste o **Início da validade** (mês e ano) e marque **Microempresa ou EPP** quando for o caso. Clique em **Salvar dados**.",
         "Clique em **Gerar S-1000**. O sistema monta o evento, assina com o certificado digital A1 da empresa e confere no esquema oficial do governo antes de deixar enviar.",
         "Clique em **Enviar pendentes**. O eSocial recebe o lote e devolve um protocolo.",
@@ -1041,6 +961,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "horário"
       ],
       "passos": [
+        "Acesse o menu **RH › eSocial**.",
         "Antes, as tabelas do empregador precisam estar aceitas: o **estabelecimento (S-1005)** aparece como **Em dia** em **Recursos Humanos › eSocial**.",
         "Nos dados do empregador, informe o **CNPJ do sindicato da categoria** e clique em **Salvar dados**.",
         "Na ficha do funcionário (**Recursos Humanos › Funcionários › Editar**), preencha o **Tipo de jornada** e os **Dias e horários** (ex.: Seg a sex 08:00-12:00 e 13:00-17:48). 💡 Logo abaixo do campo, **Usar um modelo** preenche o texto e o tipo de jornada com o horário calculado pelas horas semanais da ficha. Confira também **raça/cor**, **grau de instrução**, **CBO** e o endereço com **CEP**.",
@@ -1078,6 +999,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "inválido"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Abra o funcionário e clique em **Editar**. Na aba **Dados pessoais**, desça até **Documentos da ficha de registro**.",
         "Preencha o **Título de eleitor** (12 números, com zona e seção), o **Certificado de reservista** (aparece para homens), a **CNH** com categoria e validade e, se ele ainda tiver a carteira de papel, a **CTPS física**.",
         "💡 Esses documentos ficam só na ficha de registro: o eSocial não pede mais título, reservista, CNH nem CTPS.",
@@ -1106,6 +1028,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "ficha"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários** e abra o funcionário.",
         "Na ficha do funcionário, aba **Contrato e pagamento**, em **Pagamento do salário**, escolha a **Forma** **Pix**.",
         "Em **Tipo da chave**, escolha **CPF**, **Celular**, **E-mail**, **CNPJ** ou **Chave aleatória**.",
         "Digite a **Chave Pix**: o campo coloca os pontos, traços e parênteses sozinho.",
@@ -1132,6 +1055,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "motivo"
       ],
       "passos": [
+        "Acesse o menu **RH › eSocial**.",
         "A admissão do funcionário (S-2200) precisa estar **aceita** no eSocial.",
         "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Desligamento (S-2299)** na linha do funcionário.",
         "Informe o **Último dia de trabalho**, o **Tipo de desligamento** e o **Aviso prévio**, e clique em **Calcular e ver as verbas**.",
@@ -1195,6 +1119,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "retificar"
       ],
       "passos": [
+        "Acesse o menu **RH › 13º salário**.",
         "Primeiro confira o 13º em **Recursos Humanos › 13º salário** e registre a data em que a 2ª parcela foi paga.",
         "Em **Recursos Humanos › eSocial**, clique em **Abrir o 13º**. Para cada funcionário aparece a folha do 13º com as rubricas: o 13º, o desconto da 1ª parcela, o INSS e o IR.",
         "Clique em **Gerar S-1200 do 13º** em cada funcionário. Depois, na tela do eSocial, **Enviar pendentes** e **Consultar resultado**.",
@@ -1227,6 +1152,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "experiência"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários** e abra o funcionário.",
         "Primeiro altere a ficha do funcionário em **Recursos Humanos › Funcionários** (cargo, salário, tipo de jornada, horários...). O eSocial recebe o contrato inteiro como está na ficha.",
         "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Alteração (S-2206)** na linha do funcionário.",
         "Confira a **Data da alteração** e clique em **Conferir**. A tela mostra **o que mudou** desde o último envio aceito e o contrato completo que vai ao eSocial.",
@@ -1262,6 +1188,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nome social"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários** e abra o funcionário.",
         "Primeiro altere a ficha do funcionário em **Recursos Humanos › Funcionários** (endereço, estado civil, escolaridade, dependentes, deficiência, telefone ou e-mail). O eSocial recebe os dados pessoais inteiros como estão na ficha.",
         "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Dados pessoais (S-2205)** na linha do funcionário.",
         "Informe a **Data da alteração** (o dia em que o dado mudou de verdade, como o dia da mudança ou do casamento) e clique em **Conferir**. A tela mostra **o que mudou** desde o último envio aceito.",
@@ -1289,6 +1216,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "EC 141"
       ],
       "passos": [
+        "Acesse o menu **RH › eSocial**.",
         "Desde 16/12/2026 a jornada passa a ter duas folgas por semana e no máximo 42 horas. Quem estava no eSocial com jornada de uma folga precisa de uma alteração de contrato (S-2206) até **15/01/2027**.",
         "Em **Recursos Humanos › eSocial**, os funcionários nessa situação aparecem com um aviso em amarelo no bloco **Trabalhadores**.",
         "Abra a ficha do funcionário e troque o **Tipo de jornada** por um dos tipos de duas folgas (ou 12x36, turno de revezamento ou demais tipos). Ajuste as **horas semanais** e a **descrição dos horários**.",
@@ -1316,6 +1244,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "15 dias"
       ],
       "passos": [
+        "Acesse o menu **RH › Afastamentos**.",
         "Lance o afastamento no RH, na ficha do funcionário › **Afastamentos**, com o tipo, o início e o fim.",
         "Em **Recursos Humanos › eSocial**, o bloco **Afastamentos** mostra os afastamentos de quem já tem a admissão aceita.",
         "Clique em **Gerar afastamento** (ou **Gerar início do afastamento**, se ainda não se sabe o fim). Depois, **Enviar pendentes** e **Consultar resultado**.",
@@ -1348,6 +1277,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "prazo"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários** e abra o funcionário.",
         "Lance o ASO na ficha do funcionário, aba **Exames (ASO)**. A admissão do funcionário (S-2200) precisa estar **aceita** no eSocial.",
         "Em **RH › eSocial**, no bloco **Exames ocupacionais (S-2220)**, cada ASO aparece com o tipo, a data, o resultado e o **prazo**.",
         "Clique em **Gerar S-2220**. Depois, **Enviar pendentes** e **Consultar resultado**.",
@@ -1379,6 +1309,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "S-1210"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Cadastre o sócio na ficha com o **Tipo de vínculo** **Sócio (pró-labore)**, com os dados pessoais completos, o cargo e o CBO.",
         "Em **RH › eSocial**, clique em **Gerar tabelas** e envie: a rubrica **1300 (pró-labore)** precisa estar aceita antes da primeira folha.",
         "No bloco **Sócios com pró-labore (S-2300)**, clique em **Gerar S-2300**. Depois, **Enviar pendentes** e **Consultar resultado**.",
@@ -1407,6 +1338,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "folha enviada por engano"
       ],
       "passos": [
+        "Acesse o menu **RH › eSocial**.",
         "Em **RH › eSocial**, na lista de eventos, clique em **Detalhes** no evento **aceito** que quer excluir.",
         "Clique em **Excluir no eSocial (S-3000)** e confirme em **Sim, gerar S-3000**.",
         "Depois, **Enviar pendentes** e **Consultar resultado**.",
@@ -1437,6 +1369,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "retificar"
       ],
       "passos": [
+        "Acesse o menu **RH › Movimento do mês**.",
         "Lance o movimento do mês (faltas, horas extras, benefícios) em **RH › Movimento do mês**. A folha do eSocial usa o mesmo cálculo do holerite.",
         "Em **RH › eSocial**, clique em **Abrir a folha do mês**. Escolha o mês com as setas.",
         "Na linha do funcionário, clique em **Ver e gerar**: aparecem as verbas com o código da rubrica, os totais, o líquido e as bases do INSS, FGTS e IRRF.",
@@ -1478,6 +1411,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pagamento esquecido"
       ],
       "passos": [
+        "Acesse o menu **RH › eSocial**.",
         "A folha do mês (S-1200) ou o desligamento (S-2299) do funcionário precisa estar **aceito** no eSocial.",
         "Em **RH › eSocial**, clique em **Abrir os pagamentos**. Escolha com as setas o **mês em que o dinheiro foi pago**, que nem sempre é o mês da folha.",
         "💡 Exemplo: a folha de dezembro paga em 6 de janeiro é informada em **janeiro**. A folha paga dentro do próprio mês é informada no mesmo mês.",
@@ -1511,6 +1445,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "competência"
       ],
       "passos": [
+        "Acesse o menu **RH › eSocial**.",
         "Primeiro envie e deixe **aceitos** a folha (S-1200), os pagamentos (S-1210) e as rescisões do mês.",
         "Em **RH › eSocial**, clique em **Abrir o fechamento** e escolha o mês com as setas.",
         "Confira a lista **Eventos do mês**: tudo precisa estar como **aceito**. Se algo estiver na fila ou aguardando, envie e consulte antes.",
@@ -1538,6 +1473,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "ministério do trabalho"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Abra o funcionário e vá na aba **Contrato e pagamento**.",
         "No campo **Código da profissão (CBO)**, digite o nome da profissão, como **frentista**, **balconista** ou **auxiliar administrativo**. Também dá para digitar o código.",
         "Escolha na lista. Quando a busca acha por um nome alternativo, a linha de baixo mostra o nome oficial da CBO.",
@@ -1573,6 +1509,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Vendas**.",
         "No menu, clique em **Vendas**. Abre uma tela com um cartão para cada assunto: **Orçamentos e vendas**, **Novo orçamento**, **Notas fiscais de produto**, **Notas recusadas**, **Solicitações de crédito**, **Importar lista** e os demais que a sua empresa usa.",
         "💡 O cartão **Orçamentos e vendas** mostra quantas vendas o mês já tem e o total. **Notas recusadas** e notas não autorizadas aparecem em destaque quando existem.",
         "Clique no cartão para abrir o assunto. **Novo orçamento** já abre a tela para começar um orçamento.",
@@ -1595,6 +1532,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "lembrar"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas**.",
         "Na tela **Orçamentos / Vendas**, use o seletor ao lado da pesquisa: **Todos**, **Vendas** ou **Orçamentos**.",
         "✅ O sistema guarda os filtros (tipo, status, vendedor, mês e pesquisa) do jeito que você deixou. Ao sair e voltar para a tela, eles continuam iguais.",
         "💡 Cada tela guarda o seu: produtos e serviço não se misturam, e cada empresa e cada usuário tem os próprios filtros.",
@@ -1673,6 +1611,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **RH**.",
         "Clique em **RH** no menu: abre a tela com um cartão colorido para cada assunto, com o número que pede atenção agora (ex.: movimento atrasado, férias perto do limite, documentos pendentes).",
         "No topo de cada tela do RH há abas por assunto: **Funcionários**, **Movimento do mês**, **Férias**, **Afastamentos**, **Rescisão**, **Benefícios** e **Documentos da admissão**.",
         "Embaixo das abas ficam as ações daquele assunto. A mais usada fica em destaque, à esquerda.",
@@ -1702,7 +1641,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "imprimir"
       ],
       "passos": [
-        "Abra **RH** e clique no cartão **Relatórios**. Depois escolha o relatório.",
+        "Acesse o menu **RH › Relatórios** e escolha o relatório.",
         "**Quadro de funcionários**: cargo, setor, admissão, tempo de casa, situação e salário do mês, com o total da folha. Marque **Incluir desligados** para ver o histórico.",
         "**Custo por funcionário**: salário, FGTS de 8%, provisão de férias + 1/3 (1/9 do salário), provisão do 13º (1/12) e o custo da empresa com benefícios. Em **INSS da empresa**, escolha Simples Nacional (anexos I, II, III e V não pagam) ou cerca de 27,8% para Simples anexo IV, Presumido e Real.",
         "**Faltas, atrasos e horas extras**: soma os lançamentos do movimento do mês por funcionário no período escolhido (até 24 meses).",
@@ -1725,6 +1664,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "confirmar"
       ],
       "passos": [
+        "Acesse o menu **RH › Movimento do mês**.",
         "Quem tem **Recebe adiantamento todo mês** marcado na ficha já aparece com o vale lançado ao abrir o **Movimento do mês**, com o valor e o dia da ficha.",
         "Confira os valores. Para mudar, clique no funcionário e no lápis do vale.",
         "Clique em **Confirmar e lançar no Financeiro**, na faixa azul. Cada vale vira uma conta a pagar no nome do funcionário, vencendo no dia do vale.",
@@ -1801,6 +1741,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "folha"
       ],
       "passos": [
+        "Acesse o menu **RH › Movimento do mês**.",
         "Em **RH › Movimento do mês**, clique em **Quem faz a folha** e escolha **Contabilidade da própria empresa**. Clique em **Salvar**.",
         "Quando terminar os lançamentos do mês, o RH clica em **Fechar e entregar à contabilidade**. Não precisa de e-mail de fora.",
         "Os usuários com perfil **Contador** recebem um aviso por e-mail com o PDF e os atestados, e veem no **Início** que o movimento chegou.",
@@ -1826,6 +1767,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cobrar"
       ],
       "passos": [
+        "Acesse o menu **Escritório › Folha dos clientes** (ou o **Início** do escritório).",
         "No **Início** do escritório, o bloco **Folha do mês** mostra quantos clientes já enviaram o movimento e quantos faltam.",
         "Até o dia 15 o bloco mostra o mês passado; depois do dia 15, o mês corrente.",
         "Na lista de quem falta, aparece se o cliente ainda está lançando (**em aberto**), se **fechou, falta enviar** ou se **reabriu**. Clique em **Entrar** para abrir a empresa dele.",
@@ -1935,6 +1877,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "checklist"
       ],
       "passos": [
+        "Acesse o menu **RH › Documentos da admissão** (ou **RH › Funcionários**).",
         "Abra o funcionário e vá na aba **Documentos**.",
         "Para cada documento, escolha a **Situação**: **Pendente**, **Entregue** ou **Dispensado** (quando não se aplica, como a reservista para mulheres).",
         "Clique em **Anexar** para guardar o PDF ou a foto do documento (até 10 MB). Anexar já marca como entregue.",
@@ -1977,6 +1920,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "efetivar"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Na lista de **Recursos Humanos › Funcionários**, quem está em experiência mostra a etiqueta **Experiência vence em X dias**.",
         "A etiqueta fica laranja com 15 dias ou menos e vermelha com 5 dias ou menos.",
         "Na ficha, aba **Contrato e pagamento**, aparecem as datas do 1º período e da prorrogação.",
@@ -2045,6 +1989,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Anexo IV"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Em **RH › Funcionários**, clique em **Novo funcionário** e preencha os **Dados pessoais** do sócio, como de um empregado.",
         "Na aba **Contrato e pagamento**, em **Tipo de vínculo**, escolha **Sócio (pró-labore)**.",
         "Informe o **Início como sócio**, o **Cargo** (ex.: sócio administrador), o código da profissão (**CBO**) e o **Pró-labore mensal**.",
@@ -2071,6 +2016,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "excluir funcionário"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Abra o funcionário e vá na aba **Situação**.",
         "Escolha **Desligado**, informe a **Data do desligamento** e o **Motivo**, e clique em **Salvar**.",
         "💡 Prefira desligar em vez de excluir: o histórico e os documentos continuam guardados. Se a pessoa voltar, cadastre de novo com o mesmo CPF.",
@@ -2095,7 +2041,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "calendário"
       ],
       "passos": [
-        "No menu **RH**, clique em **Férias**.",
+        "Acesse o menu **RH › Férias**.",
         "Os quadros do alto mostram quantos estão com **Prazo perdido**, **Perto do limite**, **Pode tirar** e **Em dia**. Clique num quadro para ver só essas pessoas.",
         "Na tabela, **Saldo** é quanto a pessoa já pode tirar e **Tirar até** é o último dia para começar as férias sem pagar em dobro.",
         "A linha do tempo de cada funcionário mostra o ano inteiro: as barras laranja são as férias marcadas, a linha escura é hoje e a linha vermelha é o limite para começar sem pagar em dobro. Use as setas ao lado do ano para ver outro ano.",
@@ -2123,7 +2069,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "plano de saúde"
       ],
       "passos": [
-        "No menu **RH**, clique em **Benefícios**.",
+        "Acesse o menu **RH › Benefícios**.",
         "Escolha o mês com as setas. O quadro **Quanto comprar** mostra o total de cada benefício e de cada operadora.",
         "Abaixo vem a lista por funcionário: valor do mês, desconto em folha e como foi calculado (dias úteis × valor do dia, por exemplo).",
         "💡 Para o total sair separado por operadora, escreva o nome dela na **Descrição** do benefício, na ficha do funcionário (ex.: \"Metrobus\", \"Alelo\").",
@@ -2149,6 +2095,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "abono"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Abra o funcionário, clique em **Editar** e vá na aba **Férias**.",
         "Ao lado de cada férias marcada há os botões **Aviso** e **Recibo**. Clique para baixar o PDF.",
         "**Aviso**: entregue ao funcionário com pelo menos 30 dias de antecedência e peça para ele assinar e datar o **Ciente** (CLT art. 135). Guarde a via assinada.",
@@ -2179,6 +2126,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "assinar"
       ],
       "passos": [
+        "Acesse o menu **RH › Funcionários**.",
         "Em **RH › Funcionários**, clique no funcionário para abrir a ficha.",
         "No alto, clique em **Contrato de experiência** ou em **Declaração do vale-transporte**. O PDF é baixado pronto para imprimir.",
         "**Contrato de experiência**: sai com a função, o CBO, o salário, a jornada, o local e o prazo. Se a ficha tiver o 2º período, a última página é o **Termo de prorrogação**, para assinar quando a experiência for prorrogada.",
@@ -2371,6 +2319,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "dia útil"
       ],
       "passos": [
+        "Acesse o menu **RH › Movimento do mês**.",
         "Em **RH › Movimento do mês**, a faixa de cima mostra **Enviar até** com a data. Se passar sem enviar, fica vermelha: **Atrasado**.",
         "O prazo padrão é o **2º dia útil do mês seguinte**, porque o salário vence no 5º dia útil e o contador precisa calcular antes.",
         "Para mudar, clique em **Quem faz a folha** e escolha em **Mandar o movimento até o … dia útil**. Ali também liga ou desliga o **lembrete por e-mail** (1 dia antes e no dia do prazo).",
@@ -2395,6 +2344,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "orçamento"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra o orçamento para editar.",
         "Abra o orçamento para editar e passe o mouse sobre a linha do item.",
         "À esquerda do nome aparece uma **alcinha** (seis pontinhos).",
         "Clique nela, segure e arraste a linha para cima ou para baixo. Uma linha colorida mostra onde o item vai ficar.",
@@ -2424,6 +2374,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "vincular os"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Notas fiscais de serviço**.",
         "Sim. Várias vezes por dia, e também ao abrir **Notas fiscais de serviço**, o sistema busca as notas emitidas fora dele: no **portal nacional da NFS-e** (Emissor Nacional) e no sistema da prefeitura. Entram as do mês atual e do anterior.",
         "✅ Elas aparecem na lista com a origem **Outro sistema**, com o número, o cliente e os valores da nota oficial.",
         "✅ Cada nota autorizada gera a **conta a receber** no Financeiro, pelo valor líquido, com vencimento para daqui a 28 dias. Se não quiser, mude em **Configurações › Minha Empresa** a opção **Nota emitida fora do ERP gera conta a receber?** para **Não**.",
@@ -2456,6 +2407,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "RNTRC"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Veículos de carga** (ou **Cadastros › Motoristas**).",
         "O cadastro aparece para empresas com o módulo **Transporte de cargas** liberado.",
         "No menu, abra **Cadastros › Veículos de carga** e clique em **Novo veículo**.",
         "Escolha **Tração** (caminhão ou cavalo) ou **Reboque** (carreta) e preencha **Placa**, **UF**, **Tara** (peso vazio) e o **Tipo de carroceria**. Para tração, escolha o **Tipo de rodado**; para reboque, informe a **Capacidade (kg)**.",
@@ -2488,6 +2440,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Cadastros**.",
         "No menu, clique em **Cadastros**. Abre uma tela com um cartão para cada cadastro: **Clientes**, **Fornecedores**, **Produtos**, **Serviços**, **Técnicos**, **Centros de custo** e os demais que a sua empresa usa.",
         "Clique no cartão para abrir o cadastro.",
         "Para voltar aos cartões, clique em **← Cadastros** no alto da tela ou na aba **Cadastros** do menu do topo.",
@@ -2511,6 +2464,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "sumiu"
       ],
       "passos": [
+        "Acesse o menu **Cadastros**.",
         "Todos os cadastros ficam no menu **Cadastros**, logo abaixo do Dashboard: **Clientes**, **Fornecedores**, **Transportadoras**, **Produtos**, **Categorias**, **Serviços** e os demais.",
         "O menu **Vendas** mostra só o que é venda: **Orçamentos / Vendas de produtos**, **Minhas Solicitações de Crédito**, **Notas fiscais de produto**, **Notas recusadas pelo cliente**, **Importar Lista** e **Cotação de Fornecedor**.",
         "Os orçamentos de serviço ficam no menu **Serviços** › **Orçamentos de serviço**, junto com as **Ordens de serviço** e as **Notas fiscais de serviço**.",
@@ -2536,6 +2490,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "dias"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra a venda (ou o orçamento que vai virar venda).",
         "Ao gerar ou editar a venda (de produto ou de serviço), em **Condição** escolha **Outro prazo (dias ou data)**.",
         "Digite o prazo em **Prazo (dias)** — por exemplo **20** — e a data de **Vencimento** é calculada sozinha.",
         "💡 Se preferir, digite direto a data em **Vencimento**: a condição se ajusta sozinha para o número de dias até essa data.",
@@ -2560,6 +2515,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "fornecedor"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Clientes** e abra o cliente.",
         "No cadastro de cliente ou fornecedor, todo endereço precisa ter **CEP** com 8 números — igual ao **CPF/CNPJ**, o sistema não salva sem ele.",
         "Digite o **CEP** e clique na lupa ao lado: rua, bairro, cidade e UF são preenchidos sozinhos. Confira e corrija se algo vier errado.",
         "💡 Para cliente pessoa física não há consulta pelo CPF, por isso o CEP é o caminho mais rápido para completar o endereço.",
@@ -2583,6 +2539,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "financeiro"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra a venda.",
         "Ao **editar** uma venda e mudar os itens, desconto, frete, parcelas, vencimento ou cliente, a conta a receber dela é atualizada sozinha ao salvar.",
         "✅ Se nenhuma parcela foi recebida ainda, as parcelas são refeitas conforme o pagamento escolhido na venda.",
         "💡 Se alguma parcela já foi recebida, ela fica como está e a diferença é dividida entre as parcelas em aberto, mantendo os vencimentos.",
@@ -2612,6 +2569,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "saldo na entrega"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Novo orçamento**.",
         "No orçamento, preencha **Sinal %** (ex: 50) e **Dias** (prazo para entregar depois que o cliente confirma) no campo **SINAL % / ENTREGA (DIAS)**.",
         "✅ O PDF do orçamento sai com \"50% no ato do pedido e 50% na entrega\" e \"Prazo de entrega: 15 dias após a confirmação do pedido\".",
         "Quando o cliente confirmar, clique em **Gerar Venda**. A condição **Sinal + saldo na entrega** já vem escolhida, com a **Entrega prevista** calculada pelo prazo.",
@@ -2638,6 +2596,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "serviço"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Orçamentos de serviço** e abra (ou crie) o orçamento.",
         "Num **orçamento de serviço**, clique em **Bandeja de serviços**, ao lado do botão **+ Novo Item**. A bandeja não aparece no orçamento de produto.",
         "Abre um painel do lado direito com todos os serviços cadastrados. Use a **busca** ou as **categorias** para filtrar.",
         "Marque os serviços e clique em **Adicionar selecionados**, ou arraste um serviço para fora da bandeja, em cima do orçamento.",
@@ -2660,6 +2619,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "meu faturamento"
       ],
       "passos": [
+        "Acesse o menu **Dashboard** com o usuário do vendedor.",
         "Quem tem o perfil **Vendedor** vê, ao entrar no sistema, um painel próprio — com as vendas e orçamentos apenas dele, nunca o faturamento total da empresa.",
         "O painel mostra vendas de hoje e do mês, quantidade de clientes na carteira, situação dos orçamentos (abertos, aprovados, perdidos) e o faturamento próprio dos últimos 12 meses em gráfico.",
         "💡 Administrador, Gerente e Financeiro podem comparar todos os vendedores: no Dashboard geral, use o botão de comparativo para ver vendas, orçamentos e carteira lado a lado, por mês.",
@@ -2679,6 +2639,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "ficha do cliente"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Clientes** e abra o cliente.",
         "Na ficha do cliente (ou a partir de um orçamento, venda ou NF-e dele), clique no botão **Histórico**.",
         "A aba **Itens** lista tudo que o cliente já comprou ou cotou, com data, referência (venda ou orçamento) e valor — clique numa linha para abrir o documento de origem.",
         "A aba **Orçamentos** mostra todos os orçamentos do cliente, com status e o número da NF-e quando já foi emitida a partir de uma venda gerada.",
@@ -2700,6 +2661,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "endereço de entrega"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Clientes** e abra o cliente.",
         "No cadastro do cliente, ao adicionar ou editar um endereço, preencha o campo **Apelido (opcional)** — por exemplo \"Filial Norte\" ou \"Clínica Esperança\" — para diferenciar endereços quando o cliente tem mais de um.",
         "💡 O apelido aparece no lugar do logradouro na lista de endereços, facilitando encontrar o endereço certo na hora de gerar uma venda ou orçamento.",
         "Para cliente Pessoa Jurídica, os campos **CNAE Principal** e **CNAEs Secundários** são preenchidos automaticamente ao buscar os dados pelo CNPJ.",
@@ -2726,6 +2688,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "211110"
       ],
       "passos": [
+        "Acesse o menu **Compras › Fretes recebidos (CT-e)**.",
         "Vale a partir de **2027** para empresa do regime regular que paga frete a **caminhoneiro autônomo** (pessoa física ou MEI).",
         "O autônomo emite o CT-e pelo aplicativo **Nota Fiscal Fácil**, da SEFAZ. O CT-e chega sozinho em **Compras › Fretes recebidos (CT-e)**.",
         "Abra o CT-e. Se ele foi emitido por autônomo e a sua empresa é quem paga o frete, aparece o quadro **Crédito presumido do frete de autônomo**.",
@@ -2756,6 +2719,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Compras**.",
         "No menu, clique em **Compras**. Abre uma tela com os cartões **Notas de compra**, **Importar XML**, **Lançar compra** e **Fretes recebidos (CT-e)**.",
         "💡 **Notas de compra** fica em destaque quando há nota da SEFAZ esperando entrada. **Fretes recebidos** fica em destaque quando há frete para confirmar.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
@@ -2774,6 +2738,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cst ibs cbs"
       ],
       "passos": [
+        "Acesse o menu **Compras › Importar XML** (ou **Compras › Notas de compra**, para uma compra já lançada).",
         "Ao importar o XML de uma compra cujo fornecedor já emite na Reforma Tributária, os campos de **IBS**, **CBS** e **Imposto Seletivo** são preenchidos automaticamente na compra e nos itens.",
         "💡 Para uma compra antiga (importada antes desses campos existirem), abra a compra e clique no botão de reprocessar ao lado do XML — o sistema relê o XML já salvo e preenche os valores, sem mudar estoque ou financeiro.",
         "✅ Para atualizar várias compras de uma vez, use o botão **Reforma Tributária** na lista de Compras — ele reprocessa todas as compras que têm XML salvo mas ainda não têm esses campos preenchidos."
@@ -2805,6 +2770,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Fiscal**.",
         "No menu, clique em **Fiscal**. Abre uma tela com um cartão para cada assunto: **Apuração do Simples**, **Revisão dos últimos 5 anos**, **Notas fiscais de produto**, **Notas fiscais de serviço**, **Fretes recebidos (CT-e)**, **Regras de NCM**, **Regras de CFOP** e **Contador** (aparecem só os que a sua empresa usa).",
         "💡 O cartão **Apuração do Simples** já mostra o valor do DAS do mês passado e o vencimento. **Fretes recebidos** fica em destaque quando tem frete para confirmar.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos.",
@@ -2860,7 +2826,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "produtor rural"
       ],
       "passos": [
-        "Abra a nota fiscal que deu o erro (ela fica como rascunho ou **Rejeitada**).",
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota que deu o erro (ela fica como rascunho ou Rejeitada).",
         "**Opção 1 — corrigir só na nota:** na seção **Dados do Cliente**, preencha o campo que faltou (por exemplo **CEP**, **Cidade** ou **Bairro**) e clique em **Salvar rascunho**.",
         "**Opção 2 — corrigir no cadastro do cliente:** abra o cliente em outra aba, edite o endereço, preencha o campo que faltou e salve. Volte na nota e recarregue a página: os campos que estavam vazios na nota são completados sozinhos com o cadastro. Para trocar também o que já estava preenchido, clique em **Atualizar dados do cadastro**, em **Dados do Cliente**.",
         "✅ Ao transmitir, o sistema também completa sozinho, com o cadastro do cliente, o que ainda estiver vazio na nota (como a Inscrição Estadual).",
@@ -2918,6 +2884,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Estoque**.",
         "No menu, clique em **Estoque**. Abre uma tela com um cartão para cada assunto: **Inventário / Ajuste**, **Produtos**, **Separação de pedidos**, **Controle de lotes**, **Locais de estoque**, **Promoções** e **Ordens de produção** (aparecem só os que a sua empresa usa).",
         "💡 **Separação de pedidos** fica em destaque quando há venda esperando para separar. **Promoções** e **Ordens de produção** mostram quantas estão ativas ou em aberto.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
@@ -2937,6 +2904,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "etiqueta"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Produtos** e abra (ou crie) o produto.",
         "Se o campo **Código interno** ficar em branco, o sistema cria o código com as **iniciais da empresa** seguidas de 9 números aleatórios (ex.: KO482915307).",
         "O **Código original** do fabricante não faz mais parte do código interno.",
         "Produtos antigos, que ainda têm o final do código original no código interno, recebem o código novo quando você edita e salva qualquer campo deles.",
@@ -2959,7 +2927,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "ncm"
       ],
       "passos": [
-        "No menu, clique em **Produtos** e depois em **Novo Produto**.",
+        "Acesse o menu **Cadastros › Produtos** e clique em **Novo Produto**.",
         "Preencha o **Nome** do produto e o **Código Interno** (código usado pela empresa).",
         "Selecione a **Categoria** do produto. Se não existir, cadastre a categoria antes (veja o artigo *Como criar uma categoria*).",
         "Informe o **Preço de Custo** e o **Preço de Venda**.",
@@ -2983,6 +2951,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "código equivalente"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Produtos**.",
         "Na lista de **Produtos**, abra o menu do produto que serve de base e clique em **Clonar**.",
         "Ajuste o que for diferente: **Descrição**, **Código original**, **Código equivalente**, **Marca**, **Valor de custo** e **IPI**.",
         "💡 O resto (NCM, categoria, tributação, unidade) é copiado igual ao produto de origem.",
@@ -3036,6 +3005,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "manufaturado"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Produtos** e abra (ou crie) o produto acabado.",
         "No cadastro do produto, escolha o **Formato** \"Ficha Técnica (Manufaturado)\" — use isso no produto acabado que sua empresa fabrica (ex: a capota pronta), não nos materiais que ela compra.",
         "Informe a **Perda de material (%)** na seção Ficha Técnica — o quanto costuma se perder de material no processo de fabricação (recorte, refugo). Ex: 15%.",
         "Preencha o **Prazo de produção (dias úteis)** — ex: 7. É esse prazo que aparece no orçamento para o produto; o vendedor não consegue mudar.",
@@ -3074,7 +3044,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "diluir custo"
       ],
       "passos": [
-        "No menu **Estoque**, abra **Custos de produção**.",
+        "Acesse o menu **Cadastros › Custos de produção**.",
         "Clique em **Adicionar despesa** e cadastre cada despesa fixa do mês com o valor mensal: aluguel, energia, água, contador e salários fixos.",
         "Em **Produção média (unidades/mês)**, informe quantas peças a fábrica faz por mês e clique em **Salvar**.",
         "⚠️ Use a média real dos últimos 3 meses (total produzido nos 3 meses ÷ 3), não um chute. Se a produção informada for maior que a real, o custo fica menor do que deveria.",
@@ -3105,7 +3075,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "capota"
       ],
       "passos": [
-        "No menu **Estoque**, abra **Profissionais**. (Também dá para chegar pelo link **editar valores dos profissionais**, na seção Mão de obra da Ficha Técnica.)",
+        "Acesse o menu **Cadastros › Profissionais**. (Também dá para chegar pelo link **editar valores dos profissionais**, na seção Mão de obra do produto.)",
         "Para cadastrar um profissional novo, clique em **Novo profissional**, informe o **Nome do cargo/função**, escolha **Por peça pronta** ou **Por hora** e digite o valor.",
         "Para mudar um valor, clique no lápis (**Editar valor**) na linha do profissional, digite o novo valor e clique no ✓ para salvar.",
         "✅ O custo e o preço de venda de todas as peças que usam esse profissional na Ficha Técnica são recalculados na hora.",
@@ -3131,6 +3101,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "não mudou"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Minha Empresa** para ver a **Margem de lucro**.",
         "Peças com Ficha Técnica (fabricadas) usam sempre a **Margem de lucro** das **Configurações** da empresa.",
         "Ao salvar uma nova margem nas Configurações, o sistema recalcula na hora o preço de venda de todas as peças fabricadas.",
         "O **Frete (%)** da peça fabricada fica no cadastro dela, em **Dados financeiros**. Peça nova começa com 0%, porque o frete dos insumos já entra no custo deles. Preencha só se quiser reservar um valor para a entrega.",
@@ -3158,7 +3129,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "tributo"
       ],
       "passos": [
-        "No menu **Estoque**, abra **Custos de produção** e vá até o bloco **Imposto sobre a venda**.",
+        "Acesse o menu **Cadastros › Custos de produção** e vá até o bloco **Imposto sobre a venda**.",
         "Em **Valor do DAS**, digite o valor da última guia do Simples que você pagou.",
         "Em **Faturamento do mês**, digite o total das notas emitidas no mês a que essa guia se refere.",
         "O sistema calcula a **Alíquota** sozinho. Ex.: DAS de R$ 1.800,00 ÷ faturamento de R$ 30.000,00 = 6%.",
@@ -3184,7 +3155,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "orçamento servico"
       ],
       "passos": [
-        "Acesse **Produtos** no menu.",
+        "Acesse o menu **Cadastros › Produtos**.",
         "Clique em **+ Novo Produto**.",
         "No topo do formulário, clique no botão **🔧 Serviço** para mudar o tipo de cadastro.",
         "Preencha o **Nome do serviço** (ex: Hora trabalhada, Limpeza de bico injetor, Km rodado).",
@@ -3211,7 +3182,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "duplicada"
       ],
       "passos": [
-        "No menu, clique em **Categorias**.",
+        "Acesse o menu **Cadastros › Categorias**.",
         "Clique em **Nova Categoria**.",
         "Em **Categoria de**, escolha **Produto** ou **Serviço**.",
         "Informe o **Nome** da categoria (ex: Filtros, Correias, Mão de obra, Deslocamento).",
@@ -3234,7 +3205,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "editar"
       ],
       "passos": [
-        "No menu, clique em **Produtos**.",
+        "Acesse o menu **Cadastros › Produtos**.",
         "Encontre o produto desejado (use a barra de pesquisa se necessário).",
         "Clique no produto e depois em **Editar** (ícone de lápis).",
         "Atualize o **Preço de Custo** e/ou o **Preço de Venda** nos campos correspondentes.",
@@ -3253,6 +3224,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "saldo"
       ],
       "passos": [
+        "Acesse o menu **Estoque › Inventário / Ajuste** (ou **Cadastros › Produtos**, para um produto só).",
         "Para ajuste pontual de um produto: acesse **Produtos**, encontre o produto, clique em **Editar** e altere o campo **Quantidade Disponível**, depois salve.",
         "Para ajuste em lote de vários produtos: acesse **Estoque → Inventário / Ajuste** no menu.",
         "Na tela de inventário, localize os produtos e informe a quantidade real contada.",
@@ -3274,7 +3246,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "endereço"
       ],
       "passos": [
-        "No menu, clique em **Clientes** e depois em **Novo Cliente**.",
+        "Acesse o menu **Cadastros › Clientes** e clique em **Novo Cliente**.",
         "Selecione o tipo: **Pessoa Física** (CPF) ou **Pessoa Jurídica** (CNPJ).",
         "Preencha o nome, CPF ou CNPJ e os dados de contato (telefone, e-mail).",
         "⚠️ O sistema confere os números do CPF e do CNPJ e não deixa salvar um documento inválido. O novo CNPJ com letras (ex: 12.ABC.345/01DE-35) também é aceito.",
@@ -3297,7 +3269,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "encontrar"
       ],
       "passos": [
-        "No menu, clique em **Clientes**.",
+        "Acesse o menu **Cadastros › Clientes**.",
         "Use a barra de pesquisa no topo da lista para buscar por nome, CPF, CNPJ ou telefone.",
         "Clique no cliente desejado para ver os detalhes ou editar os dados."
       ]
@@ -3317,6 +3289,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "abatimento"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Clientes**, abra o cliente e clique em **Histórico**.",
         "Abra o **Histórico do Cliente** e vá na aba **Crédito**.",
         "Na seção **Saldo de crédito (vale-compra)**, preencha o **Valor**, escolha o **Motivo** (devolução de mercadoria, garantia, cortesia comercial ou outro) e, se quiser, uma justificativa.",
         "Clique em **Conceder**. ✅ O crédito já fica disponível na hora, sem precisar de aprovação.",
@@ -3336,7 +3309,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "empresa"
       ],
       "passos": [
-        "No menu, clique em **Fornecedores** e depois em **Novo Fornecedor**.",
+        "Acesse o menu **Cadastros › Fornecedores** e clique em **Novo Fornecedor**.",
         "Preencha o nome, CNPJ e dados de contato.",
         "Informe o endereço completo.",
         "Clique em **Salvar**.",
@@ -3379,6 +3352,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "trocar código"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra o orçamento.",
         "Ao adicionar ou editar um item do orçamento, procure a faixa **Código no Orçamento**.",
         "Escolha **Código Interno** (o seu código), **Código Original** (o do fabricante) ou **Código Equivalente**.",
         "O código que vai aparecer para o cliente fica escrito ao lado dos botões.",
@@ -3403,7 +3377,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "misturar"
       ],
       "passos": [
-        "No menu, clique em **Vendas**, depois no botão **Novo** (no alto da lista) e escolha **Orçamento de produto** ou **Orçamento de serviço**.",
+        "Acesse o menu **Vendas › Novo orçamento** e escolha **Orçamento de produto** ou **Orçamento de serviço**.",
         "⚠️ Produtos e serviços não ficam no mesmo orçamento: o de produto vira NF-e e o de serviço vira NFS-e. Se o cliente precisa dos dois, faça um orçamento de cada.",
         "💡 Enquanto o orçamento ainda não tem itens, dá para trocar entre **Produto** e **Serviço** no alto da tela. Depois do primeiro item, o tipo fica fixo.",
         "Selecione o **Cliente**. Se ainda não estiver cadastrado, cadastre-o antes.",
@@ -3426,7 +3400,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "confirmar"
       ],
       "passos": [
-        "Abra o orçamento desejado na lista de **Vendas**.",
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra o orçamento desejado.",
         "Clique em **Gerar Venda** (botão de ações).",
         "Confirme a forma de pagamento, condição (à vista ou a prazo) e a data de vencimento se for parcelado.",
         "Clique em **Confirmar Venda**.",
@@ -3452,6 +3426,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cfop"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra o orçamento ou a venda.",
         "Ao gerar a venda (ou criar uma venda avulsa), abra a seção **Informações fiscais** e escolha o **Tipo de Operação**.",
         "Use **Comodato** para empréstimo de equipamento, **Consignação** para mercadoria que fica com o cliente sem ser vendida ainda, **Demonstração** para levar o produto para o cliente testar, **Bonificação** para brinde/doação sem cobrança, ou **Simples Remessa** para outras saídas sem venda.",
         "Quando o item retornar, registre uma nova venda escolhendo o tipo **Retorno de Comodato**, **Devolução de Consignação**, **Retorno de Demonstração** ou **Devolução de Simples Remessa**, conforme o caso.",
@@ -3475,7 +3450,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "equipamento"
       ],
       "passos": [
-        "No menu, clique em **Vendas** e depois em **Contratos**.",
+        "Acesse o menu **Vendas › Contratos**.",
         "Clique em **Novo Contrato**.",
         "Busque e selecione o **Cliente**.",
         "Escolha o **Tipo de Contrato**: Serviço (PMP de equipamento), Fornecimento de Peças, ou Peças + Serviço.",
@@ -3500,7 +3475,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cliente"
       ],
       "passos": [
-        "Abra o orçamento na lista de **Vendas**.",
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra o orçamento.",
         "Clique no botão **Ações** e selecione **Enviar por E-mail**.",
         "O sistema envia automaticamente um PDF do orçamento para o e-mail cadastrado do cliente.",
         "Você também recebe uma cópia no e-mail da empresa.",
@@ -3518,7 +3493,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "orçamento"
       ],
       "passos": [
-        "Na lista de **Vendas**, encontre o orçamento que deseja duplicar.",
+        "Acesse o menu **Vendas › Orçamentos e vendas** e encontre o orçamento que deseja duplicar.",
         "Clique em **Ações → Duplicar Orçamento**.",
         "O sistema cria uma cópia com os mesmos itens e cliente.",
         "Faça os ajustes necessários e salve."
@@ -3536,7 +3511,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "motivo"
       ],
       "passos": [
-        "Na lista de **Vendas**, encontre o orçamento.",
+        "Acesse o menu **Vendas › Orçamentos e vendas** e encontre o orçamento.",
         "Clique em **Ações → Marcar como Perdido**.",
         "Informe o motivo da perda (ex: 'cliente optou por concorrente', 'preço acima do esperado').",
         "Confirme. O orçamento fica marcado como perdido e não aparece mais na lista ativa.",
@@ -3554,7 +3529,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "sem orçamento"
       ],
       "passos": [
-        "No menu, clique em **Vendas**, depois no botão **Novo** (no alto da lista) e escolha **Venda**.",
+        "Acesse o menu **Vendas › Novo orçamento** e escolha **Venda**.",
         "💡 Se a ideia é só passar preço para o cliente, escolha **Orçamento** — ele pode virar venda depois.",
         "Selecione o cliente.",
         "Adicione os produtos clicando em **Adicionar Item**.",
@@ -3579,6 +3554,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "QR"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Novo orçamento** (ou abra uma venda).",
         "No orçamento ou na venda, use o campo **Bipar código de barras / QR** logo acima da busca de produto.",
         "Funciona com **leitor USB** (o leitor digita o código e aperta Enter sozinho), **digitação manual** (digite o código e aperte Enter) ou pela **câmera do celular/notebook** — clique no ícone de câmera ao lado do campo.",
         "O sistema busca o produto pelo código informado (EAN/código de barras cadastrado) e adiciona automaticamente o item na lista, sem precisar procurar pelo nome.",
@@ -3623,7 +3599,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "conta a pagar"
       ],
       "passos": [
-        "No menu, clique em **Compras**.",
+        "Acesse o menu **Compras › Importar XML**.",
         "Clique em **Importar NF-e (XML)**.",
         "Selecione o arquivo XML da nota fiscal enviado pelo fornecedor.",
         "O sistema lê os dados e exibe os itens da nota para revisão.",
@@ -3648,7 +3624,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "compra"
       ],
       "passos": [
-        "Importe a nota de compra normalmente em **Compras** > **Importar NF-e (XML)**.",
+        "Acesse o menu **Compras › Importar XML** e importe a nota normalmente.",
         "Quando o código da peça está cadastrado em mais de uma marca, o sistema tenta escolher sozinho: pela **última compra do mesmo fornecedor**, pelo **código de barras** da nota, pela **marca escrita na descrição** ou por um **orçamento ou venda recente** com uma das marcas.",
         "✅ Se conseguir, o item já vem vinculado e mostra o motivo da escolha. Se estiver errada, é só clicar no botão da marca certa logo abaixo.",
         "⚠️ Se não der para saber, o item aparece como **Escolher a marca…** com um botão para cada marca. Clique na marca que chegou na nota.",
@@ -3678,6 +3654,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Financeiro**.",
         "No menu, clique em **Financeiro**. Abre uma tela com um cartão para cada assunto: **A receber**, **A pagar**, **Todos os títulos**, **Boletos emitidos**, **Crédito de clientes**, **Régua de cobrança**, **Fluxo de caixa** e **Resultado (DRE)**.",
         "💡 Nos cartões **A receber** e **A pagar** aparece o que já venceu e o que vence hoje. Quando tem algo vencido, o número fica em destaque branco.",
         "Clique no cartão para abrir o assunto.",
@@ -3785,6 +3762,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "carnê"
       ],
       "passos": [
+        "Acesse o menu **Financeiro › Todos os títulos**.",
         "Em **Financeiro**, clique em **Lançar Despesa** (ou **Lançar Receita**).",
         "Preencha a descrição, o **Valor** e a categoria.",
         "Em **Parcelas**, escolha em quantas vezes (de À vista até 48x).",
@@ -3830,6 +3808,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "aguardando documentos"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Clientes**, abra o cliente e clique em **Histórico**.",
         "Abra o **Histórico do cliente** (pela ficha do cliente, ou pelo orçamento/venda/NF-e dele) e clique na aba **Crédito**.",
         "⚠️ Por padrão nenhum cliente vem aprovado — enquanto não for liberado, o sistema bloqueia vendas a prazo (parceladas) acima do saldo já em aberto dele. Vendas à vista nunca são bloqueadas.",
         "**Admin e Financeiro** conferem os documentos do cliente (notas fiscais de compra recentes em outros fornecedores, contrato social, comprovante de endereço, etc.), marcam **Aprovado** e definem o **limite de crédito** em R$.",
@@ -3864,6 +3843,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pagar"
       ],
       "passos": [
+        "Acesse o menu **Financeiro › Todos os títulos**.",
         "Exemplo: você comprou na Tratortem R$ 10.000 em 3x, pagou R$ 300 de frete e vendeu para a JBJ por R$ 20.000 em 3x. Ligando as contas, o sistema mostra quanto sobrou dessa venda.",
         "✅ **Ligação automática:** quando você marca as vendas em **Vendas atendidas por esta compra** (na compra ou no CT-e do frete dela), a conta a pagar da compra e a do frete são ligadas sozinhas às contas a receber dessas vendas, divididas pelo valor de cada venda. Você não precisa fazer nada no Financeiro.",
         "✅ **Devolução de compra:** quando você emite a NF-e de devolução de uma compra, o sistema desconta o valor devolvido do custo dessa compra nas vendas ligadas (aparece como \"devolução NF-e ...\" ao lado da compra). Os fretes continuam contando, porque foram pagos.",
@@ -3893,7 +3873,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pagamento errado"
       ],
       "passos": [
-        "Abra **Financeiro** e clique na linha do título para ver as parcelas.",
+        "Acesse o menu **Financeiro › Todos os títulos** e clique na linha do título para ver as parcelas.",
         "Na parcela que foi baixada por engano, abra o menu **Ações** e escolha **Estornar baixa**.",
         "⚠️ Informe o **motivo** (mínimo 10 caracteres). Fica gravado quem estornou, quando, o valor e a data do pagamento desfeito.",
         "✅ A parcela volta a ficar **em aberto**, com o valor original, e o painel do Dashboard já mostra o valor certo ao recarregar a página.",
@@ -3915,7 +3895,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "remessa não gera cobrança"
       ],
       "passos": [
-        "Abra **Financeiro** e clique na linha do título para expandir as parcelas.",
+        "Acesse o menu **Financeiro › Todos os títulos** e clique na linha do título para expandir as parcelas.",
         "Para apagar tudo: clique em **Cancelar título** (ao lado de \"Parcelas\"). Para apagar só uma parcela: use o menu de ações da parcela e escolha **Cancelar**.",
         "⚠️ É obrigatório informar o **motivo** (mínimo 10 caracteres). O título/parcela não é apagado do sistema — fica com status **CANCELADO**, registrando quem cancelou, quando e por quê. Esse motivo aparece depois na própria linha do título.",
         "⚠️ Não é possível cancelar um título que já tem parcela recebida (total ou parcial). Nesse caso, estorne a baixa da parcela primeiro.",
@@ -3938,7 +3918,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "enviar email"
       ],
       "passos": [
-        "Acesse a OS que deseja faturar e confirme que ela está com status **Concluída** ou **Aprovada pelo Cliente**.",
+        "Acesse o menu **Serviços › Ordens de serviço** e abra a OS que deseja faturar. Confirme que ela está com status **Concluída** ou **Aprovada pelo Cliente**.",
         "Clique no botão **Gerar Venda** no cabeçalho da OS — isso cria a Venda e já gera o título financeiro (Contas a Receber), independente de emitir nota ou não.",
         "Na tela da Venda gerada, clique em **Emitir NFS-e**. O sistema cria um rascunho pré-preenchido com os dados da empresa (prestador), do cliente (tomador), o valor da venda e a descrição baseada na OS.",
         "💡 Revise os campos: **Código de Tributação Nacional**, **Alíquota ISS**, **Valor do Serviço** e **Descrição do Serviço**. Edite se necessário e clique em **Salvar**.",
@@ -3970,6 +3950,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nfse manual"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Notas fiscais de serviço** e clique em **Nova NFS-e**.",
         "Use essa opção quando o serviço já foi todo controlado fora do sistema (ex: histórico digitado em planilha) e você não quer redigitar tudo como Ordem de Serviço só para poder faturar.",
         "Acesse **Serviços → Notas fiscais de serviço** e clique em **Nova** e escolha **NFS-e Avulsa**.",
         "Busque e selecione o **cliente** (tomador do serviço), descreva o **serviço prestado** e informe o **valor**. Em **Competência (data do serviço)**, informe o dia em que o serviço foi feito — já vem com a data de hoje e não pode ser uma data futura.",
@@ -3995,6 +3976,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "valor líquido"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Clientes** e abra o cliente (pessoa jurídica).",
         "No cadastro do cliente (pessoa jurídica), marque **Retém ISS na fonte**. A partir daí, toda nota de serviço para ele — avulsa, pela OS ou pela Venda — já vem com **ISS retido pelo tomador** marcado.",
         "💡 Use para clientes que a lei da sua cidade obriga a reter o ISS, como construtoras e órgãos públicos. Na dúvida, confira com a prefeitura ou o contador.",
         "O sistema também consulta a lista da prefeitura no Ambiente Nacional da NFS-e. Se o cliente aparecer nela, a nota já vem marcada e o cadastro dele passa a ficar marcado sozinho.",
@@ -4021,6 +4003,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "situação tributária pis cofins"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Notas fiscais de serviço** e abra a nota.",
         "Na tela da NFS-e, vá até a seção **Retenções Federais (opcional)**.",
         "Preencha os valores retidos pelo cliente em **IRRF retido**, **PIS** e **COFINS**, conforme ele informou.",
         "Quando houver PIS ou COFINS, escolha também a **Situação Tributária do PIS/COFINS** e o **Tipo de Retenção do PIS/COFINS/CSLL** — na dúvida, confirme com a contabilidade.",
@@ -4048,6 +4031,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "recalcular"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Minha Empresa** para ver a **Alíquota ISS** padrão.",
         "Sim, para empresas do **Simples Nacional**. Todo dia 1º o sistema recalcula a **Alíquota ISS padrão** da empresa pelo faturamento (regra do mês anterior, LC 123, art. 21, § 4º) e todas as notas do mês já nascem com ela.",
         "Em **Configurações › Minha Empresa** aparece a conta da última atualização: faturamento do período → faixa → ISS. O botão **Recalcular agora** refaz a conta na hora.",
         "Nota com competência de outro mês (ex.: serviço de outubro faturado em novembro) usa a alíquota daquele mês, não a do mês atual.",
@@ -4081,7 +4065,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "certificado"
       ],
       "passos": [
-        "Acesse **Configurações › Minha Empresa** e localize a seção **NFS-e (Nota Fiscal de Serviço)**.",
+        "Acesse **Configurações › Minha Empresa** e localize a seção **Configuração de NF-e e Preços** (após clicar em **Editar Dados**).",
         "Preencha a **Inscrição Municipal** da empresa junto à prefeitura. Ela fica no quadro **Dados da Empresa**, ao lado da Inscrição Estadual.",
         "Informe o **Código de Tributação Nacional padrão** (ex: 14.01.01 para manutenção/revisão; 01.05.01 para licenciamento de software).",
         "Informe o **Código Tributação Municipal padrão**: é o código da prefeitura que corresponde ao código nacional, tirado da tabela de correlação do portal da prefeitura (em Goiânia: ISS.net → Downloads). Ex.: 01.05.01 em Goiânia = **105**.",
@@ -4115,10 +4099,11 @@ export const AJUDA_CONTENT: AjudaContent = {
         "simples nacional"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Notas fiscais de serviço** e abra a nota (ou clique em **Nova NFS-e**).",
         "Na nota de serviço existe a pergunta **Preencher as informações IBS/CBS?** — a mesma do emissor nacional do governo.",
         "Com **Não**, a nota sai sem nenhuma informação de IBS/CBS. Para empresas do Simples Nacional e MEI isso é permitido até 01/01/2027.",
         "Com **Sim**, a nota leva os códigos de IBS/CBS (Indicador da Operação, CST e Classificação). Os valores são calculados pelo governo — você só escolhe os códigos.",
-        "💡 Para não ter que escolher em toda nota, defina a resposta padrão em **Configurações › Minha Empresa**, seção NFS-e, campo **Preencher IBS/CBS na NFS-e?**.",
+        "💡 Para não ter que escolher em toda nota, defina a resposta padrão em **Configurações › Minha Empresa**, seção **Configuração de NF-e e Preços**, campo **Preencher IBS/CBS na NFS-e?**.",
         "⚠️ Com **Sim**, os códigos precisam combinar com o serviço — senão a prefeitura recusa dizendo que os códigos \"precisam estar correlacionados\". Na dúvida, confirme com o seu contador.",
         "💡 Com **Não**, só o IBS/CBS sai da nota: o **ISS**, o **NBS** e o **percentual aproximado dos tributos** continuam sendo informados normalmente.",
         "O campo **NBS (Nomenclatura Brasileira de Serviços)** é **obrigatório** em toda nota, com **Sim** ou com **Não** no IBS/CBS. Use a busca no campo para encontrar o código certo entre as mais de 800 opções, digitando parte da descrição do serviço.",
@@ -4170,6 +4155,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "opções"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Notas fiscais de serviço**.",
         "Em **Serviços → Notas fiscais de serviço**, use as setas do mês para escolher o período e a pesquisa para achar a nota pelo cliente, pelo número ou pela OS.",
         "💡 A coluna **Nº NFS-e** mostra o número real da nota dado pela prefeitura. A coluna **Origem** diz se a nota veio de uma OS ou se é **Avulsa**. Nota que ainda não foi autorizada aparece como **rascunho** em qualquer mês.",
         "Clique em **Opções** na linha da nota.",
@@ -4218,7 +4204,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "sefaz"
       ],
       "passos": [
-        "Abra a venda desejada em **Vendas**.",
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra a venda desejada.",
         "Clique no botão **Emitir NF-e** (ou **Nota Fiscal**).",
         "O sistema preenche os dados automaticamente com base na venda.",
         "Revise os dados da nota: destinatário, itens, NCM, CFOP e forma de pagamento.",
@@ -4240,6 +4226,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "boleto"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota (ou emita a partir da venda).",
         "Ao abrir a tela de emissão da NF-e, localize a seção **Dados sobre a Nota Fiscal**.",
         "No campo **Forma de pagamento**, selecione a opção correta (Dinheiro, PIX, Boleto, etc.).",
         "No campo **Condição de pagamento**, selecione **A prazo**.",
@@ -4263,7 +4250,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "retorno de conserto"
       ],
       "passos": [
-        "Acesse **Notas Fiscais** no menu e clique em **Nova NF-e**.",
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e clique em **Nova NF-e**.",
         "Na seção **Em branco**, escolha **Remessa para conserto**.",
         "Preencha o destinatário (oficina, fabricante ou assistência técnica) e os itens que serão enviados.",
         "Confira se o **CFOP** dos itens está como **5915** (dentro do estado) ou **6915** (para outro estado) — o sistema já sugere essas opções no campo CFOP.",
@@ -4282,7 +4269,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cancelamento"
       ],
       "passos": [
-        "Acesse **Notas Fiscais** no menu.",
+        "Acesse o menu **Fiscal › Notas fiscais de produto**.",
         "Encontre a nota e clique nela para abrir os detalhes.",
         "No menu **Ações**, selecione **Cancelar NF-e**.",
         "Informe a justificativa do cancelamento (mínimo 15 caracteres).",
@@ -4309,6 +4296,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "endereço grande"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota rejeitada.",
         "Quando uma nota é rejeitada, o motivo aparece em **destaque vermelho** na tela de emissão.",
         "Leia com atenção a mensagem de rejeição — ela indica exatamente o que precisa ser corrigido.",
         "**Problemas mais comuns:**",
@@ -4337,6 +4325,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "reemitir"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Notas recusadas**.",
         "Isso é diferente da nota rejeitada pelo SEFAZ: aqui a nota já foi **autorizada**, mas o cliente, no sistema dele, registrou que recusou ou desconhece a operação.",
         "Quando isso acontece, a tela de detalhe dessa nota mostra um aviso em **destaque vermelho** com o motivo informado pelo cliente.",
         "⚠️ Uma nota autorizada não pode ser alterada — mesmo com a recusa do cliente, a solução é sempre emitir uma **nova** NF-e corrigindo o que ele apontou.",
@@ -4357,7 +4346,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "mercadoria devolvida"
       ],
       "passos": [
-        "Acesse **Notas Fiscais** e abra a nota original que será devolvida.",
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota original que será devolvida.",
         "No menu **Ações**, selecione **Derivar → Devolução de Venda** (ou Devolução de Compra, conforme o caso).",
         "O sistema cria uma nova nota com os dados copiados e os CFOPs ajustados automaticamente.",
         "Revise os itens e quantidades devolvidas.",
@@ -4384,6 +4373,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "desconto do fornecedor"
       ],
       "passos": [
+        "Acesse o menu **Compras › Notas de compra** e abra a compra da mercadoria que vai voltar.",
         "**Se a nota de compra está no sistema:** abra a **Compra** correspondente (menu Compras) e clique em **Gerar devolução**.",
         "💡 Também dá para começar por **Notas Fiscais → Nova → NF-e de Devolução de Compra**: busque o fornecedor, o número ou a chave e clique em **Devolver** na compra.",
         "✅ O **ICMS**, o **IPI** e o **CFOP** de cada item já vêm preenchidos com os valores da nota do fornecedor, proporcionais à quantidade que você devolver. Se a compra ainda estiver pendente em Compras, confirme a entrada antes.",
@@ -4411,7 +4401,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cliente recusou"
       ],
       "passos": [
-        "Acesse **Notas Fiscais** e abra a nota da venda que não foi entregue.",
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota da venda que não foi entregue.",
         "No menu **Ações**, selecione **Derivar → Retorno de Mercadoria Não Entregue**.",
         "O sistema cria uma nova nota de entrada (retorno) com os itens copiados.",
         "Transmita ao SEFAZ.",
@@ -4431,6 +4421,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "duas notas"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota cancelada.",
         "Isso pode acontecer quando a comunicação com o SEFAZ falhou no momento do cancelamento.",
         "Acesse **Notas Fiscais** e abra a nota em questão (que aparece como Cancelada aqui no sistema).",
         "No menu **Ações**, selecione **Reenviar cancelamento ao SEFAZ**.",
@@ -4451,7 +4442,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nota fiscal"
       ],
       "passos": [
-        "Acesse **Notas Fiscais** e encontre a nota desejada.",
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e encontre a nota desejada.",
         "Clique na nota para abrir os detalhes.",
         "Clique em **Baixar DANFE** para fazer o download do PDF.",
         "O arquivo pode ser impresso ou enviado por e-mail diretamente para o cliente.",
@@ -4472,7 +4463,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "tributação"
       ],
       "passos": [
-        "Abra **Fiscal** e clique no cartão **Regras de NCM**. Também dá para abrir pelo menu da sua foto, no canto superior direito.",
+        "Acesse o menu **Fiscal › Regras de NCM**. Também dá para abrir pelo menu da sua foto, no canto superior direito.",
         "Clique em **Nova Regra**.",
         "Informe o **NCM** (código de 8 dígitos da mercadoria).",
         "Informe a **UF de Origem** e **UF de Destino** (ou deixe em branco para aplicar a todos os estados).",
@@ -4515,6 +4506,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nf-e"
       ],
       "passos": [
+        "Acesse o menu **Estoque › Controle de lotes** para conferir os lotes que vão na nota.",
         "Produtos com rastreabilidade de lote (materiais odontológicos e médicos) levam na NF-e o lote, a quantidade de cada lote, a data de fabricação e a validade.",
         "O preenchimento é automático: os lotes escolhidos na **Separação de Pedidos** vão para a NF-e gerada da venda. Se o item saiu de dois lotes, a nota leva os dois.",
         "Para isso, o lote precisa ter **Data de Fabricação** e **Data de Validade** em **Estoque → Controle de Lotes**.",
@@ -4561,6 +4553,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "transportadora"
       ],
       "passos": [
+        "Acesse o menu **Compras › Fretes recebidos (CT-e)**.",
         "O sistema baixa os CT-es da transportadora automaticamente e tenta identificar a venda ou nota fiscal correspondente comparando a chave de acesso da NF-e transportada.",
         "Quando a venda já foi feita mas a **NF-e ainda não foi emitida** (ou o CT-e chegou antes da nota), o sistema não consegue achar essa chave e o CT-e fica marcado como **Sem NF-e**.",
         "Acesse **Fiscal → Fretes recebidos (CT-e)**, abra o CT-e em questão e role até a seção **Vincular manualmente**.",
@@ -4855,7 +4848,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "favorito"
       ],
       "passos": [
-        "No menu, clique em **Relatórios**.",
+        "Acesse o menu **Relatórios**.",
         "A primeira aba é a **Visão Geral**: um painel com gráficos resumidos de faturamento, DRE, orçamentos e top clientes.",
         "Na aba **Todos os relatórios**, os relatórios estão organizados em categorias: DRE, Fluxo de Caixa, Análise Financeira, Vendas, Compras e Estoque.",
         "Expanda a categoria desejada clicando sobre ela.",
@@ -4878,6 +4871,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "download"
       ],
       "passos": [
+        "Acesse o menu **Relatórios**.",
         "Abra o relatório em **Relatórios** e ajuste os filtros (período, ano, busca, status) do jeito que quer ver.",
         "Clique em **Baixar PDF**, ao lado do botão **Atualizar** (ou do seletor de ano).",
         "✅ O PDF sai com o logo e o nome da empresa, os filtros usados, os totais e a tabela — exatamente o que está na tela.",
@@ -4898,6 +4892,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "faturamento antigo"
       ],
       "passos": [
+        "Acesse o menu **Relatórios**.",
         "Sim. As notas importadas da Conta Azul entram nos relatórios de vendas (por mês, por cliente, relação detalhada), de compras (por mês, relação, produtos por fornecedor), na Curva ABC, no Giro de estoque, no DRE e no Painel.",
         "✅ Só entram notas de venda e de compra. Devoluções, remessas e retornos ficam de fora.",
         "✅ Uma nota que existe na Conta Azul e também no ERP conta uma vez só.",
@@ -4919,6 +4914,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "margem"
       ],
       "passos": [
+        "Acesse o menu **Relatórios** (ou **Financeiro › Resultado (DRE)**).",
         "O **DRE Gerencial** mostra o resultado financeiro mês a mês: receitas de vendas, custo da mercadoria vendida (CMV), despesas operacionais e lucro líquido.",
         "**Receitas** = total das vendas realizadas no período.",
         "**CMV** = valor total das notas de compra do período (custo das mercadorias).",
@@ -4942,7 +4938,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "vencido"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **Análise Financeira**.",
+        "Acesse o menu **Relatórios** e expanda a categoria **Análise Financeira**.",
         "Clique em **Análise de inadimplentes**.",
         "O relatório lista todas as parcelas vencidas ainda em aberto, com o número de dias de atraso.",
         "O painel **Maiores inadimplentes** mostra os 5 clientes com maior valor em atraso.",
@@ -4963,6 +4959,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "estoque"
       ],
       "passos": [
+        "Acesse o menu **Relatórios**.",
         "A **Curva ABC** classifica os produtos pela sua contribuição no faturamento total.",
         "**Curva A** (verde): produtos que representam ~70% do faturamento. São os mais estratégicos.",
         "**Curva B** (azul): produtos que representam ~20% do faturamento.",
@@ -4984,7 +4981,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "produto"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **Estoque**.",
+        "Acesse o menu **Relatórios** e expanda a categoria **Estoque**.",
         "Clique em **Posição de estoque**.",
         "A tabela exibe todos os produtos ativos com: quantidade disponível, custo unitário, preço de venda e valor total em estoque.",
         "Produtos **abaixo do mínimo** são sinalizados em amarelo.",
@@ -5007,7 +5004,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "previsão"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **Fluxo de Caixa**.",
+        "Acesse o menu **Relatórios** e expanda a categoria **Fluxo de Caixa**.",
         "Escolha **Fluxo de caixa mensal** para ver entradas e saídas mês a mês ao longo do ano.",
         "Escolha **Fluxo de caixa diário** para ver movimentações dia a dia em um período específico.",
         "Os valores são baseados nas **datas de vencimento** dos títulos financeiros (contas a receber e a pagar).",
@@ -5029,7 +5026,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "resultado"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **DRE – Resultado do Exercício**.",
+        "Acesse o menu **Relatórios** e expanda a categoria **DRE – Resultado do Exercício**.",
         "Clique em **DRE com análise vertical e horizontal**.",
         "Selecione o **Ano base** (período principal) e o **Comparar com** (ano anterior ou outro ano).",
         "A coluna **Var. Receita** mostra o crescimento percentual da receita entre os dois anos.",
@@ -5050,7 +5047,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "consolidado"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **Análise Financeira**.",
+        "Acesse o menu **Relatórios** e expanda a categoria **Análise Financeira**.",
         "Clique em **Relação de contas a receber / pagar**.",
         "Defina o período pelo **Data início** e **Data fim** e clique em **Atualizar**.",
         "Use os botões **Todos / A Receber / A Pagar** para filtrar por tipo.",
@@ -5071,7 +5068,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "rentabilidade"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **Vendas**.",
+        "Acesse o menu **Relatórios** e expanda a categoria **Vendas**.",
         "Clique em **Gráfico de lucro bruto e margem por mês**.",
         "Selecione o ano desejado com as setas.",
         "O CMV é calculado como: **custo cadastrado do produto × quantidade vendida**.",
@@ -5092,7 +5089,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "alto giro"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **Estoque**.",
+        "Acesse o menu **Relatórios** e expanda a categoria **Estoque**.",
         "Clique em **Giro de estoque**.",
         "O índice de giro é calculado como: **quantidade vendida ÷ estoque atual**.",
         "Produtos com giro **≥ 2×** são classificados como **Alto** (boa rotatividade).",
@@ -5116,7 +5113,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "resumo"
       ],
       "passos": [
-        "Clique em **Relatórios** no menu. A primeira aba que abre é a **Visão Geral**.",
+        "Acesse o menu **Relatórios**. A primeira aba que abre é a **Visão Geral**.",
         "O painel exibe 5 indicadores no topo: **Faturamento** e **Lucro Líquido** (últimos 12 meses), **Inadimplência** (valor em atraso), **Orçamentos em aberto** e **Ticket médio**.",
         "O gráfico de **Faturamento mensal** mostra as barras dos últimos 12 meses.",
         "O gráfico de **Situação dos Orçamentos** (donut) exibe a proporção entre abertos, aprovados, perdidos e expirados.",
@@ -5139,7 +5136,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "total"
       ],
       "passos": [
-        "No menu **Relatórios**, expanda a categoria **Vendas** e clique em **Total de vendas por mês**.",
+        "Acesse o menu **Relatórios**, expanda a categoria **Vendas** e clique em **Total de vendas por mês**.",
         "Por padrão o relatório abre no modo **Janela deslizante**: exibe os últimos N meses a partir de hoje, independente do ano.",
         "Use o seletor **12 / 24 / 36 / 48 / 60 meses** para ampliar ou reduzir a janela.",
         "O período exibido aparece no cabeçalho (ex: **Jan/25 – Jun/26**).",
@@ -5162,6 +5159,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "mais vendido"
       ],
       "passos": [
+        "Acesse o menu **Dashboard**.",
         "No **Painel inicial**, a segunda linha exibe quatro cards com gráficos em formato donut.",
         "O card **Top Itens — 12 meses** mostra os 5 produtos mais vendidos em quantidade nos últimos 12 meses. Passe o mouse sobre o ponto colorido na legenda para ver o código do produto. Clique em um segmento do donut para ver nome, quantidade e código no centro.",
         "O card **Orçamentos** exibe a distribuição de status (Abertos, Aprovados, Perdidos, Expirados).",
@@ -5265,6 +5263,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cartório"
       ],
       "passos": [
+        "Acesse o menu **Financeiro › Régua de cobrança**.",
         "Em **Configurações → Minha Empresa → Contas Bancárias**, abra a conta que emite os boletos e ative a **Régua de Cobrança**.",
         "Defina os prazos, em dias de atraso: **Lembrete** (e-mail amigável), **Aviso** (e-mail mais firme) e **Negativação** (quando o boleto fica disponível para escalonar).",
         "💡 O lembrete e o aviso são enviados por e-mail **automaticamente** para o cliente, uma vez por dia, sem precisar de nenhuma ação sua.",
@@ -5290,6 +5289,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cliente"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Clientes** e abra o cliente.",
         "Abra o cadastro do cliente e clique em **Histórico do Cliente**.",
         "Na seção **Consulta Serasa**, clique em **Consultar Serasa**.",
         "⚠️ Cada consulta tem um custo cobrado pelo Asaas — por isso é uma ação manual, feita só quando você decide.",
@@ -5358,6 +5358,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "estoque unidades"
       ],
       "passos": [
+        "Acesse o menu **Compras › Importar XML**.",
         "Ao importar o XML de uma NF de compra, o sistema lê a **unidade comercial** (campo uCom) de cada item.",
         "Se a unidade for CX, CXA, PCT, FD ou similar, e o produto tiver **Unidades por embalagem** configurado (maior que 1), o sistema calcula automaticamente: **quantidade em estoque = qtd. de caixas × unidades por caixa**.",
         "Na tela de revisão da importação, cada item com conversão detectada exibe um badge azul: **📦 10 CX → 1.000 UN**.",
@@ -5406,6 +5407,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Tratorpeças"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Cotação de fornecedor**.",
         "Importe a cotação do fornecedor em **Importar Cotação do Fornecedor** e avance até a tela de revisão dos itens.",
         "Confira a **quantidade** de cada item. Itens sem quantidade impedem a geração da lista.",
         "No rodapé, em **Lista para cotar em outro fornecedor**, clique em **PDF** ou **Excel**.",
@@ -5430,7 +5432,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "totvs"
       ],
       "passos": [
-        "No menu, acesse **Migração** e escolha a origem dos dados.",
+        "Acesse o menu **Configurações › Importar Dados** e escolha a origem dos dados.",
         "Exporte os dados do seu sistema atual: clientes, produtos e notas fiscais (consulte a documentação do sistema de origem).",
         "Na tela de migração, siga os passos guiados: importe na ordem **Clientes → Produtos → NF-e**.",
         "O sistema faz o de-para automático entre os campos do sistema de origem e o formato do ERP.",
@@ -5479,6 +5481,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "importar histórico"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Histórico NF-e**.",
         "As notas antigas entram por **Configurações** › **Importar Dados**, na opção **Importação a partir de XMLs de Notas Fiscais**.",
         "Para consultar, abra **Configurações** › **Histórico NF-e**.",
         "Escolha a aba **NF-e de Compra (Entrada)** ou **NF-e de Venda (Saída)**.",
@@ -5501,6 +5504,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "limite desconto"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra o orçamento ou a venda.",
         "Ao criar ou editar um orçamento, role até a seção **Resumo Financeiro**.",
         "No campo **Desconto**, escolha o tipo: **Percentual** (ex: 10%) ou **Valor fixo** (ex: R$ 50,00).",
         "Informe o valor do desconto e pressione Enter — o total é recalculado automaticamente.",
@@ -5524,6 +5528,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "vendedor promoção"
       ],
       "passos": [
+        "Acesse o menu **Estoque › Promoções** para ver as promoções ativas.",
         "Quando um produto tem uma **promoção ativa** (criada em Estoque → Promoções), ele exibe automaticamente um badge **X% OFF** no orçamento.",
         "O preço promocional aparece como sugestão abaixo do campo de valor: clique nele para aplicar o preço com desconto.",
         "⚠️ Quando um item está em promoção, o campo de preço é **bloqueado** para Vendedores — o desconto já foi definido pelo gestor.",
@@ -5573,6 +5578,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "ROLE_EMPRESA_TECNICO"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Técnicos**.",
         "Para um técnico ver as OSs atribuídas a ele, são necessários **3 passos** — todos obrigatórios:",
         "**Passo 1 — Criar o usuário:** acesse **Configurações → Usuários**, clique em **Novo Usuário**, preencha nome e e-mail e selecione o perfil **Técnico**. Defina uma senha e salve.",
         "**Passo 2 — Cadastrar o técnico:** acesse **Serviços → Técnicos**, clique em **Novo Técnico** e preencha a Pessoa e a Especialidade. Salve.",
@@ -5599,6 +5605,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "super admin"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Técnicos**.",
         "Sim. Quando o próprio administrador da empresa também atende as ordens de serviço em campo, não é mais necessário criar um segundo login só para isso.",
         "⚠️ Esse recurso precisa ser liberado pelo **Super Admin do sistema** — a empresa não consegue ativá-lo sozinha. Entre em contato pedindo para habilitar a opção **Admin também é o técnico**.",
         "Depois de liberado, cadastre normalmente o administrador como técnico: acesse **Serviços → Técnicos → Novo Técnico** e vincule a **Pessoa** correspondente a ele. Não é preciso preencher o campo **Usuário do sistema** nesse caso.",
@@ -5645,6 +5652,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "veículo"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Veículos**.",
         "💡 Use esse lançamento quando o técnico não tem uma Ordem de Serviço aberta (ex: dias em bancada) mas mesmo assim rodou pela cidade ou abasteceu o carro da empresa.",
         "Acesse **Serviços → Veículos** e abra o veículo desejado.",
         "Na aba **Km Rodado**, clique em **Novo lançamento de km** e preencha data, origem, destino e odômetro de saída/chegada.",
@@ -5670,6 +5678,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "quanto cobrar"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Minha Empresa**, seção **Serviços e Manutenção**.",
         "💡 Antes de usar essa tela, cadastre os custos reais em **Minha Empresa → Serviços e Manutenção**: custo da hora do técnico, preço do combustível, consumo médio do veículo e (opcional) custo de manutenção por km.",
         "Abra a Ordem de Serviço concluída e clique no botão **Custo Real** no topo da tela.",
         "A tela mostra o custo de cada item — horas trabalhadas (HT), horas de deslocamento (HV), km rodado e outras despesas de viagem (hospedagem, refeição, pedágio) — comparado ao valor cobrado do cliente.",
@@ -5693,7 +5702,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "inscrição municipal"
       ],
       "passos": [
-        "Acesse **Minha Empresa** e clique em **Editar Dados**.",
+        "Acesse o menu **Configurações › Minha Empresa** e clique em **Editar Dados**.",
         "Role até a seção **Serviços e Manutenção**.",
         "Confira a **Inscrição Municipal** no quadro **Dados da Empresa**, ao lado da Inscrição Estadual — ela é obrigatória para emitir Nota Fiscal de Serviços.",
         "Ative o campo **Emite NF de Serviços** se a empresa tiver permissão para isso.",
@@ -5718,7 +5727,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "link público"
       ],
       "passos": [
-        "Acesse **Minha Empresa** e role até a seção **Painel de Acompanhamento da Oficina (TV)**.",
+        "Acesse o menu **Configurações › Minha Empresa** e role até a seção **Painel de Acompanhamento da Oficina (TV)**.",
         "💡 Essa seção só aparece se o módulo de **Serviços e Manutenção** já estiver habilitado.",
         "Clique em **Gerar link do painel**. O link é copiado automaticamente para a área de transferência.",
         "Abra esse link no navegador da Smart TV ou do computador conectado ao monitor da oficina.",
@@ -5746,6 +5755,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Serviços**.",
         "No menu, clique em **Serviços**. Abre uma tela com os cartões **Orçamentos de serviço**, **Ordens de serviço**, **Nova OS** e **Notas fiscais de serviço**.",
         "💡 **Nova OS** é um atalho para abrir uma ordem de serviço na hora.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
@@ -5775,6 +5785,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "desaporte"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço** e abra a OS.",
         "Na ordem de serviço, em **Fotos do Atendimento**, clique em **Adicionar foto** e escolha ou tire a foto.",
         "Se a foto ficou deitada ou de cabeça para baixo, use **Girar ←** ou **Girar →** até ela ficar em pé.",
         "Para mostrar só uma parte da foto, clique em **Recortar**, arraste os cantos da moldura e arraste o meio para mudar o lugar. Depois clique em **Concluir recorte**.",
@@ -5822,6 +5833,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "migração de planilha"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Minha Empresa**.",
         "Peça para o Super Admin acessar **Configurações → Locatárias** e abrir a sua empresa (ou, se você for admin da empresa, acesse **Minha Empresa**).",
         "Localize o campo **Número inicial da OS** na seção Configuração de Numeração e Preços.",
         "Informe o próximo número a ser usado. Ex: se a última OS feita em outro sistema/planilha foi a 648, informe 649.",
@@ -5893,6 +5905,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "numeração"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS original (a 'principal') e clique em **OS Vinculada** — na listagem, esse botão fica no menu de ações (⋯); na tela de detalhe, fica ao lado de Editar.",
         "Uma nova OS será aberta já com os dados do cliente e do equipamento herdados (os serviços e peças começam do zero — não são copiados).",
         "Defina o **Tipo** da nova OS: **Instalação de Peça**, **Revisão** ou **Garantia**.",
@@ -5916,6 +5929,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "instalada"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço** e abra a OS.",
         "Abra a OS e clique na aba **Peças** (disponível somente após criar a OS).",
         "Preencha o **Código da peça**, a **Descrição** e a **Quantidade** e clique em **Adicionar Peça**.",
         "💡 Use o campo de código para registrar a referência do fabricante (ex: 6754-71-6130).",
@@ -5938,6 +5952,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cobrança"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Após concluir a OS, ela fica com status **Concluída**.",
         "Na lista de OS, clique nos três pontinhos e selecione **Enviar p/ Aprovação**.",
         "A OS passa para **Aguardando Aprovação** — neste momento a empresa prepara o resumo para o cliente (horas, KM, peças e valores).",
@@ -5960,7 +5975,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "configuração"
       ],
       "passos": [
-        "Acesse **Minha Empresa** e role até a seção **Precificação de Serviços de Campo**.",
+        "Acesse o menu **Configurações › Minha Empresa** e role até a seção **Precificação de Serviços de Campo**.",
         "Preencha o **Valor hora trabalhada** — base de cálculo para todas as OS.",
         "Defina o **Valor por km rodado** para cobrar o deslocamento do técnico.",
         "Ative **Cobra hora de viagem separado** se o tempo de deslocamento tem tarifa diferente.",
@@ -5985,6 +6000,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "adicionar marca"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço** e abra a OS.",
         "Na aba **Equipamento** da OS, abra o campo (Marca, Tipo ou Modelo) onde a informação não aparece.",
         "No final da lista, clique em **+ Adicionar nova marca...** (ou tipo/modelo, conforme o campo).",
         "Digite o nome e clique em **OK**.",
@@ -6012,6 +6028,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "permissão"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS e vá na aba **Equipamento**.",
         "No quadro **Dados do Equipamento**, clique em **Corrigir dados** (canto direito).",
         "Ajuste o que estiver errado: marca, tipo, modelo, placa, série/chassi, frota, horímetro ou dados do motor.",
@@ -6064,7 +6081,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pdf"
       ],
       "passos": [
-        "No menu **Serviços**, clique em **Manuais**.",
+        "Acesse o menu **Cadastros › Manuais**.",
         "⚠️ Se **Manuais** não aparece no menu, o módulo **Manuais e Revisões** ainda não foi liberado para sua empresa — fale com a KomTec.",
         "Cadastre primeiro os óleos que você compra em balde, na parte **Óleos em balde**: o **Código** (ex: KOM04E), a **Descrição na revisão**, **Como aparece no manual** (ex: 15W40, EO15W40) e os **Litros por balde**.",
         "Em **Enviar manual**, informe o **Modelo** (ex: PC200-8), escolha o **Tipo** e selecione o PDF. Clique em **Enviar**.",
@@ -6098,7 +6115,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "bandeja"
       ],
       "passos": [
-        "No menu, abra **Serviços** e clique em **Revisões**.",
+        "Acesse o menu **Cadastros › Revisões**.",
         "Clique em **Nova Revisão**.",
         "Preencha o **Nome** (ex: Revisão 500h WA200-5). Se quiser, informe também o **Modelo do equipamento** e o **Intervalo (horas)**.",
         "💡 Quando a OS tem um equipamento do mesmo modelo, essa revisão aparece primeiro na bandeja, com o selo **deste equipamento**.",
@@ -6130,6 +6147,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "serviço de valor fixo"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS e vá na aba de **Serviços**.",
         "Clique em **Bandeja**. Abre um painel do lado direito com todos os serviços cadastrados.",
         "Use a **busca** ou toque em uma **categoria** para encontrar os serviços mais rápido.",
@@ -6164,6 +6182,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "tabela de preço"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS já **Concluída** (ou Aguardando Aprovação/Aprovada) clicando sobre ela na lista.",
         "Clique no botão **Revisar Faturamento**.",
         "Veja, do lado esquerdo, os **valores reais** apurados pelos registros de campo — eles não podem ser alterados aqui e servem para você acompanhar o custo real do atendimento.",
@@ -6200,6 +6219,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "não presente"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço** (ou **Minhas OS**, para o técnico) e abra a OS.",
         "Na tela **Concluir OS** (acessada pelo técnico ao finalizar o atendimento), as informações ficam organizadas em 3 abas: **Relatório**, **Observações Internas** e **Assinaturas**.",
         "Preencha o **Relatório** normalmente (sintomas, serviço realizado, causa, correção, pendências etc.) e, se precisar, anote custos/combustível/pedágio na aba **Observações Internas**.",
         "⚠️ A aba **Observações Internas** é só para a equipe da empresa — não aparece no relatório entregue ao cliente nem fica visível na aba de Assinaturas. As despesas de viagem com valores também não aparecem mais nesta tela — ficam só na tela **Despesas de Viagem**, separada. Assim é seguro entregar o celular/tablet para o cliente assinar sem mostrar valores internos.",
@@ -6225,6 +6245,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "assinar OS"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Sim. Abra a OS já **Concluída** (ou Aguardando Aprovação/Aprovada/Faturada) e clique no botão **Assinar OS**.",
         "Essa tela mostra só os campos de assinatura (técnico e responsável pelo equipamento) — nenhum valor ou observação interna aparece ali.",
         "💡 Útil quando quem atendeu é o próprio administrador e encerrou a OS remotamente antes de conseguir coletar a assinatura presencialmente com o cliente.",
@@ -6246,6 +6267,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "sigilo"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS e clique no botão **Despesas de Viagem** (visível apenas para administradores).",
         "A tela mostra, só para consulta, o resumo (km rodados, total de gastos, adiantamento recebido, resultado) e a lista de lançamentos com valores.",
         "⚠️ Essa tela não é usada durante o atendimento nem na hora da assinatura — nada aqui aparece na tela **Concluir OS** nem na tela **Assinar OS**, evitando que um funcionário do cliente veja os valores internos."
@@ -6265,6 +6287,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "cliente"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a Ordem de Serviço clicando sobre ela na lista.",
         "Na tela de visualização, clique no botão **PDF** no canto superior direito.",
         "O arquivo será baixado automaticamente com o nome `OS_NÚMERO.pdf`.",
@@ -6287,6 +6310,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "desconto"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS (nova ou já existente, enquanto não estiver Faturada) e vá na aba **Dados**.",
         "No campo **O cliente pagou algum adiantamento?**, informe o valor recebido — por exemplo, o equivalente ao deslocamento de ida e volta, cobrado na hora de agendar o atendimento.",
         "⚠️ Não confunda com o campo **Adiantamento solicitado**, que é o dinheiro que a empresa adianta para o técnico cobrir despesas de viagem — são coisas diferentes.",
@@ -6315,6 +6339,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "saldo a pagar"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS já **Concluída** clicando sobre ela na lista.",
         "Clique no botão **Demonstrativo** para baixar um PDF separado do relatório, com os dados completos da empresa e do cliente, os valores unitários de mão de obra (hora trabalhada, hora de deslocamento e km rodado) configurados em Precificação de Serviços de Campo e o **valor total do serviço**.",
         "💡 Se um desconto foi configurado em **Revisar Faturamento** (geral ou nos itens), o PDF mostra o desconto aplicado — como uma nota ao lado do item, quando aplicado nos itens, ou como uma linha de subtotal/desconto, quando geral — e o total já com o desconto descontado.",
@@ -6339,6 +6364,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "celular"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço** e abra a OS.",
         "💡 A notificação é automática: sempre que uma OS é atribuída, reaberta ou você clica em **Notificar** na tela da OS, o técnico recebe um e-mail com os dados principais.",
         "Não é preciso configurar nada além do cadastro normal do técnico — o e-mail usado é o mesmo já informado na ficha da **Pessoa** vinculada a ele.",
         "💡 A mensagem inclui: número da OS, cliente, local de atendimento, tipo, equipamento e instrução especial (se houver).",
@@ -6375,6 +6401,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "revisar faturamento"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS concluída e clique em **Revisar Faturamento**.",
         "No item desejado (horas trabalhadas, horas de deslocamento ou km rodado), clique no botão **R$ fixo**.",
         "Digite o valor final que será cobrado do cliente para aquele item — o sistema para de calcular por quantidade × valor unitário e usa exatamente o valor digitado.",
@@ -6394,6 +6421,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "estoque"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço** e abra a OS.",
         "Conclua a OS normalmente. Na tela da OS, o botão **Gerar Venda** aparece quando existem peças identificadas com produto vinculado do estoque.",
         "Escolha a quantidade de cada peça a incluir, a forma de pagamento e os demais dados — é a mesma tela usada para gerar venda a partir de um orçamento.",
         "Confirme. A venda é criada, o estoque é baixado e o financeiro gera o título a receber automaticamente.",
@@ -6414,6 +6442,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "faturar junto"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Se as OSs já forem criadas com essa intenção, use **OS Vinculada** ao abrir a primeira — a árvore inteira fatura junto na NFS-e da OS raiz.",
         "Se as OSs já existem separadas e você percebeu depois que precisa cobrar as duas juntas, abra a OS que vai virar a \"filha\" e clique em **Agrupar com OS**.",
         "Escolha, na lista, a outra OS do mesmo cliente que vai virar a \"mãe\".",
@@ -6435,6 +6464,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "canetinha"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço** e abra a OS.",
         "Na tela **Assinar OS** (ou ao concluir a OS/registrar abastecimento de equipamento), toque no campo de assinatura.",
         "O campo abre em tela cheia e tenta girar o aparelho pra paisagem automaticamente — dá bem mais espaço horizontal pra assinar com o dedo.",
         "⚠️ Alguns aparelhos (principalmente iPhone) não deixam o site girar a tela sozinho — nesse caso a área de assinatura continua grande, só sem girar; se preferir, gire o celular manualmente.",
@@ -6486,6 +6516,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "mapa"
       ],
       "passos": [
+        "Acesse o menu **Equipamentos › Todos os equipamentos** e abra (ou crie) o equipamento.",
         "No cadastro (ou edição) do equipamento, escolha a **Rodagem**: Nenhuma, Pneu ou Esteira.",
         "Se escolher **Pneu**, selecione o **Modelo de Equipamento** (ex: DAMPER, CAMINHÃO 8X4, EMPILHADEIRA 4X2, ARTICULADO). O modelo já define quantas posições de pneu esse tipo de máquina tem.",
         "💡 Se o modelo que você precisa ainda não existe, clique em **+ Novo modelo**, informe o nome e marque as posições de pneu que ele usa (dianteiro, traseiro, 2º eixo, estepes).",
@@ -6530,7 +6561,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "almoxarifado"
       ],
       "passos": [
-        "Acesse **Equipamentos**, clique no equipamento desejado e depois em **Pneus** (botão no cabeçalho).",
+        "Acesse o menu **Equipamentos › Todos os equipamentos**, clique no equipamento e depois em **Pneus** (botão no cabeçalho).",
         "A tela exibe o **Mapa de Pneus** apenas com as posições cadastradas para o **Modelo de Equipamento** escolhido (ex: DAMPER mostra 4 posições, Caminhão 8x4 mostra 10, e assim por diante).",
         "💡 Se o equipamento ainda não tem um Modelo de Equipamento definido, o mapa mostra as 12 posições padrão. Edite o equipamento e escolha o modelo para ver só as posições reais dele.",
         "⚠️ A instalação não é mais direta: clique em **Solicitar Pneu** na posição vaga — isso abre uma requisição para o Almoxarifado. Veja o artigo \"Como funciona a requisição de pneu?\" para o passo a passo completo.",
@@ -6552,6 +6583,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "controle"
       ],
       "passos": [
+        "Acesse o menu **Equipamentos › Todos os equipamentos**, abra o equipamento e clique em **Pneus**.",
         "A instalação de pneu segue um fluxo de controle em 3 passos, do jeito que funciona num almoxarifado de verdade.",
         "1️⃣ **Manutenção solicita**: no Mapa de Pneus do equipamento, clique em **Solicitar Pneu** na posição vaga. Informe a dimensão desejada (opcional) e seu nome.",
         "2️⃣ **Almoxarifado libera**: na tela **Equipamentos → Pneus**, aba **Solicitações**, quem tem acesso ao estoque escolhe o pneu físico disponível e clica em **Liberar**.",
@@ -6596,6 +6628,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "conserto"
       ],
       "passos": [
+        "Acesse o menu **Equipamentos › Todos os equipamentos** e abra o equipamento.",
         "Acesse o **Mapa de Pneus** do equipamento (botão **Pneus** na tela do equipamento).",
         "Clique em **Remover** na posição do pneu desejado.",
         "O sistema mostra o preview de **horas a acumular** (diferença entre medidor atual e o horímetro de instalação).",
@@ -6645,6 +6678,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "estoque"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Pneus**.",
         "Remova o pneu do equipamento com a **Razão da Retirada** = Recapagem — o status dele muda para **Recapando**.",
         "Depois que a reformadora devolver o pneu, acesse a **Ficha de Acompanhamento** desse pneu.",
         "Clique em **Registrar Reforma** (só aparece quando o pneu está com status Recapando).",
@@ -6668,6 +6702,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "acompanhamento"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Pneus**.",
         "A Ficha de Acompanhamento é a tela central do módulo de pneus, inspirada no modelo profissional Regigant para pneus OTR (mineração, construção).",
         "Para acessá-la, vá em **Pneus**, localize o pneu e clique no ícone 📄.",
         "A ficha exibe: dimensão, marca/modelo, nº de série, nº de fogo, status atual e **vida atual** (1ª, 2ª ou 3ª).",
@@ -6697,6 +6732,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Equipamentos**.",
         "No menu, clique em **Equipamentos**. Abre uma tela com os cartões **Todos os equipamentos**, **Alertas de manutenção**, **Máquinas paradas**, **Relatórios**, **Comboio de lubrificação**, **Tanques do pátio** e **Notificações**.",
         "💡 **Alertas de manutenção** fica em destaque quando há manutenção vencida e **Máquinas paradas** mostra quantas estão paradas agora.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
@@ -6806,6 +6842,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "sincronizar"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Marketplaces**.",
         "Pedidos com status **Pronto para Envio**, **Em trânsito** ou **Concluído** são importados automaticamente como **Vendas** no ERP.",
         "Cada pedido importado: cria uma Venda, desconta o estoque dos produtos e gera um título financeiro (conta a receber).",
         "O ERP busca o produto pelo **SKU** cadastrado na Shopee, comparando com o **Código Original** ou **Código Interno** do produto no ERP.",
@@ -6827,6 +6864,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "anúncio"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Marketplaces**.",
         "Quando o estoque de um produto muda no ERP (por venda, compra ou ajuste), a nova quantidade é enviada automaticamente ao anúncio correspondente na Shopee.",
         "A sincronização funciona **apenas para produtos vinculados** — o vínculo é criado automaticamente quando um pedido da Shopee é importado.",
         "Para ver os produtos vinculados, acesse **Configurações > Marketplaces** e veja a tabela **Produtos vinculados à Shopee**.",
@@ -6894,6 +6932,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "copiar"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Produtos** e abra o produto.",
         "Todo produto novo cadastrado no ERP recebe automaticamente um código único chamado **SKU Marketplace**, no formato iniciais da empresa + código interno (ex: KMT-KO12345ABCD).",
         "Esse código serve pra qualquer marketplace (Mercado Livre, Shopee, ou outro) — não importa se você vende roupa, peça ou qualquer outro produto.",
         "💡 Ao cadastrar um produto, um aviso aparece na tela mostrando o SKU gerado, com um botão para copiar.",
@@ -6919,6 +6958,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Almoxarifado**.",
         "No menu, clique em **Almoxarifado**. Abre uma tela com os cartões **Painel**, **Requisições de material** e **Solicitações de compra**.",
         "💡 Os cartões mostram quantas requisições estão em aberto, quantos itens estão abaixo do mínimo e quantas compras estão pendentes.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
@@ -6963,6 +7003,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "almoxarifado"
       ],
       "passos": [
+        "Acesse o menu **Almoxarifado › Requisições de material**.",
         "Quando falta atender algum item de uma requisição (com ou sem produto cadastrado), você pode gerar uma Solicitação de Compra a partir dela — não precisa esperar tentar **Atender** primeiro, se já sabe de antemão que falta a peça.",
         "Na tela de detalhe da requisição, clique em **Gerar Solicitação de Compra**, ou vá em **Almoxarifado → Solicitações de Compra → Nova Solicitação de Compra** e busque a requisição pelo número, solicitante, equipamento ou centro de custo.",
         "A Solicitação de Compra criada fica com status **Pendente de Aprovação**.",
@@ -6993,6 +7034,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "onde fica"
       ],
       "passos": [
+        "Acesse o menu **Patrimônio**.",
         "No menu, clique em **Patrimônio**. Abre uma tela com os cartões **Bens cadastrados**, **Lista geral**, **Movimentações** e **Inspeções aporte/desaporte**.",
         "💡 As inspeções de aporte e desaporte (vistoria na entrega e na devolução) ficam aqui.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
@@ -7016,6 +7058,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "fazenda"
       ],
       "passos": [
+        "Acesse o menu **Patrimônio › Bens cadastrados**.",
         "Patrimônio é pra bens duráveis que não são Produto (estoque/revenda) nem Equipamento (máquina pesada com horímetro e pneus) — bomba de abastecimento, tanque de combustível, ferramental, torno, prensa, móveis de escritório, equipamento de cozinha/cantina, ferramentas de oficina.",
         "Acesse **Patrimônio → Bens Cadastrados** e clique em **Novo Patrimônio**.",
         "Preencha o **Nome** do bem e, se quiser organizar por tipo, a **Categoria** (texto livre, ex: \"Ferramental\", \"Mobiliário\", \"Máquina de Oficina\").",
@@ -7066,6 +7109,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "financeiro"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra a venda.",
         "Com uma maquininha já cadastrada (veja \"Como cadastrar a maquininha de cartão?\"), abra a **venda** ou o **título** da venda no Financeiro.",
         "Na seção Pagamento (venda) ou no menu **Ações** da parcela em aberto (Financeiro), clique em **Cobrar na Maquininha**.",
         "Escolha a maquininha (se só tiver uma, já vem selecionada), a forma de pagamento — **Débito**, **Crédito** ou **Pix** — e, se for crédito, o número de parcelas.",
@@ -7091,6 +7135,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "etiqueta A4"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Orçamentos e vendas** e abra a venda.",
         "Abra a venda (ou a nota fiscal) e clique em **Etiqueta de Envio**.",
         "Os dados da sua empresa (remetente) e do cliente (destinatário) já vêm preenchidos. Se a venda tem nota fiscal, o endereço do destinatário vem da nota.",
         "Se o cliente mandou outra pessoa buscar a mercadoria, marque **Outra pessoa vai retirar a mercadoria** e preencha o nome, o documento, o contato e a cidade onde ela vai retirar.",
@@ -7117,6 +7162,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "alíquota de crédito"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota (ou emita a partir da venda).",
         "Use quando o cliente (normalmente empresa do regime normal) pede para aproveitar o crédito de ICMS da sua nota.",
         "Na tela da NF-e, na coluna **Sit. Tributária** do item, escolha **101**.",
         "Aparece o campo **Alíquota de crédito de ICMS (CSOSN 101)**: informe a alíquota do mês que a contabilidade passar (ex.: 2,75). O sistema lembra a última usada.",
@@ -7142,6 +7188,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "registros"
       ],
       "passos": [
+        "Acesse o menu **Serviços › Ordens de serviço**.",
         "Abra a OS, vá na aba **Registros** e escolha **Deslocamento**. Clique em **Adicionar**.",
         "No **primeiro trecho (ida)** o sistema já preenche a cidade de saída com a cidade da sua empresa e o **Destino** com o **local de atendimento** informado na criação da OS (local, cidade e UF).",
         "Nos **trechos seguintes**, a saída já vem com a cidade, a UF, o local e o **odômetro** de onde o trecho anterior chegou.",
@@ -7230,7 +7277,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "ramo"
       ],
       "passos": [
-        "Abra **Licitações** no menu e clique em **Perfil de interesse**.",
+        "Acesse o menu **Licitações** e clique em **Perfil de interesse**.",
         "No alto aparece o **ramo da empresa**, lido das atividades do CNPJ. Embaixo das caixas de texto ficam as sugestões de palavras, montadas pelo ramo e pelos produtos que você mais vende: clique numa sugestão para incluir.",
         "Em **Palavras-chave**, escreva uma palavra ou expressão por linha (ex.: **capota**, **fibra de vidro**, **locação de sistema**). Plural e acento não importam.",
         "Em **Palavras de exclusão**, coloque o que parece mas não é do seu ramo (ex.: **capota marítima**). Item com essas palavras é ignorado.",
@@ -7257,6 +7304,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "anotações"
       ],
       "passos": [
+        "Acesse o menu **Licitações**.",
         "Em **Licitações**, a aba **Abertos** mostra os editais que ainda recebem proposta, do que mais combina com o seu ramo para o que menos combina.",
         "A coluna **Combina** vai de 0 a 100. Sobe quando vários itens batem, quando a palavra está no objeto do edital, quando o item é igual ao que você já vende e quando o item é exclusivo para microempresa (ME/EPP).",
         "Clique no edital para ver os **itens do seu ramo**, com quantidade e valor estimado.",
@@ -7280,6 +7328,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "lance"
       ],
       "passos": [
+        "Acesse o menu **Licitações** e abra o edital.",
         "Não. O sistema procura e organiza os editais, mas a proposta é enviada na plataforma que o órgão escolheu (Compras.gov.br, BLL, Licitações-e, Portal de Compras Públicas e outras).",
         "No edital, clique em **Abrir edital no PNCP**: lá estão os arquivos do edital e a indicação da plataforma.",
         "⚠️ Cada plataforma pede cadastro próprio da empresa. Faça o cadastro com antecedência, porque alguns levam dias para serem aprovados.",
@@ -7307,6 +7356,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "prova de conceito"
       ],
       "passos": [
+        "Acesse o menu **Licitações** e abra o edital.",
         "Em **Licitações**, abra o edital e clique em **Ler edital e listar exigências**. O sistema baixa o edital no PNCP e lê o texto (leva de 5 a 30 segundos).",
         "Em **Documentos do edital** ficam todos os arquivos publicados (edital, termo de referência, anexos, retificações): clique para baixar.",
         "O botão **Plataforma da proposta** abre o processo no site onde a proposta é enviada (Compras.gov.br, BLL, Portal de Compras Públicas e outros).",
@@ -7359,6 +7409,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "entrada"
       ],
       "passos": [
+        "Acesse o menu **Compras › Importar XML**.",
         "Sim, para empresas com o Módulo ANVISA ativo. Ao importar a NF-e de compra, cada item que o fornecedor mandou com lote mostra uma etiqueta roxa com o número do lote, a quantidade e a validade.",
         "Ao confirmar a importação, os lotes são criados em **Estoque → Controle de Lotes** com a validade, a data de fabricação e o custo da nota. Se o lote já existia, a quantidade é somada a ele.",
         "Se você converter caixas em unidades na importação, a quantidade dos lotes também é convertida.",
@@ -7378,6 +7429,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "rastreabilidade"
       ],
       "passos": [
+        "Acesse o menu **Cadastros › Produtos**.",
         "Abra o cadastro do produto e marque **Controla lote (ANVISA)**.",
         "Com essa marcação, a separação do pedido só é concluída quando a quantidade toda do produto estiver distribuída em lotes dentro da validade.",
         "💡 O campo aparece só para empresas com o Módulo ANVISA ativo, e é marcado sozinho quando a nota do fornecedor chega com lote."
@@ -7399,6 +7451,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "orçamento"
       ],
       "passos": [
+        "Acesse o menu **Vendas › Novo orçamento**.",
         "Ao montar um orçamento de produto, aparece acima da lista de itens a faixa amarela **Ofereça também**.",
         "Ela mostra os produtos em promoção (preço de tabela riscado e preço da promoção) e os que têm lote perto do vencimento, com o lote, a validade e a quantidade.",
         "Clique em **Incluir com promoção** para colocar o produto no orçamento já com o preço da promoção.",
@@ -7421,6 +7474,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "gerente"
       ],
       "passos": [
+        "Acesse o menu **Dashboard**.",
         "No **Dashboard**, o cartão de lotes separa o que precisa de atenção em três linhas.",
         "Em vermelho, **vencidos**: retire da venda (eles já não saem na separação).",
         "Em laranja, **vencendo sem promoção**: avalie criar uma promoção para vender antes de vencer.",
@@ -7443,6 +7497,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "meta"
       ],
       "passos": [
+        "Acesse o menu **Dashboard** com o usuário do vendedor.",
         "Ao entrar, o vendedor vê as vendas dele (hoje e no mês) e quanto isso representa do total da empresa.",
         "Também vê o total de vendas e de orçamentos da empresa no mês. Nenhum valor do financeiro (contas a pagar ou a receber) aparece para o vendedor.",
         "**Orçamentos para cobrar**: os orçamentos abertos dele que vencem nos próximos 7 dias, com o telefone do cliente.",
@@ -7497,6 +7552,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "código"
       ],
       "passos": [
+        "Acesse o menu **Configurações › Links de WhatsApp**.",
         "Em **Vendas › Links de WhatsApp**, crie um link só para o material impresso (ex.: \"Panfleto\").",
         "Clique no ícone de **QR Code** ao lado do link e depois em **Baixar imagem do QR Code**.",
         "Mande a imagem para a gráfica ou cole na arte do panfleto, cartão ou adesivo do balcão.",
@@ -7526,7 +7582,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "fator r"
       ],
       "passos": [
-        "No menu **Fiscal**, abra **Apuração do Simples** e escolha o **Mês** (o sistema já abre no mês passado, que é o que vence no dia 20).",
+        "Acesse o menu **Fiscal › Apuração do Simples** e escolha o **Mês** (o sistema já abre no mês passado, que é o que vence no dia 20).",
         "Os quadros do topo mostram a **Receita** do mês, o **RBT12** (faturamento dos 12 meses anteriores), o **DAS estimado** e o **Vencimento**.",
         "💡 O **Vencimento** já considera fim de semana e feriado nacional: se o dia 20 cair num dia sem banco (como 20/11, Consciência Negra), a data passa para o primeiro dia útil seguinte, igual à guia do PGDAS-D.",
         "Em **O que digitar no PGDAS-D** aparecem as atividades que você deve marcar no portal e a receita de cada uma. Clique na linha para ver o valor de cada imposto.",
@@ -7554,6 +7610,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "recuperar imposto"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Revisão dos últimos 5 anos**.",
         "No portal do Simples Nacional, entre no **PGDAS-D**, abra **Consultar Declarações**, escolha o ano e clique em **Imprimir Extrato** em cada mês. Salve os PDFs numa pasta.",
         "No menu **Fiscal**, abra **Revisão dos últimos 5 anos** e clique em **Importar extratos do PGDAS-D**. Selecione todos os PDFs de uma vez.",
         "Os quadros do topo mostram o total declarado, quanto deveria ter sido e a diferença, separada em **Receita Federal**, **ISS da prefeitura** e **ICMS do estado**.",
@@ -7579,6 +7636,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nota não vale"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e veja a etiqueta na nota.",
         "A nota foi emitida no ambiente de teste da SEFAZ. Para a SEFAZ ela não existe: não serve como documento para o cliente e não conta no faturamento.",
         "Isso acontece quando a empresa está configurada em **homologação** (usado para testes) no momento da emissão.",
         "⚠️ Se a venda foi real, volte a configuração para **produção** e emita uma nova nota para o cliente.",
@@ -7602,6 +7660,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "vincular pagamento"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota (ou emita a partir da venda).",
         "Na emissão da NF-e, em **Dados sobre a Nota Fiscal**, escolha a **Forma de pagamento** (cartão de crédito, débito ou PIX).",
         "No bloco **Dados do pagamento**, em **Como foi recebido**, escolha **Integrado ao sistema** ou **Não integrado (maquininha avulsa)**.",
         "Copie do comprovante a **Data do pagamento**, o **Código de autorização** (cartão) ou o **Identificador da transação** (PIX), o **CNPJ da maquininha** ou do banco e o **CNPJ de quem recebeu** (sua empresa).",
@@ -7660,6 +7719,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "categorias"
       ],
       "passos": [
+        "Acesse qualquer lista do menu, por exemplo **Cadastros › Clientes**.",
         "No rodapé da lista, ao lado de **Exibindo**, fica a quantidade de linhas por página.",
         "Em **Automático**, o sistema mostra as linhas que cabem na sua tela. O número entre parênteses diz quantas são.",
         "💡 No notebook e na TV a quantidade pode ser diferente: cada tela mostra o que cabe, sem esconder a última linha.",
@@ -7707,12 +7767,519 @@ export const AJUDA_CONTENT: AjudaContent = {
         "faixa"
       ],
       "passos": [
+        "Acesse o menu **Fiscal › Painel dos clientes**.",
         "Primeiro, cadastre a empresa de cada cliente em **Escritório › Clientes › Novo cliente**. Se o cliente já usa o KomTec Pro, clique em **Cliente que já usa o sistema**: o administrador dele aprova pelo e-mail.",
         "Abra **Fiscal › Painel dos clientes** e escolha o **Mês** que você quer fechar.",
         "A tabela mostra, para cada empresa, a **Receita do mês**, o **RBT12**, a **Faixa**, o **DAS estimado** e o **Vencimento**.",
         "⚠️ A coluna **Alertas** avisa quando o fator r está abaixo de 28%, quando a empresa está perto da próxima faixa ou do sublimite de R$ 3,6 milhões e quando o DAS está vencendo.",
         "💡 Use **Pesquisar por nome ou CNPJ** para achar um cliente, ou marque **Só empresas com alerta** para ver só quem precisa de atenção.",
         "✅ Clique na linha de uma empresa para abrir a **Apuração do Simples** dela, já dentro da empresa certa (a faixa azul no topo mostra qual é)."
+      ]
+    },
+    {
+      "id": "configuracoes-menu-topo-onde-fica",
+      "categoria": "configuracoes",
+      "titulo": "Onde ficou o Estoque, o Almoxarifado e o Patrimônio no menu?",
+      "tags": [
+        "menu",
+        "menu do topo",
+        "estoque",
+        "almoxarifado",
+        "patrimônio",
+        "patrimonio",
+        "sumiu",
+        "não acho",
+        "onde fica",
+        "abas",
+        "menu lateral"
+      ],
+      "passos": [
+        "Olhe o **menu do topo** da tela, onde ficam os módulos.",
+        "No menu do topo, alguns módulos ficam juntos para tudo caber numa linha só.",
+        "**Estoque** fica dentro de **Compras**: passe o mouse sobre **Compras** (ou clique na setinha) e escolha **Estoque**.",
+        "**Almoxarifado** e **Patrimônio** ficam dentro de **Equipamentos**, do mesmo jeito.",
+        "💡 O módulo onde você está aparece com um traço embaixo na cor dele. Quando você escolhe uma tela, a lista fecha sozinha.",
+        "💡 Prefere o menu do lado esquerdo, com todos os módulos separados? Clique no seu nome, no canto de cima, e escolha **Usar o menu lateral**."
+      ]
+    },
+    {
+      "id": "config-menu-numeros-busca",
+      "categoria": "configuracoes",
+      "titulo": "O que são os números nos botões do menu e como acho uma tela rápido?",
+      "tags": [
+        "números no menu",
+        "alerta",
+        "pendência",
+        "busca rápida",
+        "ctrl k",
+        "procurar tela",
+        "achar tela",
+        "atalho"
+      ],
+      "passos": [
+        "Olhe o **menu do topo** da tela, onde ficam os módulos.",
+        "O número branco num botão de módulo mostra o que pede atenção, por exemplo títulos vencidos no **Financeiro** ou notas recusadas no **Fiscal**. Passe o mouse para ler o resumo. Quando não é uma quantidade, aparece **!**.",
+        "💡 Os números são atualizados a cada 5 minutos, quando você muda de tela. Não ficam recarregando sozinhos.",
+        "Para achar uma tela, clique em **Buscar tela**, no topo, ou aperte **Ctrl + K**.",
+        "Digite parte do nome (ex.: boleto, férias, MDF-e), use as setas para escolher e aperte **Enter**.",
+        "✅ A busca só mostra as telas que você pode abrir."
+      ]
+    },
+    {
+      "id": "config-suporte-komtec",
+      "categoria": "configuracoes",
+      "titulo": "Como peço ajuda da equipe KomTec dentro do sistema?",
+      "tags": [
+        "suporte",
+        "suporte komtec",
+        "ajuda",
+        "atendimento",
+        "acesso remoto",
+        "pedir ajuda",
+        "sessão de suporte",
+        "chamado"
+      ],
+      "passos": [
+        "Acesse o menu **Suporte KomTec**. Essa opção aparece para o administrador da empresa.",
+        "Clique em **Solicitar suporte**.",
+        "No campo de descrição, conte o que precisa (opcional), por exemplo: configurar a emissão de NF-e.",
+        "Clique em **Enviar solicitação**. A situação fica **Aguardando atendimento** até a equipe começar, e muda para **Em andamento** durante o acesso.",
+        "⚠️ Ao solicitar, você autoriza a equipe KomTec a acessar a sua conta por um tempo, só para ajudar. Todo acesso fica registrado.",
+        "✅ No fim, você recebe um e-mail com a data, a hora e a duração do acesso, o nome do técnico e um resumo do que foi feito.",
+        "💡 As solicitações antigas ficam na aba de histórico da mesma tela."
+      ]
+    },
+    {
+      "id": "inicio-cartoes-usuarios",
+      "categoria": "configuracoes",
+      "titulo": "O que cada usuário vê ao entrar no sistema?",
+      "tags": [
+        "início",
+        "inicio",
+        "tela inicial",
+        "dashboard",
+        "painel",
+        "cartões",
+        "cartoes",
+        "usuário",
+        "perfil",
+        "gerente",
+        "vendedor",
+        "financeiro",
+        "fiscal",
+        "contador",
+        "comprador"
+      ],
+      "passos": [
+        "Acesse o menu **Configurações › Painel inicial**.",
+        "O **administrador** abre o painel completo, com gráficos e números da empresa (personalizável em **Personalizar painel**).",
+        "Os demais usuários (gerente, financeiro, fiscal, contador, comprador e vendedor) abrem uma tela com **um cartão para cada módulo** que o perfil deles usa.",
+        "💡 Cada cartão mostra o que pede atenção agora: contas vencidas no Financeiro, notas não autorizadas em Vendas, DAS do mês no Fiscal, pedidos para separar no Estoque.",
+        "O **vendedor** vê os cartões no topo e, logo abaixo, os números e as listas dele (vendas do mês, clientes para ligar).",
+        "O **técnico** continua abrindo direto nas **Ordens de serviço**.",
+        "💡 Os cartões seguem as mesmas permissões do menu: quem não pode ver um módulo não vê o cartão dele."
+      ]
+    },
+    {
+      "id": "usuario-permissoes-painel",
+      "categoria": "configuracoes",
+      "titulo": "Como escolho o que cada usuário pode ver e o que aparece no Início dele?",
+      "tags": [
+        "permissão",
+        "permissões",
+        "acesso",
+        "perfil",
+        "o que pode ver",
+        "painel",
+        "início",
+        "dashboard",
+        "blocos",
+        "usuário",
+        "gerente",
+        "vendedor",
+        "RH"
+      ],
+      "passos": [
+        "Abra **Configurações › Usuários** e clique no usuário. Ao criar um usuário novo, o sistema já abre estas abas depois de salvar.",
+        "Na aba **O que pode ver**, clique em **Editar** e marque o que o perfil pode **Ver**, **Criar**, **Editar** e **Excluir** em cada tela. Clique em **Salvar**.",
+        "⚠️ As permissões são do **perfil** (Gerente, Vendedor, RH...) e valem para todos os usuários com esse perfil. Para uma pessoa ver outras telas, troque o perfil dela na aba **Dados**.",
+        "Na aba **Painel (Início)**, escolha os blocos que essa pessoa vê ao abrir o sistema e clique em **Salvar**. O painel é de cada pessoa.",
+        "💡 Administrador tem acesso total: não há o que limitar.",
+        "💡 Com o RH ligado, há sete blocos de RH: **Equipe**, **Precisa de atenção** (experiência vencendo, exames e documentos), **Movimento do mês**, **O mês em números**, **Prazos do DP**, **Férias** e **Aniversariantes do mês**. O perfil RH já abre só com eles.",
+        "💡 Vendedor e Técnico abrem numa tela própria (as vendas dele / as OS dele), sem painel para configurar."
+      ]
+    },
+    {
+      "id": "rascunho-cadastro-sair-sem-salvar",
+      "categoria": "configuracoes",
+      "titulo": "Saí de um cadastro sem salvar. Perdi o que digitei?",
+      "tags": [
+        "rascunho",
+        "não salvou",
+        "perdi",
+        "sair sem salvar",
+        "recuperar",
+        "voltar",
+        "fechei a aba",
+        "descartar",
+        "cadastro"
+      ],
+      "passos": [
+        "Acesse o cadastro pelo menu, por exemplo **Cadastros › Clientes › Novo Cliente**.",
+        "Não. Se você sair de um cadastro sem clicar em **Salvar** nem em **Cancelar** (clicando no menu, em outra tela ou fechando a aba), o sistema guarda um rascunho do que foi digitado.",
+        "Quando voltar ao mesmo cadastro, aparece uma faixa amarela no topo: **Recuperar rascunho** ou **Descartar**.",
+        "Clique em **Recuperar rascunho** para os campos voltarem preenchidos e continue de onde parou. Depois, clique em **Salvar** normalmente.",
+        "⚠️ Se você clicar em **Cancelar**, **Voltar** ou no **X** do próprio cadastro, o rascunho é apagado, porque você escolheu desistir.",
+        "💡 O rascunho fica guardado neste computador e neste navegador por até 30 dias. Em outro computador ele não aparece.",
+        "💡 Por segurança, senhas, certificados e chaves nunca vão para o rascunho. Fotos também não entram."
+      ]
+    },
+    {
+      "id": "atalho-telas-mais-acessadas",
+      "categoria": "configuracoes",
+      "titulo": "Como chego mais rápido nas telas que mais uso?",
+      "tags": [
+        "atalho",
+        "atalhos",
+        "mais usadas",
+        "mais acessadas",
+        "favoritos",
+        "raio",
+        "acesso rápido",
+        "telas frequentes"
+      ],
+      "passos": [
+        "Olhe o **topo da tela**, ao lado do seu nome.",
+        "No topo da tela, ao lado do seu nome, fica o ícone de **raio**.",
+        "Passe o mouse por cima dele (no celular, toque) para ver as **3 telas que você mais acessa**.",
+        "Clique em uma delas para ir direto.",
+        "💡 A lista se monta sozinha conforme você usa o sistema e acompanha você em qualquer computador ou celular.",
+        "💡 Cada empresa tem a sua lista: se você troca de empresa, os atalhos mudam junto.",
+        "⚠️ O Início e as telas de um registro específico (por exemplo, uma venda aberta) não entram na lista."
+      ]
+    },
+    {
+      "id": "configuracoes-manual-usuario-pdf",
+      "categoria": "configuracoes",
+      "titulo": "Como baixar o manual completo do sistema em PDF?",
+      "tags": [
+        "manual",
+        "manual do usuário",
+        "pdf",
+        "baixar manual",
+        "treinamento",
+        "imprimir",
+        "capacitação"
+      ],
+      "passos": [
+        "Clique no ícone de **interrogação (?)** para abrir a **Central de Ajuda**.",
+        "Abra a Central de Ajuda (ícone de interrogação) e clique em **Baixar meu Manual do Usuário (PDF)**, no rodapé da lista de artigos.",
+        "O PDF já vem filtrado sozinho: só entram os módulos que o **seu perfil de acesso** realmente usa — um Vendedor recebe o manual de Orçamentos/Vendas, um Técnico recebe o de Ordens de Serviço, e assim por diante.",
+        "💡 Administrador da Empresa e Administrador do Sistema podem baixar o manual de qualquer perfil, não só o próprio — útil pra imprimir ou enviar pra treinar um novo funcionário antes mesmo de criar o usuário dele."
+      ]
+    },
+    {
+      "id": "configuracoes-painel-inicial-usuarios",
+      "categoria": "configuracoes",
+      "titulo": "Como escolho o que cada funcionário vê na tela inicial?",
+      "tags": [
+        "painel inicial",
+        "dashboard",
+        "início",
+        "personalizar painel",
+        "esconder faturamento",
+        "esconder financeiro",
+        "tela inicial do funcionário"
+      ],
+      "passos": [
+        "Abra **Configurações › Painel inicial** (ou clique em **Personalizar painel**, no alto do Início). Só o administrador vê essa opção.",
+        "Clique no nome do funcionário na lista da esquerda.",
+        "Desmarque o que ele não deve ver, por exemplo **Faturamento** ou **Fluxo de caixa**, e clique em **Salvar**.",
+        "💡 Só aparecem as partes que fazem sentido para o ramo da sua empresa e para o perfil daquela pessoa.",
+        "✅ Quem você não configurar continua vendo o Início completo do perfil. O botão **Voltar ao padrão do perfil** desfaz a escolha.",
+        "⚠️ Vendedor e técnico já abrem numa tela própria (as vendas dele / as OS dele), por isso não aparecem com opções."
+      ]
+    },
+    {
+      "id": "configuracoes-escritorio-painel-inicial",
+      "categoria": "configuracoes",
+      "titulo": "Sou escritório de contabilidade: o que aparece no meu Início e como escolho o que cada pessoa vê?",
+      "tags": [
+        "contador",
+        "escritório contábil",
+        "painel inicial",
+        "dashboard",
+        "início",
+        "meus clientes",
+        "personalizar painel",
+        "entrar na empresa do cliente"
+      ],
+      "passos": [
+        "Acesse o menu **Configurações › Painel inicial**.",
+        "Com o módulo **Escritório Contábil** liberado, o **Início** mostra os seus clientes em vez de vendas e estoque.",
+        "A faixa **Temporada** mostra a obrigação grande que está chegando (13º, DEFIS, IR Pessoa Física, ECD, ECF…) e quantos dias faltam.",
+        "A **Agenda** lista os prazos dos próximos 30 dias (DAS, eSocial, FGTS Digital, EFD-Reinf, PIS/COFINS…) e para quem vale cada um. Prazo que cai em feriado ou fim de semana já aparece no dia certo.",
+        "💡 Prazo marcado como **previsto** ainda não tem data oficial (o IR Pessoa Física, por exemplo, sai em fevereiro ou março).",
+        "O bloco **DAS do mês** soma o DAS estimado de todos os clientes no mês passado e mostra quantos tiveram movimento. Clique nele para ver cliente por cliente.",
+        "No alto ficam os números do escritório: **Clientes ativos**, **Em teste grátis** (com os que vencem em até 3 dias), **Aviso não enviado** e **Contestações**.",
+        "Na lista **Meus clientes**, clique em **Entrar** para abrir a empresa do cliente. Para voltar ao escritório, use o seletor de empresas do topo.",
+        "Para escolher o que cada pessoa do escritório vê, o administrador abre **Configurações › Painel inicial**, clica no usuário, marca ou desmarca os blocos e muda a ordem com as setas.",
+        "💡 Quem você não configurar vê o modelo padrão do perfil dele. O botão **Voltar ao padrão do perfil** desfaz a personalização.",
+        "⚠️ Os números do escritório e o botão de cadastrar cliente aparecem só para o administrador."
+      ]
+    },
+    {
+      "id": "configuracoes-contador-cadastrar-empresa-cliente",
+      "categoria": "configuracoes",
+      "titulo": "Sou contador: como cadastro a empresa do meu cliente?",
+      "tags": [
+        "contador",
+        "escritório contábil",
+        "cadastrar cliente",
+        "empresa do cliente",
+        "cadastrar empresa",
+        "teste grátis",
+        "autorização do cliente",
+        "avisar cliente",
+        "e-mail do cliente",
+        "CNPJ"
+      ],
+      "passos": [
+        "No menu, abra **Escritório › Clientes** e clique em **Novo cliente**. (Disponível para escritórios com o módulo Escritório Contábil.)",
+        "Escolha a situação: **Meu cliente já autorizou, eu cuido de tudo** (o cliente não precisa fazer nada) ou **Quero oferecer um teste grátis a este cliente** (7 dias para ele conhecer).",
+        "Digite o **CNPJ** e clique em **Pesquisar**: a razão social, o endereço e a inscrição estadual são preenchidos sozinhos. Informe o **Nome do responsável**.",
+        "💡 O **E-mail do responsável** é obrigatório: é por ele que o cliente recebe o aviso do cadastro e, se quiser, cria a senha dele.",
+        "Quando o cliente já autorizou, escolha **Quem paga o plano** (a empresa do cliente ou o escritório) e marque a **declaração** de que o cliente autorizou o cadastro.",
+        "✅ Clique em **Cadastrar empresa**. A empresa já aparece no seletor de empresas do topo para você configurar o certificado, as notas e a apuração. Nenhum e-mail é enviado nesse momento.",
+        "💡 A empresa fica liberada para **toda a equipe do escritório**: quem tem login no escritório já vê o cliente no seletor, sem precisar cadastrar de novo. Se o cliente cancelar o acesso, ele sai para todos.",
+        "Quando quiser avisar o cliente, clique em **Avisar por e-mail**. O e-mail traz o link para o cliente criar a senha dele, se ele quiser acompanhar. A senha é só dele: você continua entrando com o seu próprio login.",
+        "💡 O cliente topou depois do teste grátis? Clique em **Cliente autorizou**, marque a declaração e pronto: a empresa deixa de ser teste, sem cadastrar de novo.",
+        "⚠️ Se o cliente clicar em **Não reconheço este cadastro** no link do aviso, o seu acesso à empresa dele é suspenso na hora e a equipe KomTec é avisada."
+      ]
+    },
+    {
+      "id": "config-menu-topo",
+      "categoria": "configuracoes",
+      "titulo": "Como uso o menu de módulos no topo, ou volto para o menu lateral?",
+      "tags": [
+        "menu",
+        "menu no topo",
+        "menu lateral",
+        "módulos",
+        "barra de módulos",
+        "onde fica",
+        "voltar menu antigo",
+        "navegação"
+      ],
+      "passos": [
+        "Olhe o **menu do topo** da tela, onde ficam os módulos.",
+        "Os módulos ficam numa faixa escura no topo, cada um com a cor do seu cartão. Clique num módulo para abrir os cartões dele.",
+        "O módulo aberto fica com contorno branco e uma linha na cor dele embaixo da faixa.",
+        "Módulos com seta, como **Configurações**, abrem uma lista. Escolha a tela, ou feche a lista clicando fora ou apertando **Esc**.",
+        "💡 Prefere o menu antigo, na lateral? Clique na sua foto, no canto superior direito, e escolha **Usar o menu lateral**. Para voltar, escolha **Usar o menu no topo**.",
+        "✅ A escolha vale só para você e fica guardada neste navegador.",
+        "💡 No celular, o menu continua no botão de três linhas, no canto superior esquerdo."
+      ]
+    },
+    {
+      "id": "config-certificado-renovar",
+      "categoria": "configuracoes",
+      "titulo": "Meu certificado venceu ou vai vencer. Como troco pelo novo?",
+      "tags": [
+        "certificado vencido",
+        "renovar certificado",
+        "trocar certificado",
+        "certificado novo",
+        "validade do certificado",
+        "vence em",
+        "nota não sai",
+        "certificado expirado"
+      ],
+      "passos": [
+        "Acesse o menu **Configurações › Minha Empresa** e veja o quadro **Certificado Digital A1**.",
+        "Quando faltam 30 dias ou menos, o quadro **Certificado Digital A1** em **Configurações** › **Minha Empresa** mostra **Vence em X dias** em amarelo. Depois de vencido, mostra **Vencido** em vermelho.",
+        "⚠️ Com o certificado vencido, nenhuma nota é emitida (NF-e, NFS-e, CT-e e MDF-e). Renove antes do vencimento.",
+        "Com o arquivo do certificado novo em mãos, clique em **Renovar** no quadro do certificado.",
+        "Escolha o arquivo novo (**.pfx** ou **.p12**), digite a **Senha do certificado** e clique em **Instalar certificado**.",
+        "✅ O certificado novo passa a valer na hora e o antigo é desligado sozinho. Não precisa remover o antigo antes.",
+        "💡 Notas que já foram autorizadas continuam valendo. O certificado só é usado no momento de assinar uma nota nova."
+      ]
+    },
+    {
+      "id": "config-certificado-erros",
+      "categoria": "configuracoes",
+      "titulo": "O certificado não instala ou dá erro. O que fazer?",
+      "tags": [
+        "senha incorreta",
+        "certificado inválido",
+        "erro certificado",
+        "não contém chave privada",
+        "arquivo pfx inválido",
+        "certificado não instala",
+        "a3",
+        "token",
+        "cartão"
+      ],
+      "passos": [
+        "Acesse o menu **Configurações › Minha Empresa** e veja o quadro **Certificado Digital A1**.",
+        "**Certificado inválido ou senha incorreta**: confira a senha, respeitando maiúsculas e minúsculas. Se não lembrar, só a certificadora ou quem exportou o arquivo pode ajudar. O sistema não tem como recuperar a senha.",
+        "**Certificado não contém chave privada**: o arquivo foi exportado sem a chave. Exporte de novo pelo computador onde o certificado está instalado, marcando a opção **Sim, exportar a chave privada**, e salve como **.pfx**.",
+        "**Arquivo PFX inválido**: o arquivo escolhido não é um certificado (por exemplo .cer, .crt ou .zip). Use o arquivo **.pfx** ou **.p12**.",
+        "⚠️ Certificado **A3** (cartão ou token USB) não gera arquivo .pfx, por isso não funciona no sistema. É preciso um certificado **A1**.",
+        "💡 Instalou, mas a nota é recusada dizendo que o certificado não confere com o emitente? Veja se o **CNPJ** mostrado no quadro do certificado é o mesmo da empresa."
+      ]
+    },
+    {
+      "id": "nfe-configurar-ibs-cbs-reforma-tributaria",
+      "categoria": "nfe",
+      "titulo": "Como configurar o IBS e a CBS (fase de teste 2026)?",
+      "tags": [
+        "como configurar ibs e cbs",
+        "como configurar cbs",
+        "como configurar ibs",
+        "parametrizar ibs cbs",
+        "preencher ibs cbs",
+        "ibs",
+        "cbs",
+        "iva",
+        "iva dual",
+        "reforma tributária",
+        "reforma tributaria",
+        "fase de teste",
+        "2026",
+        "2027",
+        "configurar",
+        "configuração",
+        "imposto novo",
+        "imposto seletivo",
+        "cst",
+        "classificação tributária",
+        "cClassTrib",
+        "nota fiscal",
+        "nf-e",
+        "nfs-e",
+        "danfe",
+        "simples nacional",
+        "lucro presumido",
+        "lucro real"
+      ],
+      "passos": [
+        "Acesse **Configurações › Minha Empresa** (ou clique na sua foto, no canto superior direito, e em **Minha Empresa**) e clique em **Editar Dados**.",
+        "Desça até a seção **Configuração de NF-e e Preços** e confira o **Regime Tributário** da empresa. É ele que define quando o IBS e a CBS entram na nota: **Lucro Presumido** e **Lucro Real** desde **03/08/2026**; **Simples Nacional** e **MEI** a partir de **04/01/2027**.",
+        "Na **nota fiscal de produto (NF-e)** não é preciso configurar nada por produto: com o regime certo, o sistema calcula e informa o IBS e a CBS sozinho em cada item.",
+        "Na fase de teste de 2026, a nota leva **CBS de 0,9%** e **IBS de 0,1%** (metade estadual, metade municipal), calculados sobre o valor dos produtos, com a classificação de tributação integral (CST 000), que é o caso comum.",
+        "⚠️ A data do Simples Nacional e do MEI ainda pode mudar: o governo já adiou o prazo mais de uma vez. Quando mudar, o sistema é ajustado e você não precisa fazer nada.",
+        "Para a **nota de serviço (NFS-e)**, na mesma seção, escolha em **Preencher IBS/CBS na NFS-e?** e, com **Sim**, informe os códigos padrão: **Cód. Indicador Operação IBS/CBS**, **CST IBS/CBS** (000 = tributação integral) e **Cód. Classificação Tributária IBS/CBS** (000001 = sem redução).",
+        "Clique em **Salvar**. Toda nota nova já sai com essa configuração.",
+        "💡 Nas **compras**, não há o que configurar: ao importar o XML de um fornecedor que já emite com IBS/CBS, os valores entram sozinhos na compra e nos itens.",
+        "💡 Se a sua operação tem redução, isenção ou outra situação especial do IBS/CBS, confirme os códigos com o seu contador antes de emitir.",
+        "✅ No PDF da nota (DANFE), cada item mostra o ICMS, o IBS/CBS, o Imposto Seletivo e o IPI, e o rodapé traz o quadro com o total do IBS/CBS."
+      ]
+    },
+    {
+      "id": "configuracoes-nomes-documentos",
+      "categoria": "configuracoes",
+      "titulo": "Como colocar o código e o nome da minha empresa nos documentos impressos?",
+      "tags": [
+        "código do documento",
+        "nome do documento",
+        "título",
+        "formulário",
+        "cabeçalho",
+        "PDF",
+        "inspeção",
+        "movimentação de patrimônio"
+      ],
+      "passos": [
+        "Acesse **Configurações → Nomes dos Documentos**.",
+        "Em cada documento, preencha o **Código** (ex: F.01) e, se quiser, um **Título** diferente do padrão.",
+        "Embaixo de cada um aparece como ele vai sair no topo do documento.",
+        "Clique em **Salvar**.",
+        "💡 Deixando o código em branco, o documento sai só com o título. Deixando o título em branco, ele usa o nome padrão do sistema."
+      ]
+    },
+    {
+      "id": "config-campos-por-ramo",
+      "categoria": "configuracoes",
+      "titulo": "Como esconder campos que minha empresa não usa?",
+      "tags": [
+        "esconder campo",
+        "ocultar campo",
+        "campos da tela",
+        "ramo",
+        "modelo do equipamento",
+        "sinal",
+        "prazo de entrega",
+        "orçamento",
+        "personalizar"
+      ],
+      "passos": [
+        "Acesse **Configurações › Minha Empresa** e procure a seção **Campos que a empresa usa**.",
+        "Desligue a chave do campo que não faz parte do seu ramo, por exemplo **Modelo do equipamento no orçamento** ou **Sinal % e prazo de entrega no orçamento**.",
+        "✅ O campo some das telas na hora, para todos os usuários da empresa. Para voltar, é só ligar a chave de novo.",
+        "💡 Somente o administrador da empresa pode mudar essa configuração."
+      ]
+    },
+    {
+      "id": "vendedor-acessos-extras",
+      "categoria": "configuracoes",
+      "titulo": "O que o vendedor pode acessar no menu?",
+      "tags": [
+        "vendedor",
+        "menu",
+        "acesso",
+        "permissão",
+        "serviços",
+        "licitações",
+        "contratos",
+        "acessos extras"
+      ],
+      "passos": [
+        "Acesse o menu **Configurações › Usuários** e abra o vendedor.",
+        "O vendedor vê só o que é de venda: **Orçamentos / Vendas**, **Clientes**, **Produtos** (só consulta, sem custo) e **Importar Lista**.",
+        "Financeiro, estoque, compras, regras fiscais, almoxarifado, patrimônio e frente de caixa não aparecem para ele.",
+        "Para liberar mais, acesse **Configurações → Usuários**, abra o vendedor e marque em **Acessos extras**: **Vende serviços**, **Licitações** ou **Contratos com clientes**.",
+        "✅ A liberação vale a partir do próximo login do vendedor.",
+        "💡 Na lista de orçamentos e vendas, o vendedor escolhe entre ver só os **Meus** ou os de **Toda a equipe**."
+      ]
+    },
+    {
+      "id": "rh-esocial-retificar-folha",
+      "categoria": "rh",
+      "titulo": "Como retificar a folha de pagamento enviada ao eSocial?",
+      "tags": [
+        "retificar",
+        "retificação",
+        "retificacao",
+        "corrigir",
+        "folha de pagamento",
+        "folha",
+        "eSocial",
+        "esocial",
+        "S-1200",
+        "S-1210",
+        "S-1298",
+        "S-1299",
+        "reabrir",
+        "reabertura",
+        "fechamento",
+        "enviada",
+        "erro na folha",
+        "pagamento",
+        "holerite",
+        "competência",
+        "indRetif"
+      ],
+      "passos": [
+        "Acesse o menu **RH › eSocial**.",
+        "Se o mês já foi fechado, em **Fechamento do mês (S-1299)** clique em **Abrir o fechamento**, depois em **Reabrir** o mês e confirme em **Sim, gerar o S-1298**.",
+        "⚠️ Se a folha que você vai corrigir já foi informada como paga, o eSocial não deixa retificar direto. Primeiro, em **Pagamentos (S-1210)** › **Abrir os pagamentos**, desmarque o pagamento dessa folha e clique em **Corrigir S-1210**. O sistema avisa quando isso é necessário.",
+        "Corrija no RH o que estava errado (salário, faltas, horas extras, benefícios) em **RH › Movimento do mês** ou na ficha do funcionário.",
+        "Em **Folha do mês (S-1200)** clique em **Abrir a folha do mês**, depois em **Ver e corrigir** no funcionário, confira os valores e clique em **Corrigir S-1200**. O sistema envia a retificação ligada ao recibo do envio original.",
+        "Volte em **Pagamentos (S-1210)**, marque de novo o pagamento e clique em **Corrigir S-1210**.",
+        "Em **Fechamento do mês (S-1299)**, feche o mês de novo.",
+        "💡 Para o 13º salário, o caminho é o mesmo, pelo botão **Abrir o 13º** e **Corrigir S-1200 do 13º**.",
+        "✅ Cada envio mostra a situação e o recibo. Quando o eSocial aceita, a folha fica corrigida e o mês pode ser fechado."
       ]
     }
   ]

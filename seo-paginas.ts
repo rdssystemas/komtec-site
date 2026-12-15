@@ -4,12 +4,14 @@
 //
 // O nginx precisa procurar o .html: try_files $uri $uri.html $uri/ /index.html;
 // (pasta com index.html não serve — o nginx redireciona /rota para http://.../rota/).
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Plugin } from 'vite';
 import { DEFAULT_INFORMACOES } from './src/data/defaultContent';
 import { DEFAULT_DICAS } from './src/data/dicasContent';
 import { AJUDA_CONTENT } from './src/data/ajudaContent';
+import { artigosRelacionados } from './src/data/ajudaRelacionados';
 
 const SITE = 'https://erpkomtec.com.br';
 
@@ -125,9 +127,12 @@ function paginas(): Pagina[] {
     for (const a of artigos) {
       const cam: [string, string][] = [['Início', '/'], ['Central de Ajuda', '/ajuda'], [c.label, `/ajuda/${c.id}`], [a.titulo, `/ajuda/${c.id}/${a.id}`]];
       const passos = a.passos.map(passoTexto);
+      const relacionados = artigosRelacionados(a, AJUDA_CONTENT.artigos);
+      const vejaTambem = relacionados.length === 0 ? '' : `<section><h2>Veja também</h2><ul>`
+        + relacionados.map(r => `<li><a href="/ajuda/${r.categoria}/${r.id}">${esc(r.titulo)}</a></li>`).join('') + `</ul></section>`;
       lista.push({ rota: `/ajuda/${c.id}/${a.id}`, titulo: `${a.titulo} — Ajuda ERP KomTec Pro`, descricao: textoCurto(a.passos.join(' ')), artigo: true,
         corpo: `<main>${migalhas(cam)}<article><h1>${esc(a.titulo)}</h1><ol>${passos.map(x => `<li>${x.html}</li>`).join('')}</ol>`
-          + `<p>Passo a passo do ERP KomTec Pro, sistema de gestão online com ${esc(c.label.toLowerCase())}. <a href="/">Conheça o sistema</a>.</p></article></main>`,
+          + `<p>Passo a passo do ERP KomTec Pro, sistema de gestão online com ${esc(c.label.toLowerCase())}. <a href="/">Conheça o sistema</a>.</p></article>${vejaTambem}</main>`,
         jsonLd: [{ '@context': 'https://schema.org', '@type': 'HowTo', name: a.titulo, inLanguage: 'pt-BR',
           step: passos.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, text: x.texto })) }, breadcrumbLd(cam)] });
     }
@@ -198,10 +203,25 @@ export function seoPaginas(): Plugin {
       }
 
       // Panfletos são peças de impressão, não conteúdo para busca.
-      const urls = [SITE + '/', ...lista.filter(p => !p.rota.startsWith('/panfleto')).map(p => SITE + p.rota)];
+      // <lastmod> de verdade: cada rota guarda o hash do conteúdo em sitemap-datas.json (versionado);
+      // a data só muda quando o texto da página muda — o Google ignora lastmod que muda a cada build.
+      const arqDatas = path.resolve(process.cwd(), 'sitemap-datas.json');
+      let datas: Record<string, { hash: string; data: string }> = {};
+      try { datas = JSON.parse(fs.readFileSync(arqDatas, 'utf8')); } catch { /* primeira vez */ }
+      const hoje = new Date().toISOString().slice(0, 10);
+      const doSitemap: Pagina[] = [{ rota: '/', titulo: 'home', descricao: '' },
+        ...lista.filter(p => !p.rota.startsWith('/panfleto') && p.rota !== '/')];
+      const novasDatas: typeof datas = {};
+      for (const p of doSitemap) {
+        const hash = crypto.createHash('sha1').update(`${p.titulo}\n${p.descricao}\n${p.corpo ?? ''}`).digest('hex').slice(0, 16);
+        const antes = datas[p.rota];
+        novasDatas[p.rota] = antes && antes.hash === hash ? antes : { hash, data: hoje };
+      }
+      fs.writeFileSync(arqDatas, JSON.stringify(novasDatas, null, 1) + '\n');
+      const urls = doSitemap.map(p => SITE + p.rota);
       const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n'
         + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + urls.map(u => `  <url><loc>${attr(u)}</loc></url>`).join('\n')
+        + doSitemap.map(p => `  <url><loc>${attr(SITE + p.rota)}</loc><lastmod>${novasDatas[p.rota].data}</lastmod></url>`).join('\n')
         + '\n</urlset>\n';
       fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap);
       console.log(`seo-paginas: ${lista.length} páginas com título e prévia próprios; sitemap com ${urls.length} endereços`);

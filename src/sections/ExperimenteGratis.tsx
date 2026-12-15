@@ -148,7 +148,7 @@ export function ExperimenteGratis() {
                 'Conta criada na hora, sem cartão de crédito',
                 'Acesso total por 7 dias — todos os módulos',
                 'Dados de exemplo pré-carregados para você explorar',
-                'Suporte via WhatsApp durante o período de trial',
+                'Suporte pelo próprio sistema durante o período de trial',
               ].map(item => (
                 <li key={item} className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-orange-500 mt-0.5 shrink-0" />

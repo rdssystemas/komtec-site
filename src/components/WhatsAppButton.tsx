@@ -8,7 +8,7 @@ export function WhatsAppButton() {
       onClick={registrarCliqueWhatsApp}
       target="_blank"
       rel="noopener noreferrer"
-      title="Fale conosco no WhatsApp"
+      title="Comercial no WhatsApp (suporte é pelo sistema)"
       aria-label="Fale conosco no WhatsApp"
       className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-lg transition-all hover:scale-105 group"
     >

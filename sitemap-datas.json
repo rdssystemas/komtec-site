@@ -1,0 +1,1586 @@
+{
+ "/": {
+  "hash": "587f7651c1630ec1",
+  "data": "2026-12-15"
+ },
+ "/nossa-historia": {
+  "hash": "5d42f404bbf540fe",
+  "data": "2026-12-15"
+ },
+ "/portfolio": {
+  "hash": "d9be59fab924bdb9",
+  "data": "2026-12-15"
+ },
+ "/privacidade": {
+  "hash": "2c7ef8c2ac5c232d",
+  "data": "2026-12-15"
+ },
+ "/informacoes": {
+  "hash": "6b69b9518894804d",
+  "data": "2026-12-15"
+ },
+ "/dicas": {
+  "hash": "deac907663d7dee3",
+  "data": "2026-12-15"
+ },
+ "/ajuda": {
+  "hash": "0236ab10d321b746",
+  "data": "2026-12-15"
+ },
+ "/informacoes/juros-multa-atraso-nota-de-debito": {
+  "hash": "473680d5023b344a",
+  "data": "2026-12-15"
+ },
+ "/informacoes/goias-pagamento-eletronico-vinculado-nfe": {
+  "hash": "f15d68f50e27963f",
+  "data": "2026-12-15"
+ },
+ "/informacoes/reforma-tributaria-ibs-cbs": {
+  "hash": "be3e934054789cd8",
+  "data": "2026-12-15"
+ },
+ "/informacoes/cronograma-reforma-tributaria-2026-2033": {
+  "hash": "dff85bfff4c6e122",
+  "data": "2026-12-15"
+ },
+ "/informacoes/split-payment-ibs-cbs": {
+  "hash": "c91641e6b9d9e232",
+  "data": "2026-12-15"
+ },
+ "/informacoes/o-que-nao-muda-reforma-tributaria": {
+  "hash": "fbb262450653de85",
+  "data": "2026-12-15"
+ },
+ "/informacoes/credito-icms-acumulado-transicao": {
+  "hash": "6d2ffe632a601206",
+  "data": "2026-12-15"
+ },
+ "/informacoes/nfe-mudancas-tecnicas-ibs-cbs": {
+  "hash": "1474dba76d7991b5",
+  "data": "2026-12-15"
+ },
+ "/informacoes/imposto-seletivo-o-que-e": {
+  "hash": "0ff5a7b31e49899e",
+  "data": "2026-12-15"
+ },
+ "/dicas/gestao-de-equipamentos": {
+  "hash": "2731cf862c5981c4",
+  "data": "2026-12-15"
+ },
+ "/dicas/gestao-de-equipamentos/cuidados-pneus-fora-de-estrada": {
+  "hash": "3907bff41e901f3a",
+  "data": "2026-12-15"
+ },
+ "/dicas/gestao-de-equipamentos/controle-de-combustivel-frota": {
+  "hash": "7985de3e370311f8",
+  "data": "2026-12-15"
+ },
+ "/dicas/gestao-de-equipamentos/manutencao-periodica-evita-parada": {
+  "hash": "6507427f4e4326bd",
+  "data": "2026-12-15"
+ },
+ "/dicas/compras": {
+  "hash": "8d4da2b6d883e1b8",
+  "data": "2026-12-15"
+ },
+ "/dicas/compras/importar-xml-fornecedor-compras": {
+  "hash": "374c307466617232",
+  "data": "2026-12-15"
+ },
+ "/dicas/compras/fluxo-aprovacao-pedidos-compra": {
+  "hash": "0be8ed2920cebcfa",
+  "data": "2026-12-15"
+ },
+ "/dicas/compras/devolucao-compra-nfe-sem-dor-de-cabeca": {
+  "hash": "447a7bf8b3700f77",
+  "data": "2026-12-15"
+ },
+ "/dicas/vendas-e-orcamentos": {
+  "hash": "688ab4c2cf071175",
+  "data": "2026-12-15"
+ },
+ "/dicas/vendas-e-orcamentos/orcamento-para-venda-sem-redigitar": {
+  "hash": "367de52f47399aa2",
+  "data": "2026-12-15"
+ },
+ "/dicas/vendas-e-orcamentos/limite-de-credito-cliente-vendas": {
+  "hash": "922655b8a2d1d017",
+  "data": "2026-12-15"
+ },
+ "/dicas/vendas-e-orcamentos/comparativo-desempenho-vendedores": {
+  "hash": "d24866cb52a39af7",
+  "data": "2026-12-15"
+ },
+ "/dicas/vendas-e-orcamentos/bipar-produto-codigo-barras-venda-mais-rapida": {
+  "hash": "68598451f2401fa1",
+  "data": "2026-12-15"
+ },
+ "/dicas/financeiro": {
+  "hash": "cf70d8bb25d0cb95",
+  "data": "2026-12-15"
+ },
+ "/dicas/financeiro/boleto-pix-quatro-bancos": {
+  "hash": "245a060ac0d309be",
+  "data": "2026-12-15"
+ },
+ "/dicas/financeiro/importancia-contas-a-pagar-receber": {
+  "hash": "2ba907f0fd38f24c",
+  "data": "2026-12-15"
+ },
+ "/dicas/financeiro/parcelas-automaticas-nao-esquecer-cobranca": {
+  "hash": "2df4a94f9a4f1728",
+  "data": "2026-12-15"
+ },
+ "/dicas/financeiro/conciliacao-financeira-sem-planilha-paralela": {
+  "hash": "89375476cd292e68",
+  "data": "2026-12-15"
+ },
+ "/dicas/financeiro/baixa-automatica-boleto-asaas-webhook": {
+  "hash": "34dc53d2afa10056",
+  "data": "2026-12-15"
+ },
+ "/dicas/ordens-de-servico": {
+  "hash": "fee2f77335969202",
+  "data": "2026-12-15"
+ },
+ "/dicas/ordens-de-servico/historico-os-vale-mais-do-que-parece": {
+  "hash": "4b1be2d3a66eca26",
+  "data": "2026-12-15"
+ },
+ "/dicas/ordens-de-servico/tecnico-abre-os-pelo-celular": {
+  "hash": "b43e1cfb394d9316",
+  "data": "2026-12-15"
+ },
+ "/dicas/ordens-de-servico/assinatura-cliente-nfse-direto-da-os": {
+  "hash": "91984281b7593840",
+  "data": "2026-12-15"
+ },
+ "/dicas/estoque": {
+  "hash": "dfd32e2b29081dd0",
+  "data": "2026-12-15"
+ },
+ "/dicas/estoque/estoque-minimo-alerta-evita-venda-perdida": {
+  "hash": "26b4c01ed981eaed",
+  "data": "2026-12-15"
+ },
+ "/dicas/estoque/rastreabilidade-por-lote-estoque": {
+  "hash": "b46e2fbd99d4922a",
+  "data": "2026-12-15"
+ },
+ "/dicas/estoque/inventario-fisico-ainda-importa": {
+  "hash": "f43c3e73eb7ee4ae",
+  "data": "2026-12-15"
+ },
+ "/dicas/dashboard-e-relatorios": {
+  "hash": "a027fe9e14b02539",
+  "data": "2026-12-15"
+ },
+ "/dicas/dashboard-e-relatorios/sistema-bom-e-o-relatorio-que-ele-entrega": {
+  "hash": "e09fecaed99a8c6a",
+  "data": "2026-12-15"
+ },
+ "/dicas/dashboard-e-relatorios/relatorios-tempo-real-decisao-atualizada": {
+  "hash": "74141ff94924aa4c",
+  "data": "2026-12-15"
+ },
+ "/dicas/dashboard-e-relatorios/relatorios-em-pdf-compartilhar-decisao": {
+  "hash": "fe7e2797748fc273",
+  "data": "2026-12-15"
+ },
+ "/dicas/clientes-e-fornecedores": {
+  "hash": "a309b6dfc4545212",
+  "data": "2026-12-15"
+ },
+ "/dicas/clientes-e-fornecedores/rascunho-cadastro-listas-maiores": {
+  "hash": "6a7ba971e8e608bc",
+  "data": "2026-12-15"
+ },
+ "/dicas/clientes-e-fornecedores/consulta-automatica-cnpj-cadastro": {
+  "hash": "85fd4441a0a0f97a",
+  "data": "2026-12-15"
+ },
+ "/dicas/clientes-e-fornecedores/historico-compras-cliente-nao-perguntar-duas-vezes": {
+  "hash": "d38535e60f8ecd53",
+  "data": "2026-12-15"
+ },
+ "/dicas/clientes-e-fornecedores/endereco-entrega-separado-cadastro": {
+  "hash": "90243bc1ee464804",
+  "data": "2026-12-15"
+ },
+ "/dicas/nota-fiscal-eletronica": {
+  "hash": "e8680bb2ce3650af",
+  "data": "2026-12-15"
+ },
+ "/dicas/nota-fiscal-eletronica/nota-recusada-mostra-campo-exato": {
+  "hash": "661f9a52fee6105e",
+  "data": "2026-12-15"
+ },
+ "/dicas/nota-fiscal-eletronica/apuracao-simples-conferir-das": {
+  "hash": "eabadbe0969c70c7",
+  "data": "2026-12-15"
+ },
+ "/dicas/nota-fiscal-eletronica/consulta-status-sefaz-nfe": {
+  "hash": "afe70b091ba1b6c8",
+  "data": "2026-12-15"
+ },
+ "/dicas/nota-fiscal-eletronica/calculo-automatico-impostos-nfe": {
+  "hash": "70cccc60fd1161fa",
+  "data": "2026-12-15"
+ },
+ "/dicas/nota-fiscal-eletronica/danfe-email-automatico-cliente": {
+  "hash": "0c3534ccc9c74e8c",
+  "data": "2026-12-15"
+ },
+ "/dicas/nota-fiscal-eletronica/nfse-reforma-tributaria-ibs-cbs-nbs": {
+  "hash": "96f0a3233e7abfa9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes": {
+  "hash": "5fa9d8abe14832ba",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-permissoes": {
+  "hash": "3d18879809634aaa",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-empresas-grupo": {
+  "hash": "e2dad57a3a9b513d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-empresa": {
+  "hash": "73d1c6d1ee6a030e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-certificado": {
+  "hash": "561cb76b62267890",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-usuario": {
+  "hash": "adcd3db6918d2b69",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-senha": {
+  "hash": "0a3b97525946aae4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-maquininha-cartao": {
+  "hash": "cc199b04d68ea49a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-menu-topo-onde-fica": {
+  "hash": "dcbd5dd238fb0c62",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-menu-numeros-busca": {
+  "hash": "6522a3850ad41a0a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-suporte-komtec": {
+  "hash": "004431ae92f613c7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/inicio-cartoes-usuarios": {
+  "hash": "bf6c174cea684225",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/usuario-permissoes-painel": {
+  "hash": "d335d92f8022e085",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/rascunho-cadastro-sair-sem-salvar": {
+  "hash": "48c549c5948aa4d6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/atalho-telas-mais-acessadas": {
+  "hash": "9ae84f50cd1dc80b",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-manual-usuario-pdf": {
+  "hash": "f36506e8de2c9b5d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-painel-inicial-usuarios": {
+  "hash": "9704681e8a864702",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-escritorio-painel-inicial": {
+  "hash": "86d3f88a0d8c5ea9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-contador-cadastrar-empresa-cliente": {
+  "hash": "e6816f1d403d82af",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-menu-topo": {
+  "hash": "45e9c2ce5b729434",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-certificado-renovar": {
+  "hash": "1a0f40eeccb40957",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-certificado-erros": {
+  "hash": "968169dd6e14b242",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/configuracoes-nomes-documentos": {
+  "hash": "2fce2bc99e0184d4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/config-campos-por-ramo": {
+  "hash": "ac916b3243e6cbab",
+  "data": "2026-12-15"
+ },
+ "/ajuda/configuracoes/vendedor-acessos-extras": {
+  "hash": "e4db74a19d51aa82",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos": {
+  "hash": "c82497b0401af6f4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/estoque-inicio-cartoes": {
+  "hash": "9371e717b2b7a634",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-codigo-interno-aleatorio": {
+  "hash": "3a8671f55f6072d7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-novo": {
+  "hash": "0724ab310b927233",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-clonar": {
+  "hash": "121d838efc720f43",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/producao-ordem-de-producao": {
+  "hash": "812f8f397d3c681a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-ficha-tecnica": {
+  "hash": "96eadd695bb7e44d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-custos-producao": {
+  "hash": "12d059a810ca7701",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-mao-de-obra-valor": {
+  "hash": "0a8a07789c914470",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-fabricado-margem-frete": {
+  "hash": "ab006d85205480d2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-imposto-venda": {
+  "hash": "f498ac8ec5a4dfd9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-servico": {
+  "hash": "838b6937a15f0922",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-categoria": {
+  "hash": "44872be7be50bf6e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-preco": {
+  "hash": "5faa263a060dea11",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-estoque": {
+  "hash": "4048eb94119a3c72",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/estoque-inventario": {
+  "hash": "38a9b1ed0097e6f2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/estoque-locais": {
+  "hash": "ca68d994fee0bee3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/estoque-separacao": {
+  "hash": "29b3d6dc42550863",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/estoque-lotes": {
+  "hash": "b2f07367747e96f8",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/estoque-promocoes": {
+  "hash": "14c3c3deac81f0bb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-kit": {
+  "hash": "9450be978ef6e22d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produtos-conversao-cx": {
+  "hash": "a70fb6c907a164fb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produto-sku-marketplace": {
+  "hash": "cf1c71c88be5f182",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/produto-controla-lote": {
+  "hash": "6b2c704c2c1b09cb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/produtos/painel-lotes-vencendo": {
+  "hash": "663a025a87edb32c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes": {
+  "hash": "b573d9e07f4b03b3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/transporte-veiculos-motoristas": {
+  "hash": "aa321b12a57eb2ab",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/cadastros-inicio-cartoes": {
+  "hash": "4b45ed0331e731cf",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/menu-onde-encontro-cadastros": {
+  "hash": "08e20b181d0313b3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/cliente-cep-obrigatorio": {
+  "hash": "f2557449b3ee503a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/clientes-historico": {
+  "hash": "668a2754bb331890",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/clientes-endereco-apelido-cnae": {
+  "hash": "64662681f3c39dbd",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/clientes-novo": {
+  "hash": "ef1df20cfbb59ec8",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/clientes-buscar": {
+  "hash": "aac9c37fcbf91118",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/clientes-conceder-credito": {
+  "hash": "062bc052b0c5564c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/clientes/listas-quantas-linhas-por-pagina": {
+  "hash": "37ab55c9fed9af88",
+  "data": "2026-12-15"
+ },
+ "/ajuda/fornecedores": {
+  "hash": "c93d00320093fba5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/fornecedores/fornecedores-novo": {
+  "hash": "b1ec187e8f0381fa",
+  "data": "2026-12-15"
+ },
+ "/ajuda/fornecedores/fornecedores-lista-precos": {
+  "hash": "ea5bd55f7dc9cb56",
+  "data": "2026-12-15"
+ },
+ "/ajuda/fornecedores/transportadoras-nova": {
+  "hash": "0c3b3e17f5914b20",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas": {
+  "hash": "3f8b3c71043dd0ce",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-rota-entrega": {
+  "hash": "34f745148d645e04",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-inicio-cartoes": {
+  "hash": "fa8cd84cb57fab71",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-filtro-tipo-guardado": {
+  "hash": "cbd5305a0ae6096a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamento-mudar-ordem-itens": {
+  "hash": "e9b4ef3b4216bddb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/venda-prazo-livre-vencimento": {
+  "hash": "1ae9113779dcc0f2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-editar-excluir-financeiro": {
+  "hash": "49e65ac2c68bf956",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-sinal-saldo-entrega": {
+  "hash": "5216302642c9b3ac",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-bandeja-servicos": {
+  "hash": "fe20815b50063116",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-dashboard-vendedor": {
+  "hash": "fd81da34d0ff3548",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamentos-codigo-exibido": {
+  "hash": "60ba48a696a9fcc0",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamentos-novo": {
+  "hash": "02c4b90db03e41e6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamentos-venda": {
+  "hash": "beb4ef760aaf29eb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-tipo-operacao": {
+  "hash": "b4e3e8fcb2731404",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/contratos-cliente-novo": {
+  "hash": "b4cc35b92f2c1b5f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamentos-email": {
+  "hash": "588444543d5ff648",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamentos-clone": {
+  "hash": "6e0d5cd4311356ee",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamentos-perdido": {
+  "hash": "744055de9e7b4fc6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-nova": {
+  "hash": "ac0def8d57dc71e2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-bipar-codigo-barras": {
+  "hash": "27220be32a27aee0",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-grupos-clientes": {
+  "hash": "4e49a95569b21735",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-faturamento-periodico": {
+  "hash": "1849b3b8b5c06868",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-desconto": {
+  "hash": "13d89c510a1fbc94",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-preco-promocional": {
+  "hash": "3d8959dd7a3e48da",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-cobrar-maquininha": {
+  "hash": "6bf80a2f2f45f54a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-etiqueta-envio": {
+  "hash": "b50f36acdabf05d4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/orcamento-vitrine-promocoes": {
+  "hash": "528cc5cb171a9347",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendedor-painel": {
+  "hash": "82f69f95d233b9af",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-links-whatsapp-origem": {
+  "hash": "a5cbc8447b177c15",
+  "data": "2026-12-15"
+ },
+ "/ajuda/vendas/vendas-links-whatsapp-qr-code": {
+  "hash": "58b278a5598c84c6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras": {
+  "hash": "f5aa283ef33f543e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/cte-credito-presumido-autonomo": {
+  "hash": "640b4c2163b66b51",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/compras-inicio-cartoes": {
+  "hash": "a19f01163b27fe7f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/compras-reforma-tributaria-ibs-cbs": {
+  "hash": "bdeea8afcf53199c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/compras-nova": {
+  "hash": "962d01d778ded2a3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/compras-xml": {
+  "hash": "f6e4f15a1d9d119a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/compras-xml-varias-marcas": {
+  "hash": "3dcb412cf7dbc925",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/compras-cx-unidades": {
+  "hash": "9d14f563bdbedf72",
+  "data": "2026-12-15"
+ },
+ "/ajuda/compras/compra-lotes-nfe-fornecedor": {
+  "hash": "ad487e5df270fb20",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro": {
+  "hash": "164e8e6311d539a5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-inicio-cartoes": {
+  "hash": "aa3d798440c0ff28",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-receber": {
+  "hash": "ccdc23ff5eae6e1d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-baixar-receber": {
+  "hash": "21760c57937a3573",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-pagar": {
+  "hash": "007fc27c8be1384c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-filtrar-abertos-pagos": {
+  "hash": "e014c7cc304ae23c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-lancamento-parcelado": {
+  "hash": "d728130a606ef207",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-baixar-pagar": {
+  "hash": "04e687e5c9fe95c4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-credito-cliente": {
+  "hash": "e85fe60006b30b08",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-ligar-receber-pagar": {
+  "hash": "15dd468153860971",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-estornar-baixa": {
+  "hash": "fe1315f0792ea91a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-cancelar-titulo": {
+  "hash": "02b4b1cacf59673f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-boleto-cora": {
+  "hash": "f479ace94a382a5c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-boleto": {
+  "hash": "4a054704cca01057",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-regua-cobranca": {
+  "hash": "0969bbb54193fd43",
+  "data": "2026-12-15"
+ },
+ "/ajuda/financeiro/financeiro-consulta-serasa": {
+  "hash": "2a928aa9d276b491",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe": {
+  "hash": "117503e334b29c36",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/mdfe-contingencia": {
+  "hash": "dd79246af004011d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/fiscal-painel-clientes-simples": {
+  "hash": "bbe4b341ba6e7708",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/mdfe-viagem": {
+  "hash": "8eeedeafae01ad9d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-contingencia": {
+  "hash": "b68d996b6cabf612",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-substituto": {
+  "hash": "87ea210f16073fe3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-complementar": {
+  "hash": "fee644d313d04b12",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-emitir-transporte": {
+  "hash": "253b49f4391814f5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/fiscal-inicio-cartoes": {
+  "hash": "2638598e5b9f290a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-carta-correcao": {
+  "hash": "3aba28798ee20630",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-corrigir-endereco-cliente-ibge": {
+  "hash": "c4f7ea66c259a62d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/contador-envio-automatico": {
+  "hash": "3863fd4021305a49",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-emitir": {
+  "hash": "560e0eeaf2b92bca",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-prazo": {
+  "hash": "ae9a9bd7319175eb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-remessa-conserto": {
+  "hash": "87c4e12207bb2325",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-cancelar": {
+  "hash": "3b3dda116ceecc6a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-rejeitada": {
+  "hash": "49f7755ce80b3e2c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-recusa-cliente": {
+  "hash": "d2a3317626856094",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-devolucao": {
+  "hash": "e3d8cae623baf0a5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-devolucao-compra": {
+  "hash": "b0d1a441ab00a659",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-nao-entregue": {
+  "hash": "c28265933aabaf59",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-reenviar-cancelamento": {
+  "hash": "1b91824a4623b21c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-danfe": {
+  "hash": "aeda68c44e8291c6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-ncm": {
+  "hash": "f6432b9ee0ce82fd",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-numero-errado": {
+  "hash": "3b6287c6e4a313f9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-rastro-anvisa": {
+  "hash": "64eeec96dd96a34d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-confirmar-frete": {
+  "hash": "717f7ae34c3d1848",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-vincular-manualmente": {
+  "hash": "7c173252abd4a91e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-frete-varias-vendas": {
+  "hash": "3a343c4085cc898f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/cte-pagamento-retroativo": {
+  "hash": "d6afa35c9e5c0d3f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-credito-icms-simples-csosn-101": {
+  "hash": "0103a8d7dcd18807",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/simples-apuracao-mensal": {
+  "hash": "4f75f153a9862ff3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/simples-revisao-5-anos": {
+  "hash": "220a4abac4f3b626",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-homologacao-sem-valor": {
+  "hash": "8639cc86cd403948",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-dados-pagamento-cartao-pix": {
+  "hash": "9f361d27e8fdf0d9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-pagamento-depois-da-nota-econf": {
+  "hash": "65ae03cd473d7deb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/fiscal-painel-clientes": {
+  "hash": "c57069b5f228e7b4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfe/nfe-configurar-ibs-cbs-reforma-tributaria": {
+  "hash": "cf12f0e4504b5f52",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse": {
+  "hash": "2e9de581ab71a0f9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-emitida-em-outro-sistema": {
+  "hash": "abd133b0740f2430",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-gerar-de-os": {
+  "hash": "42e666b0bad2aa30",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-avulsa": {
+  "hash": "4c38c1b408587eb2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-iss-retido-automatico": {
+  "hash": "d94de842d1b18c83",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-retencoes-federais": {
+  "hash": "fee200c2c2d5266b",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-aliquota-iss-faturamento": {
+  "hash": "5e4256b8973365e1",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-configurar": {
+  "hash": "2dc54f9d58a60e69",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-reforma-tributaria-ibs-cbs-nbs": {
+  "hash": "7e48f8c8b4fb295c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-nota-recusada-prefeitura": {
+  "hash": "759c9b59e235f830",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-reenviar-email-visualizar": {
+  "hash": "5a6aa98572f8cb88",
+  "data": "2026-12-15"
+ },
+ "/ajuda/nfse/nfse-cancelar-descartar": {
+  "hash": "282c5073efc9fd40",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao": {
+  "hash": "80750c8cf04c2e30",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao/importacao-dados": {
+  "hash": "7c6dd218ac5148e0",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao/importacao-lista-cliente": {
+  "hash": "dc46fe841be6aee7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao/importacao-cotacao-fornecedor": {
+  "hash": "f78a821f7a176687",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao/importacao-cotacao-lista-outro-fornecedor": {
+  "hash": "dbd69eb26bb38bab",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao/importacao-outros-sistemas": {
+  "hash": "4b34be786f75ae40",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao/importacao-planilha": {
+  "hash": "d6544ca7d848821b",
+  "data": "2026-12-15"
+ },
+ "/ajuda/importacao/importacao-historico-nfe": {
+  "hash": "d99aa96b3f2ea21c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios": {
+  "hash": "c3eb35d884fe7753",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-abrir": {
+  "hash": "c8ec64933e05bb3c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-baixar-pdf": {
+  "hash": "c2b18d3830fb8a91",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-historico-conta-azul": {
+  "hash": "64a83a83874ccfd2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-dre": {
+  "hash": "b7ba9e5f7fb75159",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-inadimplentes": {
+  "hash": "bbfbab0174b4623d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-curva-abc": {
+  "hash": "c2c29f0b728616db",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-estoque": {
+  "hash": "82af4ae180e8bbd9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-fluxo": {
+  "hash": "f28d1cbad9166816",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-dre-analitico": {
+  "hash": "e693ff2d4647a0b9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-contas": {
+  "hash": "019bc02a67645c47",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-margem": {
+  "hash": "d5f3e50294307de9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-giro": {
+  "hash": "df78f815b15464f7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-visao-geral": {
+  "hash": "665475634168b92b",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/relatorios-vendas-rolling": {
+  "hash": "7ec61499dae4bd06",
+  "data": "2026-12-15"
+ },
+ "/ajuda/relatorios/dashboard-orcamentos-topitens": {
+  "hash": "add5238faae40008",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos": {
+  "hash": "ec599df87ef1538f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-tecnico-cadastro": {
+  "hash": "59c082c5245ffc43",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-tecnico-acesso": {
+  "hash": "1bdcc3b988ecdc8e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-admin-tecnico": {
+  "hash": "3c19c09356705bc7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-veiculo-cadastro": {
+  "hash": "129713d3b0636853",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-veiculo-lancamento-avulso": {
+  "hash": "f56cbf0fc1e065d6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-custo-real-os": {
+  "hash": "2934d065fb1e1346",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-empresa-config": {
+  "hash": "f4dbad53858c9b7a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-painel-oficina-tv": {
+  "hash": "a1950dd23e1d9428",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-manuais-revisoes": {
+  "hash": "b6a24a858e08c0bb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/servicos/servicos-pacotes": {
+  "hash": "c4d6bba8fb832df5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico": {
+  "hash": "6eae88fca3b9c5c6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-minhas-os-tecnico": {
+  "hash": "6b8bb8e3725e8263",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/servicos-inicio-cartoes": {
+  "hash": "6e4eb44c270d92a6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-fotos-girar-recortar": {
+  "hash": "ef6c91f125ec976e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-criar": {
+  "hash": "49a50f5c79613dfc",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-numero-inicial": {
+  "hash": "eb9e6e7a4736fb19",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-concluir": {
+  "hash": "1a33285b05335193",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-reabertura": {
+  "hash": "704470531020bc42",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-filha": {
+  "hash": "edac3a1af8de5940",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-pecas": {
+  "hash": "b5be9d9deeb58f54",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-aprovacao-cliente": {
+  "hash": "c8f6affaa72f154c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-precificacao": {
+  "hash": "006e80d1cfa7eabe",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-cadastrar-marca-tipo-modelo": {
+  "hash": "129b28c204765088",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-corrigir-dados-equipamento": {
+  "hash": "5ca92b2f01412dd2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-servicos-valor-fixo": {
+  "hash": "47ac1c3f81793574",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-bandeja-servicos": {
+  "hash": "009f469f090e9f51",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-revisar-faturamento": {
+  "hash": "d1a53f2dc7d9afee",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-concluir-assinaturas": {
+  "hash": "48d523efead8c8c7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-assinar-depois": {
+  "hash": "0b2691f18c35679f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-despesas-viagem-consulta": {
+  "hash": "0681f2fc51c629f2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-pdf": {
+  "hash": "60fb039481d14e9e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-adiantamento-cliente": {
+  "hash": "4c7e3f1de3027fda",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-demonstrativo-cliente": {
+  "hash": "9284db07369937c7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-notificacao-email": {
+  "hash": "3193ff38c30e7cbf",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-demonstrativo-visualizar": {
+  "hash": "51b9c4a3978dcd88",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-valor-fixo-item": {
+  "hash": "7e4b7f1e0bf44277",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-gerar-venda": {
+  "hash": "01587b28281558c2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-agrupar-nfse": {
+  "hash": "71b72b96d5740242",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-assinatura-tela-cheia": {
+  "hash": "0dc217d6fcbe59e8",
+  "data": "2026-12-15"
+ },
+ "/ajuda/ordens-servico/os-deslocamento-preenchido": {
+  "hash": "5e759030b07a1406",
+  "data": "2026-12-15"
+ },
+ "/ajuda/equipamentos": {
+  "hash": "90ccd8c05261887c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/equipamentos/equipamentos-inicio-cartoes": {
+  "hash": "46597f8546230d28",
+  "data": "2026-12-15"
+ },
+ "/ajuda/equipamentos/maquina-parada-registrar": {
+  "hash": "2cb9b70e39c77580",
+  "data": "2026-12-15"
+ },
+ "/ajuda/equipamentos/maquina-parada-andamento": {
+  "hash": "2d75c37b723d012e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/equipamentos/maquina-parada-relatorio-email": {
+  "hash": "1684f7dfc2953f01",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus": {
+  "hash": "23f92c42204713b0",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-cadastrar": {
+  "hash": "15a0e335832a2c5b",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-modelo-equipamento": {
+  "hash": "4832ab58c2ebb1ad",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-foto": {
+  "hash": "a430c9e2aaf75c6c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-instalar": {
+  "hash": "1ee43483955f1252",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-requisicao": {
+  "hash": "fa56ec7948474250",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-relatorio": {
+  "hash": "374545e2af83f37e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-remover": {
+  "hash": "f5a25ca6809d1db4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-profundidade": {
+  "hash": "8907b10849c261ae",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-reforma": {
+  "hash": "d8b5b7a826bc0799",
+  "data": "2026-12-15"
+ },
+ "/ajuda/pneus/pneus-ficha": {
+  "hash": "374086adc4ba34e1",
+  "data": "2026-12-15"
+ },
+ "/ajuda/marketplace": {
+  "hash": "911c5182c1fff0de",
+  "data": "2026-12-15"
+ },
+ "/ajuda/marketplace/marketplace-conectar-shopee": {
+  "hash": "df4af7147eae460e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/marketplace/marketplace-pedidos-shopee": {
+  "hash": "1355b970ff0823d5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/marketplace/marketplace-sync-estoque": {
+  "hash": "f27e59d7dc8b58ed",
+  "data": "2026-12-15"
+ },
+ "/ajuda/marketplace/marketplace-conectar-mercado-livre": {
+  "hash": "56843649104ae097",
+  "data": "2026-12-15"
+ },
+ "/ajuda/marketplace/marketplace-conectar-amazon": {
+  "hash": "b1cdb989ffb44cc4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/almoxarifado": {
+  "hash": "8b08ffa6d008db78",
+  "data": "2026-12-15"
+ },
+ "/ajuda/almoxarifado/almoxarifado-inicio-cartoes": {
+  "hash": "c934f1afa7a576f2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/almoxarifado/almoxarifado-painel": {
+  "hash": "20a2c4c79065d481",
+  "data": "2026-12-15"
+ },
+ "/ajuda/almoxarifado/almoxarifado-solicitacao-compra": {
+  "hash": "38f09a9808302dd5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/patrimonio": {
+  "hash": "000e0d1e8f9e0c42",
+  "data": "2026-12-15"
+ },
+ "/ajuda/patrimonio/patrimonio-inicio-cartoes": {
+  "hash": "64a162b0c9e5a3d7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/patrimonio/patrimonio-bens-cadastrados": {
+  "hash": "8a8e4ee883e411eb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/patrimonio/patrimonio-lista-geral": {
+  "hash": "0787ff1ab7cb599e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/patrimonio/inspecao-aporte-desaporte": {
+  "hash": "ff76c47d0f57ca0f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/patrimonio/inspecao-checklist-itens": {
+  "hash": "3510ba3cab34cb0f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/patrimonio/checklist-abrir-fechar-secoes": {
+  "hash": "35b97e0157efe0e9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/licitacoes": {
+  "hash": "7e41044ef5924c00",
+  "data": "2026-12-15"
+ },
+ "/ajuda/licitacoes/licitacoes-montar-perfil": {
+  "hash": "35c4b6e1ee1f0560",
+  "data": "2026-12-15"
+ },
+ "/ajuda/licitacoes/licitacoes-acompanhar": {
+  "hash": "b4b5fdbf76b41157",
+  "data": "2026-12-15"
+ },
+ "/ajuda/licitacoes/licitacoes-enviar-proposta": {
+  "hash": "7a6f10a90b5889c1",
+  "data": "2026-12-15"
+ },
+ "/ajuda/licitacoes/licitacoes-documentos-certidoes": {
+  "hash": "b003efe7792b97dc",
+  "data": "2026-12-15"
+ },
+ "/ajuda/licitacoes/licitacoes-aviso-email": {
+  "hash": "9390adef12febb25",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh": {
+  "hash": "171c5e08130182b1",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-ponto-afd": {
+  "hash": "aa9bd3f7efb2da7b",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-cadastrar-funcionario": {
+  "hash": "56e8c808f8e6518c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-usuario-do-funcionario": {
+  "hash": "cd9da1afc7f97c93",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-enviar-s1000": {
+  "hash": "3351079399c1c5ac",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-limpar-testes": {
+  "hash": "c3ab210c9b7e4ac1",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-tabelas-rubricas": {
+  "hash": "bdd7e72c3801c0e1",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-admissao": {
+  "hash": "6e56139057973ad3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-ficha-documentos-pcd": {
+  "hash": "f1bd7a5fbe4778b3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-ficha-chave-pix": {
+  "hash": "703444e173e68511",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-desligamento": {
+  "hash": "3fa9fe431f0cc179",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-decimo-terceiro": {
+  "hash": "f28c179f82d150a5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-decimo-terceiro": {
+  "hash": "6ebc5bc83d2e1819",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-alteracao": {
+  "hash": "b9160477e9564db4",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-dados-pessoais": {
+  "hash": "5d09c7b96ea0dff0",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-fim-6x1": {
+  "hash": "7a1d90df43764287",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-afastamento": {
+  "hash": "173a70b628c9759f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-exames": {
+  "hash": "7c8f5ba44c9f52e8",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-socio": {
+  "hash": "8034789876583043",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-excluir-evento": {
+  "hash": "993f854ca323427e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-folha-mes": {
+  "hash": "05347037edd4a6f6",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-pagamentos": {
+  "hash": "cc101f5a57736091",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-fechamento": {
+  "hash": "82a367274c5749ed",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-codigo-cbo": {
+  "hash": "982e8588596fe46e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-movimento-do-mes": {
+  "hash": "1f4156a70888a06e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-movimento-colar-importar": {
+  "hash": "24cb3e217c28bcd5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-abas-por-assunto": {
+  "hash": "d322e19ee399fdb5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-relatorios": {
+  "hash": "988559b44e9d2359",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-adiantamento-financeiro": {
+  "hash": "76d91c3c4db65e02",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-enviar-movimento-contador": {
+  "hash": "7eed453e59df98d5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-reabrir-movimento": {
+  "hash": "70b388b0e92f28fb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-contabilidade-propria": {
+  "hash": "c2505ffda172cc71",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-painel-escritorio-folha": {
+  "hash": "5eebe67a6770e35c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-ferias": {
+  "hash": "4c71b1807d0c5be5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-beneficios": {
+  "hash": "f6e27647b1b6e6b9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-adiantamento-vale": {
+  "hash": "10fd3d97d47905f7",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-documentos-admissao": {
+  "hash": "26a8b228e56ebc6d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-lista-documentos-admissao": {
+  "hash": "79ad57179dd14a74",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-experiencia-vencendo": {
+  "hash": "caf862525f8109f0",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-exames-aso": {
+  "hash": "394c9d51d3a11861",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-socio-pro-labore": {
+  "hash": "01e32de0ff0337aa",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-desligar-funcionario": {
+  "hash": "eea89467c4eaf42a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-ferias-quadro-geral": {
+  "hash": "d930acd12c4931b5",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-beneficios-quanto-comprar": {
+  "hash": "03b36293c60220d9",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-aviso-recibo-ferias": {
+  "hash": "993f35040952048f",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-contrato-experiencia-vale-transporte": {
+  "hash": "7f31d578c0b6ce6c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-compra-beneficios-financeiro": {
+  "hash": "d95014becf1a7cf1",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-previa-holerite": {
+  "hash": "6b1a620454fe751c",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-afastamentos": {
+  "hash": "168bd0b2a17189b2",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-previa-rescisao": {
+  "hash": "4bc5220f54f360b3",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-cracha": {
+  "hash": "e9217e9b37599447",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-prazo-sem-novidade": {
+  "hash": "59e9ce06ef8f0a0d",
+  "data": "2026-12-15"
+ },
+ "/ajuda/rh/rh-esocial-retificar-folha": {
+  "hash": "dd3799672239b2cb",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade": {
+  "hash": "7bcb04e7d0296afa",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-plano-de-contas": {
+  "hash": "b13350215924cc8e",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-novo-lancamento": {
+  "hash": "195f0f7b291ca332",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-consultar-lancamentos": {
+  "hash": "454cce8eded3f550",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-historicos-padrao": {
+  "hash": "824d80943bf7d2c0",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-importar-ecd": {
+  "hash": "88bd3141c2810b3a",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-saldo-inicial": {
+  "hash": "1ed11c9710faf183",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-razao": {
+  "hash": "7f7c31803c72b173",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-balancete": {
+  "hash": "b9787d88c95e3ecd",
+  "data": "2026-12-15"
+ },
+ "/ajuda/contabilidade/contabil-fechamento": {
+  "hash": "595c52085a300fa2",
+  "data": "2026-12-15"
+ }
+}

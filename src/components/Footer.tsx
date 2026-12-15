@@ -1,9 +1,10 @@
 import { Mail } from 'lucide-react';
 import { RedesSociais } from './RedesSociais';
+import { NewsletterRodape } from './NewsletterRodape';
 
 /*
  * Rodapé claro, com os links em colunas (14/12/2026, pedido do Roberson, no espírito do rodapé do Tron).
- * A coluna da direita guarda o lugar da Newsletter (próximo passo); por ora, o contato.
+ * A coluna da direita tem a Newsletter (15/12/2026) e o contato.
  */
 const COLUNAS: { titulo: string; links: [string, string][] }[] = [
   {
@@ -65,6 +66,10 @@ export function Footer() {
 
           <div className="col-span-2 md:col-span-1">
             <p className="text-gray-900 font-bold text-[15px] mb-4">
+              <span className="border-b-2 border-orange-500 pb-1">Newsletter</span>
+            </p>
+            <NewsletterRodape />
+            <p className="text-gray-900 font-bold text-[15px] mt-8 mb-4">
               <span className="border-b-2 border-orange-500 pb-1">Fale com a gente</span>
             </p>
             <a href="mailto:contato@erpkomtec.com.br" className="inline-flex items-center gap-2 text-sm hover:text-orange-600 transition-colors">
