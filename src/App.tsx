@@ -35,12 +35,21 @@ const Panfleto = lazy(() => import('./pages/Panfleto').then(m => ({ default: m.P
 const PanfletoParceiros = lazy(() => import('./pages/PanfletoParceiros').then(m => ({ default: m.PanfletoParceiros })));
 const PanfletoOS = lazy(() => import('./pages/PanfletoOS').then(m => ({ default: m.PanfletoOS })));
 const NossaHistoria = lazy(() => import('./pages/NossaHistoria').then(m => ({ default: m.NossaHistoria })));
+const ConsultaNcm = lazy(() => import('./pages/ConsultaNcm').then(m => ({ default: m.ConsultaNcm })));
 
 export default function App() {
   const { secoes, hero, modulos, diferenciais, depoimentos, faq, planos, ctabanner, secoesExtras, informacoes } = useSiteConteudo();
 
   if (window.location.pathname === '/privacidade') {
     return <PoliticaPrivacidade />;
+  }
+
+  if (window.location.pathname.replace(/\/$/, '') === '/reforma-tributaria/consulta-ncm') {
+    return (
+      <Suspense fallback={null}>
+        <ConsultaNcm />
+      </Suspense>
+    );
   }
 
   if (window.location.pathname === '/informacoes') {

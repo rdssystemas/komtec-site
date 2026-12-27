@@ -24,6 +24,7 @@ const COLUNAS: { titulo: string; links: [string, string][] }[] = [
       ['Central de Ajuda', '/ajuda'],
       ['Dicas e Novidades', '/dicas'],
       ['Central de Informações', '/informacoes'],
+      ['Consulta de NCM na Reforma', '/reforma-tributaria/consulta-ncm'],
       ['Perguntas frequentes', '/#faq'],
       ['Diferenciais', '/#diferenciais'],
     ],

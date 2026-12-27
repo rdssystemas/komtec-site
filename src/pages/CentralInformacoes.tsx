@@ -34,6 +34,15 @@ export function CentralInformacoes({ content }: Props) {
       </header>
 
       <main className="max-w-7xl mx-auto px-4 py-14 md:py-20">
+        <a href="/reforma-tributaria/consulta-ncm"
+          className="mb-12 flex flex-col md:flex-row md:items-center gap-3 md:gap-6 rounded-2xl border border-orange-200 bg-orange-50 p-6 hover:bg-orange-100 transition-colors">
+          <span className="text-xs font-semibold uppercase tracking-wide text-orange-700 bg-white rounded-full px-3 py-1 self-start md:self-auto">Ferramenta gratuita</span>
+          <span className="flex-1">
+            <span className="block text-lg font-bold text-gray-900">Consulta de NCM na Reforma Tributária</span>
+            <span className="block text-gray-600">Digite o NCM e veja se o produto tem redução de IBS e CBS, com o texto da lei.</span>
+          </span>
+          <span className="font-semibold text-orange-700">Consultar →</span>
+        </a>
         {artigos.length === 0 ? (
           <p className="text-gray-400 text-sm">Nenhum artigo publicado no momento.</p>
         ) : (

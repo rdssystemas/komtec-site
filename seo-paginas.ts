@@ -13,6 +13,7 @@ import { DEFAULT_DICAS } from './src/data/dicasContent';
 import { AJUDA_CONTENT } from './src/data/ajudaContent';
 import { artigosRelacionados } from './src/data/ajudaRelacionados';
 import { guiaDaAjuda } from './src/data/guiasDaAjuda';
+import { PERGUNTAS_CONSULTA_NCM } from './src/data/consultaNcm';
 
 const SITE = 'https://erpkomtec.com.br';
 
@@ -115,6 +116,31 @@ function paginas(): Pagina[] {
           datePublished: dataIso(d.data), author: { '@type': 'Organization', name: 'KomTec' }, mainEntityOfPage: SITE + `/dicas/${m.id}/${d.slug}` },
           breadcrumbLd(cam)] });
     }
+  }
+
+  {
+    const cam: [string, string][] = [['Início', '/'], ['Central de Informações', '/informacoes'], ['Consulta de NCM na Reforma Tributária', '/reforma-tributaria/consulta-ncm']];
+    lista.push({ rota: '/reforma-tributaria/consulta-ncm',
+      titulo: 'Consulta de NCM na Reforma Tributária: o produto tem redução de IBS e CBS? — ERP KomTec Pro',
+      descricao: 'Ferramenta gratuita: digite o NCM e veja se ele aparece nos anexos de redução do IBS e da CBS da LC 214/2025, com o texto da lei e a classificação tributária (cClassTrib).',
+      imagem: '/guia-cst-cclasstrib.webp',
+      corpo: `<main>${migalhas(cam)}<h1>Consulta de NCM na Reforma Tributária</h1>`
+        + `<p>Digite o NCM do produto e veja se ele aparece em algum anexo de redução do IBS e da CBS da Lei Complementar 214/2025, `
+        + `com o texto da lei e a classificação tributária (cClassTrib). Quando o NCM não aparece em nenhum anexo, a regra geral é a `
+        + `tributação integral: CST 000 com a classificação 000001.</p>`
+        + `<p>Os anexos de benefício incluem a cesta básica (Anexo I, alíquota zero), dispositivos médicos (Anexo IV, redução de 60%), `
+        + `dispositivos de acessibilidade (Anexo V, redução de 60%) e insumos agropecuários (Anexo IX, redução de 60%), entre outros. `
+        + `O benefício só vale quando o produto é exatamente o que o item da lei descreve.</p>`
+        + `<h2>Perguntas frequentes</h2>${PERGUNTAS_CONSULTA_NCM.map(q => `<h3>${esc(q.pergunta)}</h3><p>${esc(q.resposta)}</p>`).join('')}`
+        + `<p><a href="/informacoes/como-classificar-produtos-reforma-tributaria-ibs-cbs">Guia: como classificar produtos na Reforma Tributária</a></p></main>`,
+      jsonLd: [
+        { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Consulta de NCM na Reforma Tributária',
+          url: SITE + '/reforma-tributaria/consulta-ncm', applicationCategory: 'BusinessApplication', operatingSystem: 'Web',
+          inLanguage: 'pt-BR', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
+          publisher: { '@type': 'Organization', name: 'KomTec' } },
+        { '@context': 'https://schema.org', '@type': 'FAQPage',
+          mainEntity: PERGUNTAS_CONSULTA_NCM.map(q => ({ '@type': 'Question', name: q.pergunta, acceptedAnswer: { '@type': 'Answer', text: q.resposta } })) },
+        breadcrumbLd(cam)] });
   }
 
   const ajudaIdx = lista.find(p => p.rota === '/ajuda');

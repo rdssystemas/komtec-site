@@ -68,6 +68,14 @@ export function InformacaoDetalhe({ content, slug }: Props) {
           <article className="max-w-2xl">
             <ConteudoMarkdown texto={artigo.conteudo} />
 
+            {/reforma|ibs|cbs|cclasstrib/.test(artigo.slug) && (
+              <a href="/reforma-tributaria/consulta-ncm"
+                className="mt-10 block rounded-xl border border-orange-200 bg-orange-50 p-5 hover:bg-orange-100 transition-colors">
+                <span className="block text-xs font-semibold text-orange-700 uppercase tracking-wide mb-1">Ferramenta gratuita</span>
+                <span className="block font-semibold text-gray-900">Consulte o NCM do seu produto: ele tem redução de IBS e CBS? →</span>
+              </a>
+            )}
+
             {artigo.perguntas && artigo.perguntas.length > 0 && (
               <section className="mt-12">
                 <h2 className="text-2xl font-bold text-gray-900 mb-5">Perguntas frequentes</h2>
