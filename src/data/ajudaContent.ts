@@ -1,4 +1,4 @@
-// Gerado a partir de komtec-frontend/src/data/ajuda.json (última sincronização: 2026-12-15).
+// Gerado a partir de komtec-frontend/src/data/ajuda.json (última sincronização: 2026-12-27).
 // Ao atualizar a Central de Ajuda do sistema, sincronizar aqui também (ver CLAUDE.md).
 
 export interface AjudaArtigo {
@@ -165,12 +165,15 @@ export const AJUDA_CONTENT: AjudaContent = {
         "quem pode ver",
         "vendedor",
         "financeiro",
-        "estoque"
+        "estoque",
+        "desconto máximo",
+        "limite de desconto"
       ],
       "passos": [
         "Acesse **Configurações → Permissões** (só visível para Administrador da Empresa e Administrador do Sistema).",
         "Escolha o **perfil** que você quer ajustar (ex: Vendedor, Financeiro, Estoque) na lista de botões no topo.",
         "Clique em **Editar** para liberar os campos, e marque ou desmarque **Ver**, **Criar**, **Editar** e **Excluir** para cada tela do sistema.",
+        "No mesmo perfil, ajuste o **Desconto máximo no orçamento (%)**: até quanto abaixo do preço de tabela esse perfil pode vender. Ex: Vendedor 5%, Gerente 10%. Use 0 para não permitir desconto.",
         "Clique em **Salvar permissões** para aplicar, ou em **Cancelar** para desfazer as mudanças feitas nessa edição.",
         "⚠️ Administrador da Empresa e Administrador do Sistema sempre têm acesso total — essas permissões não afetam esses dois perfis.",
         "✅ A mudança vale imediatamente: se você tirar o \"Ver\" de Financeiro para o Vendedor, o menu Financeiro some do sistema dele na próxima vez que ele carregar a página."
@@ -187,7 +190,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "múltiplas empresas",
         "vincular empresa",
         "multi-empresa",
-        "acesso compartilhado"
+        "acesso compartilhado",
+        "contador",
+        "escritório contábil",
+        "clientes do contador",
+        "pesquisar empresa",
+        "CNPJ"
       ],
       "passos": [
         "Clique no **seu nome**, no canto superior direito da tela.",
@@ -195,6 +203,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Clique em **Vincular empresa** e informe o **e-mail do administrador** da outra empresa que você quer acessar.",
         "💡 O administrador da outra empresa recebe um e-mail e precisa confirmar o vínculo — sem essa confirmação, nenhum acesso é liberado.",
         "✅ Depois de confirmado, o nome da empresa no topo do sistema vira um seletor: clique nele para trocar entre as empresas vinculadas, sem precisar sair e fazer login de novo.",
+        "💡 Tem muitas empresas (por exemplo, um contador com vários clientes)? No seletor, digite parte do **nome** ou do **CNPJ** no campo **Pesquisar** para achar a empresa na hora.",
+        "⚠️ Enquanto você estiver na empresa de outra pessoa, uma faixa azul no topo mostra o **nome** e o **CNPJ** dessa empresa. Confira antes de emitir uma nota. Para sair, clique em **Voltar para a minha empresa**.",
         "⚠️ Para desfazer o acesso a qualquer momento, volte em **Empresas do Grupo** e clique em **Revogar** no vínculo desejado."
       ]
     },
@@ -210,7 +220,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "logo"
       ],
       "passos": [
-        "No menu superior direito, clique no seu nome e selecione **Minha Empresa**.",
+        "Abra **Configurações** › **Minha Empresa**.",
         "Preencha os dados da empresa: razão social, nome fantasia, CNPJ, endereço completo e e-mail.",
         "Configure o **Regime Tributário** (Simples Nacional, MEI, Lucro Presumido ou Lucro Real).",
         "Se for emitir Nota Fiscal, preencha também a seção **Configurações Fiscais**: ambiente (use Homologação para testes), série e número inicial da NF-e.",
@@ -222,23 +232,35 @@ export const AJUDA_CONTENT: AjudaContent = {
     {
       "id": "config-certificado",
       "categoria": "configuracoes",
-      "titulo": "Como instalar o certificado digital para emitir notas?",
+      "titulo": "Como instalo o certificado digital para emitir notas?",
       "tags": [
         "certificado",
-        "digital",
-        "nfe",
+        "certificado digital",
         "a1",
         "pfx",
-        "senha"
+        "p12",
+        "senha do certificado",
+        "instalar certificado",
+        "carregar certificado",
+        "emitir nota",
+        "nf-e",
+        "nfs-e",
+        "ct-e",
+        "mdf-e",
+        "sefaz",
+        "e-cnpj"
       ],
       "passos": [
-        "Acesse **Minha Empresa** pelo menu superior direito.",
-        "Role até a seção **Certificado Digital**.",
-        "Clique em **Enviar Certificado** e selecione o arquivo do certificado (extensão .pfx ou .p12).",
-        "Informe a **senha** do certificado no campo correspondente.",
-        "Clique em **Salvar**. O sistema valida o certificado e exibe a data de validade.",
-        "✅ Com o certificado instalado, você já pode transmitir notas fiscais ao SEFAZ.",
-        "⚠️ Guarde a senha do certificado em local seguro — ela não pode ser recuperada pelo sistema."
+        "Abra **Configurações** › **Minha Empresa**.",
+        "No quadro **Certificado Digital A1** (ao lado do logotipo), clique em **Carregar**.",
+        "Clique na área tracejada e escolha o arquivo do certificado, com final **.pfx** ou **.p12**. É o arquivo que a certificadora entregou ou que foi exportado do computador onde o certificado está instalado.",
+        "Digite a **Senha do certificado**, a mesma criada quando o certificado foi emitido.",
+        "Em **Descrição (opcional)**, escreva um nome para lembrar, por exemplo **Certificado 2026**.",
+        "Clique em **Instalar certificado**.",
+        "✅ O quadro passa a mostrar **Válido**, o **CNPJ** do certificado e a **data de validade**. Pronto: as notas já podem ser emitidas.",
+        "⚠️ Confira se o CNPJ mostrado é o da empresa. Certificado de outro CNPJ, ou o e-CPF do sócio, a SEFAZ recusa.",
+        "💡 O sistema usa só o certificado **A1** (arquivo no computador). O **A3**, que fica em cartão ou token USB, não funciona aqui.",
+        "⚠️ Guarde a senha do certificado em local seguro. Ela é pedida de novo a cada renovação."
       ]
     },
     {
@@ -253,10 +275,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "funcionário"
       ],
       "passos": [
-        "Acesse **Configurações → Usuários** pelo menu superior direito.",
+        "Abra **Configurações** › **Usuários**.",
         "Clique em **Novo Usuário**.",
         "Preencha o nome completo, e-mail e escolha um perfil de acesso:",
-        "  - **Admin da Empresa**: acesso total a todas as funções.",
+        "  - **Admin da Empresa**: acesso total a todas as funções. Só o suporte KomTec cria administrador (a empresa pode ter um 2º administrador).",
         "  - **Gerente**: acesso a vendas, compras e relatórios, sem configurações.",
         "  - **Financeiro**: acesso ao módulo financeiro e notas fiscais.",
         "  - **Fiscal**: acesso apenas ao módulo de notas fiscais.",
@@ -302,13 +324,13 @@ export const AJUDA_CONTENT: AjudaContent = {
       ],
       "passos": [
         "Acesse o menu **Configurações › Minha Empresa** e role até a seção **Maquininhas de Cartão**.",
-        "⚠️ A maquininha Stone precisa estar registrada num **CNPJ**, não em CPF de pessoa física. Se ela foi comprada/registrada no CPF de alguém, é preciso transferir o cadastro pra um CNPJ junto à Stone antes de seguir — sem isso, a Stone não libera as credenciais.",
+        "⚠️ Antes de cadastrar: a maquininha Stone precisa estar registrada num **CNPJ**, não em CPF de pessoa física. Se ela foi comprada/registrada no CPF de alguém, é preciso transferir o cadastro pra um CNPJ junto à Stone antes de seguir — sem isso, a Stone não libera as credenciais.",
         "⚠️ As credenciais (Secret Key e Recipient ID) não vêm no suporte comum da maquininha ou do aplicativo — é preciso pedir acesso ao **Connect 2.0** direto pela Stone, pelo formulário **partner.stone.com.br/formulario** (é um cadastro de parceria de tecnologia, não um chamado de suporte). A Stone avalia e entra em contato com os próximos passos.",
         "Acesse **Configurações → Minha Empresa** e role até a seção **Maquininhas de Cartão**.",
         "Clique em **Nova Maquininha**.",
         "Escolha o **Provedor** (hoje só a Stone processa cobrança de verdade — Cielo, Rede, GetNet e PagBank/PagSeguro já aparecem na lista, com campos de credencial pra deixar preenchido, mas ainda não cobram).",
         "Preencha o **Apelido** (ex: \"Caixa 1\") e o **Número de Série** impresso na maquininha.",
-        "💡 Não precisa ter a Secret Key (Stone) ou o token de integração (demais operadoras) em mãos ainda pra salvar — dá pra cadastrar só com apelido e número de série, e completar a credencial depois. Sem a credencial, o cadastro fica salvo mas não consegue cobrar ainda.",
+        "💡 Não precisa ter a Secret Key (Stone) ou o token de integração (demais operadoras) em mãos ainda pra salvar — dá pra cadastrar só com apelido e número de série, e completar a credencial depois.",
         "Clique em **Salvar Maquininha**.",
         "💡 Dá pra cadastrar mais de uma maquininha — na hora de cobrar, o sistema pergunta qual delas vai receber a cobrança."
       ]
@@ -358,7 +380,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 Para lançar em várias contas, clique em **Linha**. A linha nova já vem com o valor que falta para fechar.",
         "💡 O botão **=** ao lado do valor põe naquela linha a diferença que falta.",
         "✅ Quando o total a débito for igual ao total a crédito, aparece **Fechado** e o botão **Salvar** é liberado.",
-        "⚠️ Só contas analíticas e ativas recebem lançamento."
+        "⚠️ Só contas analíticas e ativas recebem lançamento.",
+        "⚠️ Se a empresa tem **saldo inicial**, o lançamento só aceita data a partir da data do saldo inicial."
       ]
     },
     {
@@ -508,7 +531,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "✅ Depois de fechado, ninguém consegue lançar, alterar ou excluir lançamento com data até o fim desse mês.",
         "⚠️ Feche só depois de conferir o balancete do mês.",
         "Para corrigir algo, use **Reabrir a partir de**: o mês escolhido e os seguintes voltam a aceitar mudanças. Depois feche de novo.",
-        "💡 Fechar e reabrir dependem da permissão do seu perfil."
+        "💡 Fechar e reabrir dependem da permissão do seu perfil.",
+        "⚠️ Conta que já tem lançamento em mês fechado não muda de **código**, de **conta mãe** nem de **grupo** no plano de contas (o nome pode). Para mudar, reabra o mês primeiro."
       ]
     },
     {
@@ -553,11 +577,15 @@ export const AJUDA_CONTENT: AjudaContent = {
         "sefaz fora do ar",
         "transmitir mdf-e",
         "damdfe contingência",
-        "viagem"
+        "viagem",
+        "consultar na SEFAZ",
+        "sem resposta",
+        "duplicidade"
       ],
       "passos": [
         "Acesse o menu **Fiscal › MDF-e (viagens)**.",
         "Monte a viagem normalmente e clique em **Emitir**. Na confirmação, clique em **SEFAZ fora do ar? Emitir em contingência**.",
+        "⚠️ Se o envio ficou **sem resposta da SEFAZ**, clique antes em **Consultar na SEFAZ**: o MDF-e pode ter sido autorizado. A contingência só fica liberada depois da consulta.",
         "✅ O MDF-e fica **Em contingência**. Imprima o **DAMDFE**: ele sai com a faixa **EMITIDO EM CONTINGÊNCIA** e o QR-Code, e a viagem pode sair.",
         "💡 CT-e emitidos em contingência também podem entrar no MDF-e em contingência.",
         "Quando a SEFAZ voltar, abra o MDF-e e clique em **Transmitir à SEFAZ**.",
@@ -667,7 +695,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "não encerrado",
         "encerrar MDF-e de outro sistema",
         "caminhoneiro autônomo",
-        "TAC"
+        "TAC",
+        "consultar na SEFAZ",
+        "sem resposta",
+        "duplicidade"
       ],
       "passos": [
         "Acesse o menu **Fiscal › MDF-e (viagens)**.",
@@ -684,6 +715,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 Caminhão de caminhoneiro autônomo? O pagamento do frete é sempre pedido. Informe o que a transportadora paga a ele e onde ele recebe.",
         "Clique em **Emitir**. Se faltar algo, o sistema mostra a lista antes de enviar.",
         "✅ Autorizado, imprima o **DAMDFE** para ir com o motorista.",
+        "⚠️ Ficou **sem resposta da SEFAZ** ou deu **duplicidade**? Clique em **Consultar na SEFAZ** antes de qualquer outra coisa: ele traz a autorização, se houver, ou libera emitir de novo.",
         "Quando a carga for entregue, clique em **Encerrar viagem** e escolha onde ela terminou.",
         "⚠️ A SEFAZ não aceita outro MDF-e na mesma UF enquanto houver um aberto. Encerre sempre que a viagem acabar.",
         "💡 Na lista de MDF-e, o botão **Ver abertos na SEFAZ** mostra todos os MDF-e ainda abertos no CNPJ da empresa, inclusive os emitidos em outro sistema. Clique em **Encerrar**, informe a **cidade** e a **UF** onde a viagem terminou e confirme.",
@@ -704,12 +736,16 @@ export const AJUDA_CONTENT: AjudaContent = {
         "transmitir CT-e",
         "DACTE contingência",
         "EPEC",
-        "FS-DA"
+        "FS-DA",
+        "consultar na SEFAZ",
+        "sem resposta",
+        "duplicidade"
       ],
       "passos": [
         "Acesse o menu **Fiscal › CT-e emitidos**.",
         "Preencha o CT-e normalmente e clique em **Emitir**.",
-        "Se a SEFAZ não responder, aparece o quadro **Emitir em contingência**. Você também pode abrir esse quadro pelo link **SEFAZ fora do ar? Emitir em contingência**, na confirmação da emissão.",
+        "⚠️ Se você clicou em **Emitir** e a SEFAZ ficou **sem responder**, o CT-e pode ter sido autorizado mesmo assim. Clique primeiro em **Consultar na SEFAZ**: se ele estiver autorizado, a tela já mostra o protocolo e o DACTE, e não precisa de contingência.",
+        "Se a consulta disser que a SEFAZ **não tem este CT-e** e ela continuar fora do ar, abra o quadro pelo link **SEFAZ fora do ar? Emitir em contingência**, na confirmação da emissão.",
         "Confira o **Motivo da contingência** (mínimo 15 letras) e clique em **Emitir em contingência**.",
         "✅ O CT-e fica **Em contingência**. Imprima o **DACTE**: ele sai com a marca **EMITIDO EM CONTINGÊNCIA** e o QR-Code, e a carga pode viajar.",
         "Quando a SEFAZ voltar, abra o CT-e e clique em **Transmitir à SEFAZ**. A lista de CT-e avisa enquanto houver algum pendente.",
@@ -786,7 +822,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "CC-e",
         "tomador",
         "RNTRC",
-        "modelo 57"
+        "modelo 57",
+        "consultar na SEFAZ",
+        "sem resposta",
+        "duplicidade"
       ],
       "passos": [
         "Acesse o menu **Fiscal › CT-e emitidos** e clique em **Novo CT-e**.",
@@ -799,6 +838,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Clique em **Emitir**. Se faltar alguma informação, o sistema mostra a lista do que completar antes de enviar.",
         "✅ Autorizado, aparecem o protocolo e os botões **DACTE** (o PDF que acompanha a carga) e **XML**.",
         "⚠️ Se a SEFAZ recusar, a mensagem aparece no topo. Corrija e clique em **Emitir** de novo; o número continua o mesmo.",
+        "⚠️ Se a SEFAZ ficar **sem responder** ou disser que já recebeu este CT-e (**duplicidade**), aparece o botão **Consultar na SEFAZ**. Clique nele antes de qualquer outra coisa: ele traz a autorização, se houver, ou libera emitir de novo.",
         "Para corrigir um dado que não muda valor nem participantes, use **Carta de correção**. Para desfazer, use **Cancelar** e escreva o motivo (mínimo de 15 letras).",
         "💡 Em produção, o CT-e autorizado gera a conta a receber de quem paga o frete, e o cancelamento cancela a conta junto. Em homologação (teste) não gera conta."
       ]
@@ -874,17 +914,17 @@ export const AJUDA_CONTENT: AjudaContent = {
         "teste"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Empresa**.",
         "Confira a **Classificação tributária**: para o Simples Nacional fora do Anexo IV é a **01**. Ajuste o **Início da validade** (mês e ano) e marque **Microempresa ou EPP** quando for o caso. Clique em **Salvar dados**.",
         "Clique em **Gerar S-1000**. O sistema monta o evento, assina com o certificado digital A1 da empresa e confere no esquema oficial do governo antes de deixar enviar.",
-        "Clique em **Enviar pendentes**. O eSocial recebe o lote e devolve um protocolo.",
+        "Clique em **Enviar** na barra do topo da tela. O eSocial recebe o lote e devolve um protocolo.",
         "Espere alguns segundos e clique em **Consultar resultado**. O botão avisa a partir de que horas a consulta está liberada.",
         "✅ Evento **Aceito** mostra o número do recibo. Evento **Rejeitado** mostra o motivo logo abaixo da linha: corrija o dado e clique em **Reenviar**.",
         "💡 O S-1000 só é enviado uma vez. Depois de aceito, o botão **Gerar S-1000** some e aparece **Empresa já cadastrada no eSocial**. Ele só volta depois de uma limpeza dos dados de teste.",
         "💡 Precisa mudar o **Início da validade** (ex.: a empresa está no eSocial desde antes)? Troque a data, clique em **Salvar dados** e depois em **Gerar S-1000 com o novo início**. Com ele aceito, clique em **Gerar tabelas**: o estabelecimento, a lotação e as rubricas recebem o novo início. Só depois envie admissões anteriores à data antiga.",
         "⚠️ Por enquanto o eSocial do sistema funciona só no ambiente de testes do governo (produção restrita). O que for enviado ali não vale para a empresa de verdade.",
         "💡 Precisa do certificado digital A1 da empresa cadastrado em **Configurações › Certificado digital**.",
-        "💡 Depois de **Enviar pendentes**, o botão fica parado até você clicar em **Consultar resultado** na hora mostrada pelo relógio. Assim um lote não atropela o outro."
+        "💡 Depois de **Enviar**, o botão fica parado até você clicar em **Consultar resultado** na hora mostrada pelo relógio. Assim um lote não atropela o outro."
       ]
     },
     {
@@ -903,9 +943,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "recomeçar"
       ],
       "passos": [
-        "Abra **Recursos Humanos › eSocial**.",
+        "Abra **RH › eSocial** e clique no cartão **Empresa**.",
         "Clique em **Limpar dados de teste** e confirme em **Sim, criar o evento de limpeza**.",
-        "Clique em **Enviar pendentes** e depois em **Consultar resultado**.",
+        "Clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "✅ O eSocial apaga todos os eventos de teste da empresa, inclusive o S-1000, e você pode começar de novo.",
         "⚠️ Isso só existe no ambiente de testes. Na produção nada é apagado por aqui."
       ]
@@ -933,11 +973,11 @@ export const AJUDA_CONTENT: AjudaContent = {
         "tabelas"
       ],
       "passos": [
-        "Abra **Recursos Humanos › eSocial**. O **S-1000** (informações do empregador) precisa estar **Aceito** antes das tabelas.",
-        "No bloco do empregador, informe o **CNAE preponderante** (7 dígitos, o da atividade principal no cartão CNPJ), o **FPAS** (515 para comércio e serviços em geral) e clique em **Salvar dados**. No Simples Nacional o **Código de terceiros** vai sempre 0000.",
+        "Abra **RH › eSocial** e clique no cartão **Tabelas e rubricas**. O **S-1000** (informações do empregador) precisa estar **Aceito** antes das tabelas.",
+        "No cartão **Empresa**, informe o **CNAE preponderante** (7 dígitos, o da atividade principal no cartão CNPJ), o **FPAS** (515 para comércio e serviços em geral) e clique em **Salvar dados**. No Simples Nacional o **Código de terceiros** vai sempre 0000.",
         "Clique em **Ver e ajustar rubricas** e confira com o contador a **Natureza** e as incidências de **INSS**, **IRRF** e **FGTS** de cada verba. Clique numa rubrica para mudar.",
         "Volte e clique em **Gerar tabelas**. O sistema gera o estabelecimento (S-1005), a lotação (S-1020) e uma rubrica por verba (S-1010), assina e confere no esquema oficial.",
-        "Clique em **Enviar pendentes** e depois em **Consultar resultado**.",
+        "Clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "💡 Se mudar uma rubrica ou o CNAE depois de aceitos, ela aparece como **Alterada — reenviar**: é só clicar em **Gerar tabelas** de novo que o sistema manda a alteração.",
         "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial (produção restrita)."
       ]
@@ -961,12 +1001,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "horário"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
-        "Antes, as tabelas do empregador precisam estar aceitas: o **estabelecimento (S-1005)** aparece como **Em dia** em **Recursos Humanos › eSocial**.",
-        "Nos dados do empregador, informe o **CNPJ do sindicato da categoria** e clique em **Salvar dados**.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Trabalhadores**.",
+        "Antes, as tabelas do empregador precisam estar aceitas: o **estabelecimento (S-1005)** aparece como **Em dia** no cartão **Tabelas e rubricas** do eSocial.",
+        "No cartão **Empresa** do eSocial, informe o **CNPJ do sindicato da categoria** e clique em **Salvar dados**.",
         "Na ficha do funcionário (**Recursos Humanos › Funcionários › Editar**), preencha o **Tipo de jornada** e os **Dias e horários** (ex.: Seg a sex 08:00-12:00 e 13:00-17:48). 💡 Logo abaixo do campo, **Usar um modelo** preenche o texto e o tipo de jornada com o horário calculado pelas horas semanais da ficha. Confira também **raça/cor**, **grau de instrução**, **CBO** e o endereço com **CEP**.",
-        "Volte ao **eSocial**: no bloco **Trabalhadores**, cada funcionário mostra em vermelho o que ainda falta na ficha.",
-        "Na linha do funcionário, clique em **Gerar admissão** (o envio é sempre um por um, para você escolher quem vai). Depois clique em **Enviar pendentes** e, na hora indicada, em **Consultar resultado**.",
+        "Volte ao cartão **Trabalhadores** do eSocial: cada funcionário mostra em vermelho o que ainda falta na ficha.",
+        "Na linha do funcionário, clique em **Gerar admissão** (o envio é sempre um por um, para você escolher quem vai). Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "⚠️ Nos testes (produção restrita), use só funcionários fictícios: não mande dados de pessoas reais.",
         "💡 Quem foi admitido antes do início do eSocial da empresa vai como **cadastramento inicial**; quem entrou depois vai como **admissão**. O sistema decide sozinho pela data.",
         "⚠️ Pela regra nova do fim da escala 6x1 (NT 08/2026), quem for admitido a partir de **16/12/2026** só pode ter jornada 12x36, turno de revezamento, demais tipos ou os tipos novos com dois descansos semanais.",
@@ -1055,14 +1095,15 @@ export const AJUDA_CONTENT: AjudaContent = {
         "motivo"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Trabalhadores**.",
         "A admissão do funcionário (S-2200) precisa estar **aceita** no eSocial.",
-        "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Desligamento (S-2299)** na linha do funcionário.",
+        "No cartão **Trabalhadores** do eSocial, clique em **Desligamento (S-2299)** na linha do funcionário.",
         "Informe o **Último dia de trabalho**, o **Tipo de desligamento** e o **Aviso prévio**, e clique em **Calcular e ver as verbas**.",
         "Confira a tabela: cada verba aparece com o código da rubrica do eSocial e o valor, igual ao cálculo da tela de Rescisão.",
-        "Se não houver nada impedindo, clique em **Gerar S-2299**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Se não houver nada impedindo, clique em **Gerar S-2299**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "💡 O motivo vai pela tabela oficial do eSocial: sem justa causa 02, justa causa 01, pedido de demissão 07, acordo 33, fim da experiência 06.",
-        "✅ Quando o eSocial aceita o desligamento, a ficha do funcionário passa sozinha para **Desligado**, com a data da saída e o motivo. Se a ficha já estava desligada, nada muda nela.",
+        "✅ Quando o eSocial aceita o desligamento, a ficha do funcionário passa sozinha para **Desligado**, com a data da saída e o motivo. Se a ficha já estava desligada com outra data, a data passa a ser a do eSocial.",
+        "⚠️ Depois que o desligamento foi enviado ao eSocial, a ficha não volta para **Ativo** nem muda a data do desligamento. Se o desligamento estava errado, use **Excluir no eSocial** em **Envios e retornos**; com a exclusão aceita, ajuste a ficha e gere o desligamento de novo.",
         "⚠️ O eSocial só aceita desligamento com data até 10 dias depois de hoje.",
         "⚠️ Os valores são prévia: confira com o contador antes de enviar. Por enquanto tudo vai para o ambiente de testes do eSocial."
       ]
@@ -1095,7 +1136,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 As horas extras e comissões do ano entram pela média de janeiro a novembro.",
         "💡 Meses em que o funcionário ficou afastado pelo INSS (doença ou acidente) não entram: o 13º desse período é pago pelo INSS.",
         "⚠️ Quem foi desligado no ano não aparece aqui: o 13º proporcional vai na rescisão.",
-        "⚠️ É um cálculo para conferência. A folha oficial continua com o contador."
+        "⚠️ É um cálculo para conferência. A folha oficial continua com o contador.",
+        "💡 Quem foi desligado aparece no 13º dos anos anteriores ao desligamento (para reimprimir recibos, por exemplo). No ano em que saiu, o 13º proporcional vai na rescisão."
       ]
     },
     {
@@ -1121,10 +1163,10 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **RH › 13º salário**.",
         "Primeiro confira o 13º em **Recursos Humanos › 13º salário** e registre a data em que a 2ª parcela foi paga.",
-        "Em **Recursos Humanos › eSocial**, clique em **Abrir o 13º**. Para cada funcionário aparece a folha do 13º com as rubricas: o 13º, o desconto da 1ª parcela, o INSS e o IR.",
-        "Clique em **Gerar S-1200 do 13º** em cada funcionário. Depois, na tela do eSocial, **Enviar pendentes** e **Consultar resultado**.",
+        "Em **RH › eSocial**, clique no cartão **13º salário**. Para cada funcionário aparece a folha do 13º com as rubricas: o 13º, o desconto da 1ª parcela, o INSS e o IR.",
+        "Clique em **Gerar S-1200 do 13º** em cada funcionário. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "Com a folha do 13º aceita, abra **Pagamentos** do mês em que a 2ª parcela foi paga (normalmente dezembro), confira a data do **13º salário** e gere o S-1210.",
-        "Por fim, volte em **Abrir o 13º** e clique em **Fechar o 13º**. O pagamento do 13º fecha junto com o mês de dezembro, no **Fechamento do mês**.",
+        "Por fim, volte ao cartão **13º salário** e clique em **Fechar o 13º**. O pagamento do 13º fecha junto com o mês de dezembro, no **Fechamento do mês**.",
         "💡 O prazo da folha do 13º é 20 de dezembro; quando cai no fim de semana, envie antes.",
         "⚠️ A 1ª parcela paga junto com as férias já vai na folha mensal das férias. A paga fora das férias ainda precisa ser conferida com o contador.",
         "💡 13º já aceito com erro? Corrija no RH › 13º salário e clique em **Corrigir S-1200 do 13º** (se o 13º estiver fechado, reabra antes)."
@@ -1154,9 +1196,9 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **RH › Funcionários** e abra o funcionário.",
         "Primeiro altere a ficha do funcionário em **Recursos Humanos › Funcionários** (cargo, salário, tipo de jornada, horários...). O eSocial recebe o contrato inteiro como está na ficha.",
-        "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Alteração (S-2206)** na linha do funcionário.",
+        "No cartão **Trabalhadores** do eSocial, clique em **Alteração (S-2206)** na linha do funcionário.",
         "Confira a **Data da alteração** e clique em **Conferir**. A tela mostra **o que mudou** desde o último envio aceito e o contrato completo que vai ao eSocial.",
-        "Se não houver nada impedindo, clique em **Gerar S-2206**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Se não houver nada impedindo, clique em **Gerar S-2206**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "💡 **Efeito no salário desde** só se usa em reajuste de convenção, acordo ou lei com valor retroativo. Nos demais casos, deixe em branco.",
         "💡 Prorrogação da experiência: informe na ficha os dias do 2º período e use como data da alteração o dia seguinte ao fim do 1º período.",
         "⚠️ O eSocial não aceita duas alterações do mesmo funcionário com a mesma data, nem data mais de 180 dias à frente."
@@ -1190,9 +1232,9 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **RH › Funcionários** e abra o funcionário.",
         "Primeiro altere a ficha do funcionário em **Recursos Humanos › Funcionários** (endereço, estado civil, escolaridade, dependentes, deficiência, telefone ou e-mail). O eSocial recebe os dados pessoais inteiros como estão na ficha.",
-        "Em **Recursos Humanos › eSocial**, no bloco **Trabalhadores**, clique em **Dados pessoais (S-2205)** na linha do funcionário.",
+        "No cartão **Trabalhadores** do eSocial, clique em **Dados pessoais (S-2205)** na linha do funcionário.",
         "Informe a **Data da alteração** (o dia em que o dado mudou de verdade, como o dia da mudança ou do casamento) e clique em **Conferir**. A tela mostra **o que mudou** desde o último envio aceito.",
-        "Se não houver nada impedindo, clique em **Gerar S-2205**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Se não houver nada impedindo, clique em **Gerar S-2205**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "💡 A lista de dependentes vai inteira: quem sair da ficha sai também do eSocial.",
         "⚠️ CPF e data de nascimento não mudam por aqui. Se a data de nascimento estiver errada, a tela avisa: é preciso corrigir a admissão.",
         "⚠️ O eSocial não aceita duas alterações de dados pessoais do mesmo funcionário com a mesma data, nem data mais de 180 dias à frente."
@@ -1216,12 +1258,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "EC 141"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Trabalhadores**.",
         "Desde 16/12/2026 a jornada passa a ter duas folgas por semana e no máximo 42 horas. Quem estava no eSocial com jornada de uma folga precisa de uma alteração de contrato (S-2206) até **15/01/2027**.",
-        "Em **Recursos Humanos › eSocial**, os funcionários nessa situação aparecem com um aviso em amarelo no bloco **Trabalhadores**.",
+        "No cartão **Trabalhadores** do eSocial, os funcionários nessa situação aparecem com um aviso em amarelo.",
         "Abra a ficha do funcionário e troque o **Tipo de jornada** por um dos tipos de duas folgas (ou 12x36, turno de revezamento ou demais tipos). Ajuste as **horas semanais** e a **descrição dos horários**.",
         "💡 Na descrição dos horários, durante a transição o eSocial aceita o texto: Horário de trabalho durante período de transição - EC 141/2026.",
-        "Volte ao eSocial e clique em **Alteração (S-2206)**. A data já vem como **16/12/2026**. Clique em **Gerar S-2206** e envie.",
+        "No cartão **Trabalhadores**, clique em **Alteração (S-2206)**. A data já vem como **16/12/2026**. Clique em **Gerar S-2206** e envie.",
         "✅ Quem já estava com 12x36, turno de revezamento ou demais tipos de jornada e até 42 horas não precisa mandar nada."
       ]
     },
@@ -1246,8 +1288,8 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **RH › Afastamentos**.",
         "Lance o afastamento no RH, na ficha do funcionário › **Afastamentos**, com o tipo, o início e o fim.",
-        "Em **Recursos Humanos › eSocial**, o bloco **Afastamentos** mostra os afastamentos de quem já tem a admissão aceita.",
-        "Clique em **Gerar afastamento** (ou **Gerar início do afastamento**, se ainda não se sabe o fim). Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Em **RH › eSocial**, o cartão **Afastamentos** mostra os afastamentos de quem já tem a admissão aceita.",
+        "Clique em **Gerar afastamento** (ou **Gerar início do afastamento**, se ainda não se sabe o fim). Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "Quando o funcionário voltar, registre a volta no RH e clique em **Gerar fim do afastamento**.",
         "💡 Doença de até 15 dias não precisa ir ao eSocial, a não ser que a mesma doença se repita em 60 dias e passe de 15 dias somando tudo. Preencha o **CID** para o sistema perceber a repetição.",
         "💡 Acidente de trabalho vai sempre, mesmo de um dia. Casamento, falecimento na família e doação de sangue não vão ao eSocial.",
@@ -1279,12 +1321,12 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **RH › Funcionários** e abra o funcionário.",
         "Lance o ASO na ficha do funcionário, aba **Exames (ASO)**. A admissão do funcionário (S-2200) precisa estar **aceita** no eSocial.",
-        "Em **RH › eSocial**, no bloco **Exames ocupacionais (S-2220)**, cada ASO aparece com o tipo, a data, o resultado e o **prazo**.",
-        "Clique em **Gerar S-2220**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Em **RH › eSocial**, no cartão **Exames (ASO)**, cada ASO aparece com o tipo, a data, o resultado e o **prazo**.",
+        "Clique em **Gerar S-2220**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "⚠️ Prazo: até o dia **15 do mês seguinte** ao ASO. Quando o prazo passa, ele aparece em vermelho.",
         "💡 ASO já aceito com erro nos exames, no resultado ou no médico? Corrija na ficha com **Alterar**. No eSocial ele aparece como **Alterado no RH — corrigir**: clique em **Corrigir S-2220** e envie.",
         "⚠️ ASO com data anterior ao início da empresa no eSocial não é enviado: o eSocial não recebe.",
-        "💡 Se a empresa tem PCMSO, informe uma vez o **Médico coordenador do PCMSO** (nome, CRM, UF e, se quiser, CPF) na configuração do eSocial: ele vai junto em todos os exames enviados depois. É opcional.",
+        "💡 Se a empresa tem PCMSO, informe uma vez o **Médico coordenador do PCMSO** (nome, CRM, UF e, se quiser, CPF) no cartão **Empresa** do eSocial: ele vai junto em todos os exames enviados depois. É opcional.",
         "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial."
       ]
     },
@@ -1311,8 +1353,8 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **RH › Funcionários**.",
         "Cadastre o sócio na ficha com o **Tipo de vínculo** **Sócio (pró-labore)**, com os dados pessoais completos, o cargo e o CBO.",
-        "Em **RH › eSocial**, clique em **Gerar tabelas** e envie: a rubrica **1300 (pró-labore)** precisa estar aceita antes da primeira folha.",
-        "No bloco **Sócios com pró-labore (S-2300)**, clique em **Gerar S-2300**. Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Em **RH › eSocial**, no cartão **Tabelas e rubricas**, clique em **Gerar tabelas** e envie: a rubrica **1300 (pró-labore)** precisa estar aceita antes da primeira folha.",
+        "No cartão **Sócios** do eSocial, clique em **Gerar S-2300**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "⚠️ Se aparecer **Falta na ficha**, complete o que está listado na ficha do sócio e volte.",
         "✅ Com o S-2300 aceito, o sócio aparece na **folha do mês**: clique em **Ver e gerar** como num empregado. Vão o pró-labore, o INSS de 11% e o IRRF, na categoria 723.",
         "Depois informe o pagamento em **Pagamentos** (S-1210) e feche o mês normalmente.",
@@ -1338,10 +1380,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "folha enviada por engano"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
-        "Em **RH › eSocial**, na lista de eventos, clique em **Detalhes** no evento **aceito** que quer excluir.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Envios e retornos**.",
+        "Na lista de eventos, clique em **Detalhes** no evento **aceito** que quer excluir.",
         "Clique em **Excluir no eSocial (S-3000)** e confirme em **Sim, gerar S-3000**.",
-        "Depois, **Enviar pendentes** e **Consultar resultado**.",
+        "Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "✅ Com a exclusão aceita, o evento deixa de valer: o item volta a aparecer como não enviado e pode ser gerado de novo, se precisar.",
         "⚠️ Folha (S-1200) com pagamento (S-1210) aceito: exclua ou corrija antes o pagamento. Mês fechado: reabra antes.",
         "⚠️ Evento corrigido depois (retificação): exclua a versão mais nova.",
@@ -1371,13 +1413,13 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **RH › Movimento do mês**.",
         "Lance o movimento do mês (faltas, horas extras, benefícios) em **RH › Movimento do mês**. A folha do eSocial usa o mesmo cálculo do holerite.",
-        "Em **RH › eSocial**, clique em **Abrir a folha do mês**. Escolha o mês com as setas.",
+        "Em **RH › eSocial**, clique no cartão **Folha do mês**. Escolha o mês com as setas.",
         "Na linha do funcionário, clique em **Ver e gerar**: aparecem as verbas com o código da rubrica, os totais, o líquido e as bases do INSS, FGTS e IRRF.",
-        "Se não houver nada em vermelho, clique em **Gerar S-1200**. Depois volte à tela do eSocial e clique em **Enviar pendentes** e **Consultar resultado**.",
-        "💡 Rubrica que aparece como \"ainda não aceita\" precisa ir antes ao eSocial: na tela do eSocial, clique em **Gerar tabelas** e envie.",
+        "Se não houver nada em vermelho, clique em **Gerar S-1200**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
+        "💡 Rubrica que aparece como \"ainda não aceita\" precisa ir antes ao eSocial: no cartão **Tabelas e rubricas** do eSocial, clique em **Gerar tabelas** e envie.",
         "⚠️ Funcionário desligado no mês não tem folha: as verbas vão no desligamento (S-2299).",
         "💡 Férias entram sozinhas: no mês em que as férias são pagas (2 dias antes do início) aparece um quadro **Pagamento das férias** com o adiantamento, o abono, o 13º adiantado, o INSS e o IRRF do recibo. No mês do gozo, a folha mostra as **Férias** e o **1/3** dos dias do mês e o **Desconto do adiantamento de férias** no mesmo valor.",
-        "💡 Antes da primeira folha com férias, clique em **Gerar tabelas** na tela do eSocial e envie: as rubricas de férias precisam estar aceitas.",
+        "💡 Antes da primeira folha com férias, clique em **Gerar tabelas** no cartão **Tabelas e rubricas** do eSocial e envie: as rubricas de férias precisam estar aceitas.",
         "💡 A **1ª parcela do 13º** registrada em **RH › 13º** (paga fora das férias) entra sozinha na folha do mês em que foi paga, num quadro próprio com a data do pagamento. Depois informe esse pagamento em **Pagamentos**.",
         "⚠️ Por enquanto tudo vai para o ambiente de testes do eSocial.",
         "💡 Folha já aceita com erro? Corrija o movimento ou a ficha, abra a folha do funcionário em **Ver e corrigir** e clique em **Corrigir S-1200**. O eSocial troca a folha inteira pela nova (se o mês estiver fechado, reabra antes; se o líquido mudou, corrija também o pagamento)."
@@ -1411,12 +1453,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pagamento esquecido"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Pagamentos**.",
         "A folha do mês (S-1200) ou o desligamento (S-2299) do funcionário precisa estar **aceito** no eSocial.",
-        "Em **RH › eSocial**, clique em **Abrir os pagamentos**. Escolha com as setas o **mês em que o dinheiro foi pago**, que nem sempre é o mês da folha.",
+        "Em **RH › eSocial**, clique no cartão **Pagamentos**. Escolha com as setas o **mês em que o dinheiro foi pago**, que nem sempre é o mês da folha.",
         "💡 Exemplo: a folha de dezembro paga em 6 de janeiro é informada em **janeiro**. A folha paga dentro do próprio mês é informada no mesmo mês.",
         "Cada funcionário aparece com o que falta informar (**Folha** ou **Rescisão**), o **Líquido** e a **Data do pagamento** já sugerida. Confira e ajuste a data se precisar.",
-        "Clique em **Gerar S-1210**. Depois volte à tela do eSocial e clique em **Enviar pendentes** e **Consultar resultado**.",
+        "Clique em **Gerar S-1210**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "⚠️ A data tem de ser dentro do mês escolhido, e o eSocial não aceita pagamento de mês futuro. Pode ser uma data mais adiante, desde que ainda seja no mês atual.",
         "⚠️ É um envio por funcionário por mês. Se esquecer um pagamento depois de gerar, use **Corrigir S-1210** (abaixo).",
         "💡 Desconto de plano de saúde ou de pensão alimentícia vai junto, mas o eSocial pede dados do benefício: no cadastro do funcionário, em **Benefícios**, preencha o **CNPJ da operadora** do plano (e o **Registro ANS**, se tiver) e o **CPF de quem recebe a pensão**.",
@@ -1445,12 +1487,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "competência"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Fechamento do mês**.",
         "Primeiro envie e deixe **aceitos** a folha (S-1200), os pagamentos (S-1210) e as rescisões do mês.",
-        "Em **RH › eSocial**, clique em **Abrir o fechamento** e escolha o mês com as setas.",
+        "Em **RH › eSocial**, clique no cartão **Fechamento do mês** e escolha o mês com as setas.",
         "Confira a lista **Eventos do mês**: tudo precisa estar como **aceito**. Se algo estiver na fila ou aguardando, envie e consulte antes.",
         "Leia os avisos em amarelo. Funcionário ativo sem folha no mês não impede o fechamento, mas para incluir a folha depois será preciso reabrir.",
-        "Clique em **Fechar** e confirme em **Sim, gerar o S-1299**. Depois volte à tela do eSocial e clique em **Enviar pendentes** e **Consultar resultado**.",
+        "Clique em **Fechar** e confirme em **Sim, gerar o S-1299**. Depois clique em **Enviar** na barra do topo da tela e, na hora marcada, em **Consultar resultado**.",
         "✅ Com o fechamento aceito, o mês aparece como **Fechado**. Na produção, é ele que leva o INSS e o IRRF para a DCTFWeb e libera a guia do FGTS Digital.",
         "⚠️ Com o mês fechado, folha, pagamento e desligamento daquele mês ficam travados. Para corrigir, clique em **Reabrir**, faça as correções e feche de novo.",
         "💡 Mês sem funcionário e sem pagamento também pode ser fechado (sem movimento). O eSocial só pede esse fechamento na primeira competência do ano em que isso acontece.",
@@ -1656,21 +1698,28 @@ export const AJUDA_CONTENT: AjudaContent = {
       "titulo": "Como o vale do funcionário vira conta a pagar no Financeiro?",
       "tags": [
         "adiantamento",
-        "vale",
+        "confirmar",
         "conta a pagar",
-        "financeiro",
-        "pagar funcionário",
         "dia 20",
-        "confirmar"
+        "financeiro",
+        "mês passado",
+        "pagar funcionário",
+        "produção restrita",
+        "teste",
+        "trocar funcionário do vale",
+        "vale",
+        "vale no funcionário errado"
       ],
       "passos": [
         "Acesse o menu **RH › Movimento do mês**.",
-        "Quem tem **Recebe adiantamento todo mês** marcado na ficha já aparece com o vale lançado ao abrir o **Movimento do mês**, com o valor e o dia da ficha.",
+        "Quem tem **Recebe adiantamento todo mês** marcado na ficha já aparece com o vale lançado ao abrir o **Movimento do mês** atual, com o valor e o dia da ficha.",
         "Confira os valores. Para mudar, clique no funcionário e no lápis do vale.",
         "Clique em **Confirmar e lançar no Financeiro**, na faixa azul. Cada vale vira uma conta a pagar no nome do funcionário, vencendo no dia do vale.",
         "✅ Se você mudar o valor ou a data do vale depois, a conta a pagar acompanha. Se excluir o vale, a conta é cancelada.",
         "⚠️ Depois que o vale é pago no Financeiro, ele não muda mais pelo RH. Para desfazer, estorne o pagamento no Financeiro.",
-        "💡 Contratou alguém no meio do mês? Clique em **Trazer vales da ficha** para criar o vale de quem ainda não tem."
+        "💡 Contratou alguém no meio do mês, ou está lançando um mês que já passou? Clique em **Trazer da ficha (vales e benefícios)**: fora do mês atual, os vales não entram sozinhos.",
+        "⚠️ Enquanto o eSocial da empresa estiver em **produção restrita** (fase de testes), o vale fica só no RH e não vira conta a pagar. Quando o eSocial passar para produção, a confirmação volta a aparecer.",
+        "⚠️ Depois que o vale está no Financeiro, ele não pode ser passado para outro funcionário. Se lançou no funcionário errado, exclua o vale (a conta em aberto é cancelada) e lance de novo."
       ]
     },
     {
@@ -1781,16 +1830,19 @@ export const AJUDA_CONTENT: AjudaContent = {
       "categoria": "rh",
       "titulo": "Como marco as férias de um funcionário?",
       "tags": [
-        "férias",
-        "ferias",
-        "período aquisitivo",
-        "vender férias",
-        "abono",
         "1/3",
-        "dividir férias",
-        "férias em dobro",
+        "13º",
+        "abono",
+        "afastamento INSS",
+        "auxílio-doença",
         "aviso de férias",
-        "13º"
+        "dividir férias",
+        "ferias",
+        "férias",
+        "férias em dobro",
+        "perdeu férias",
+        "período aquisitivo",
+        "vender férias"
       ],
       "passos": [
         "Abra o funcionário em **RH › Funcionários**, clique em **Editar** e vá na aba **Férias**.",
@@ -1800,7 +1852,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 Dá para dividir em até 3 partes: uma com pelo menos 14 dias e as outras com pelo menos 5.",
         "⚠️ A lei não deixa as férias começarem nos 2 dias antes de feriado ou da folga semanal, e o funcionário precisa ser avisado com 30 dias. O sistema avisa ao salvar.",
         "✅ O pagamento (até 2 dias antes) e o aviso (30 dias antes) aparecem em **Prazos do DP** no Início, e as férias do mês vão no PDF para o contador.",
-        "⚠️ Período vencido sem férias aparece em vermelho como **Prazo perdido (em dobro)**: marque o quanto antes e avise o contador."
+        "⚠️ Período vencido sem férias aparece em vermelho como **Prazo perdido (em dobro)**: marque o quanto antes e avise o contador.",
+        "⚠️ Quem ficou mais de 6 meses afastado pelo INSS dentro de um período perde as férias daquele período, e o próximo período começa na volta ao trabalho. A aba **Férias** já mostra os períodos assim, e o sistema não deixa marcar férias no período perdido."
       ]
     },
     {
@@ -1835,7 +1888,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "✅ Todo mês os benefícios entram sozinhos no **Movimento do mês**, com o custo da empresa e o desconto do funcionário, e vão no PDF para o contador.",
         "💡 Pela lei, o desconto do vale-transporte é de até 6% do salário e nunca passa do valor do próprio vale: o sistema limita sozinho.",
         "💡 Mudou algo só neste mês (ex.: faltou 3 dias)? Ajuste o valor no lançamento do benefício no Movimento do mês.",
-        "⚠️ Benefício incluído depois de o mês ser aberto: clique em **Trazer da ficha (vales e benefícios)** no Movimento do mês."
+        "⚠️ Benefício incluído depois de o mês ser aberto, ou mês que já passou: clique em **Trazer da ficha (vales e benefícios)** no Movimento do mês. Só o mês atual recebe os benefícios sozinho."
       ]
     },
     {
@@ -1965,7 +2018,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "✅ O ASO mais recente marca o documento do exame como entregue na aba **Documentos**, com a validade do próximo periódico. Quando estiver para vencer, o aviso aparece na lista de funcionários e no painel.",
         "⚠️ O admissional é um só e tem de ser o primeiro exame. Nenhum ASO pode ter data futura.",
         "⚠️ Resultado **inapto** quer dizer que a pessoa não pode trabalhar nessa função: fale com o médico do trabalho e com o contador antes de seguir.",
-        "💡 Os exames lançados aqui vão ao eSocial (S-2220) pela tela **RH › eSocial**, no bloco **Exames ocupacionais**.",
+        "💡 Os exames lançados aqui vão ao eSocial (S-2220) pela tela **RH › eSocial**, no cartão **Exames (ASO)**.",
         "⚠️ Depois que o ASO vai ao eSocial, o tipo e a data não mudam mais, e ele não pode ser excluído por aqui. Exames, resultado e médico podem ser corrigidos com **Alterar**: a correção vai ao eSocial."
       ]
     },
@@ -2007,22 +2060,30 @@ export const AJUDA_CONTENT: AjudaContent = {
       "categoria": "rh",
       "titulo": "O funcionário saiu da empresa. O que faço no cadastro?",
       "tags": [
-        "desligar",
+        "apagar funcionário",
+        "corrigir matrícula",
         "demissão",
         "demitir",
-        "saiu",
-        "rescisão",
         "desligado",
-        "excluir funcionário"
+        "desligar",
+        "excluir funcionário",
+        "mudar CPF",
+        "readmissão",
+        "recontratar",
+        "rescisão",
+        "saiu",
+        "voltou para a empresa"
       ],
       "passos": [
         "Acesse o menu **RH › Funcionários**.",
         "Abra o funcionário e vá na aba **Situação**.",
         "Escolha **Desligado**, informe a **Data do desligamento** e o **Motivo**, e clique em **Salvar**.",
-        "💡 Prefira desligar em vez de excluir: o histórico e os documentos continuam guardados. Se a pessoa voltar, cadastre de novo com o mesmo CPF.",
         "✅ Se o funcionário tinha usuário no sistema, o acesso dele é desativado na data do desligamento: na hora, se a data for hoje ou já passou; ou automaticamente no dia, se for futura (ex.: aviso prévio).",
-        "💡 Se a pessoa voltar, reative o usuário em **Configurações › Usuários**: o sistema não reativa sozinho.",
-        "⚠️ **Excluir** apaga o cadastro e os arquivos anexados. Use só para cadastro feito por engano."
+        "💡 Desligue em vez de excluir: o histórico e os documentos continuam guardados.",
+        "💡 Se a pessoa voltar para a empresa, faça um cadastro novo com o mesmo CPF. No campo **Usuário do sistema** do cadastro novo, escolha o login dela: ele sai do cadastro antigo e passa para o novo. Depois reative o usuário em **Configurações › Usuários** (o sistema não reativa sozinho).",
+        "⚠️ **Excluir** é só para cadastro feito por engano. Se o funcionário já tem exame, férias, afastamento, benefício, 13º, movimento do mês ou evento no eSocial, o sistema não deixa excluir e pede para marcar **Desligado**.",
+        "⚠️ Depois que a admissão foi enviada ao eSocial, **CPF**, **matrícula** e **data de admissão** não podem ser mudados na ficha. Para corrigir, fale com o suporte pela Central de Ajuda.",
+        "⚠️ Depois que o desligamento foi enviado ao eSocial, a ficha não volta para **Ativo** nem muda a **Data do desligamento**. A correção começa pela exclusão do desligamento no eSocial (**RH › eSocial › Envios e retornos**)."
       ]
     },
     {
@@ -2151,7 +2212,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "conta a pagar",
         "financeiro",
         "fornecedor",
-        "benefícios"
+        "benefícios",
+        "teste",
+        "produção restrita"
       ],
       "passos": [
         "Abra **RH › Benefícios** e escolha o mês com as setas.",
@@ -2161,7 +2224,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 O valor vem calculado pelos dias úteis do mês. Ajuste se a operadora cobrar taxa ou se ficou saldo da recarga anterior.",
         "⚠️ A operadora precisa estar cadastrada em **Pessoas** com a marcação **Fornecedor**.",
         "⚠️ A mesma compra não é lançada duas vezes. Se precisar corrigir, cancele a conta a pagar no **Financeiro** e lance de novo aqui.",
-        "💡 O botão só aparece quando o módulo **Financeiro** está liberado para a empresa."
+        "💡 O botão só aparece quando o módulo **Financeiro** está liberado para a empresa.",
+        "⚠️ Enquanto o eSocial da empresa estiver em **produção restrita** (fase de testes), a compra fica só no RH e o botão **Lançar no Financeiro** não aparece. Quando o eSocial passar para produção, ele volta."
       ]
     },
     {
@@ -2204,22 +2268,25 @@ export const AJUDA_CONTENT: AjudaContent = {
       "categoria": "rh",
       "titulo": "Como registro atestado longo, acidente de trabalho ou licença do funcionário?",
       "tags": [
+        "CAT",
+        "INSS",
+        "S-2230",
+        "acidente de trabalho",
+        "afastado",
         "afastamento",
+        "afastamento enviado",
         "atestado",
         "auxílio-doença",
-        "INSS",
-        "acidente de trabalho",
-        "CAT",
+        "casamento",
+        "corrigir afastamento",
+        "eSocial",
+        "excluir afastamento",
+        "falecimento",
+        "gala",
         "licença-maternidade",
         "licença-paternidade",
-        "casamento",
-        "falecimento",
         "nojo",
-        "gala",
-        "perícia",
-        "afastado",
-        "eSocial",
-        "S-2230"
+        "perícia"
       ],
       "passos": [
         "Abra o funcionário em **RH › Funcionários**, clique em **Editar** e vá na aba **Afastamentos**.",
@@ -2230,7 +2297,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 Na doença e no acidente de trabalho, a empresa paga os 15 primeiros dias e o INSS paga a partir do 16º. A tela mostra a conta.",
         "⚠️ Acidente de trabalho: a CAT tem que ser comunicada até o dia útil seguinte ao acidente. Depois da volta, o funcionário tem 12 meses de estabilidade.",
         "⚠️ Mais de 6 meses recebendo do INSS no mesmo período de férias faz o funcionário perder as férias daquele período (CLT art. 133). A aba **Férias** mostra isso, e o novo período começa na volta ao trabalho.",
-        "💡 Atestado de 1 ou 2 dias continua sendo lançado no **Movimento do mês**, como **Atestado**."
+        "💡 Atestado de 1 ou 2 dias continua sendo lançado no **Movimento do mês**, como **Atestado**.",
+        "⚠️ Depois que o início do afastamento foi enviado ao eSocial, ele não pode ser excluído, e o **tipo** e o **primeiro dia** não mudam. O fim, a volta, o CID e a observação podem ser corrigidos. Se foi lançado por engano, fale com o suporte pela Central de Ajuda."
       ]
     },
     {
@@ -2546,7 +2614,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "⚠️ Não dá para baixar o valor da venda para menos do que já foi recebido.",
         "⚠️ Parcela com **boleto emitido** não muda de valor: cancele o boleto em **Contas a Receber** antes de editar a venda.",
         "Ao **excluir** uma venda, a conta a receber dela é apagada junto. Se o cliente usou crédito na venda, o crédito volta para ele.",
-        "⚠️ Venda com parcela já recebida ou com boleto ativo não pode ser excluída."
+        "⚠️ Venda com parcela já recebida ou com boleto ativo não pode ser excluída nem voltar para orçamento.",
+        "✅ O **estoque** acompanha: ao editar, só a diferença de quantidade entra ou sai; ao excluir, volta o que a venda tinha baixado e o orçamento ou a OS de origem fica em aberto de novo.",
+        "⚠️ Venda com **NF-e emitida** não pode ser excluída: cancele a NF-e primeiro."
       ]
     },
     {
@@ -2771,7 +2841,7 @@ export const AJUDA_CONTENT: AjudaContent = {
       ],
       "passos": [
         "Acesse o menu **Fiscal**.",
-        "No menu, clique em **Fiscal**. Abre uma tela com um cartão para cada assunto: **Apuração do Simples**, **Revisão dos últimos 5 anos**, **Notas fiscais de produto**, **Notas fiscais de serviço**, **Fretes recebidos (CT-e)**, **Regras de NCM**, **Regras de CFOP** e **Contador** (aparecem só os que a sua empresa usa).",
+        "No menu, clique em **Fiscal**. Abre uma tela com um cartão para cada assunto: **Apuração do Simples**, **Revisão dos últimos 5 anos**, **Notas fiscais de produto**, **Notas fiscais de serviço**, **Fretes recebidos (CT-e)**, **Regras de NCM**, **Classificação da reforma**, **Conferência da reforma**, **Regras de CFOP** e **Contador** (aparecem só os que a sua empresa usa).",
         "💡 O cartão **Apuração do Simples** já mostra o valor do DAS do mês passado e o vencimento. **Fretes recebidos** fica em destaque quando tem frete para confirmar.",
         "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos.",
         "💡 As notas de produto também ficam em **Vendas**. As abas mostradas são as do caminho por onde você entrou."
@@ -2857,7 +2927,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Preencha o **nome** e o **e-mail** do seu contador ou escritório de contabilidade.",
         "Escolha o **dia do mês** em que o envio deve acontecer (por exemplo, dia 5).",
         "Ative a chave **Envio mensal ativo** e clique em **Salvar Configuração**.",
-        "✅ A partir daí, todo dia configurado o sistema busca sozinho todas as NF-e e NFS-e autorizadas no mês anterior, monta um arquivo .zip com o PDF (DANFE/DANFSe) de cada uma, e envia por e-mail para o contador.",
+        "✅ A partir daí, todo dia configurado o sistema busca sozinho as NF-e e NFS-e do mês anterior, monta um arquivo .zip com o **XML** e o **PDF** (DANFE/DANFSe) de cada uma e envia por e-mail para o contador. As notas canceladas vão numa pasta **Canceladas**.",
+        "💡 Notas emitidas em ambiente de teste (homologação, sem valor fiscal) não vão no pacote.",
         "💡 Use o botão **Enviar agora (teste)** para disparar o envio na hora, sem esperar o dia configurado — útil para conferir se o e-mail está chegando certinho antes de deixar no automático.",
         "⚠️ Se nenhuma nota fiscal foi emitida no mês, o e-mail ainda é enviado, avisando que não houve notas no período."
       ]
@@ -3226,10 +3297,12 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **Estoque › Inventário / Ajuste** (ou **Cadastros › Produtos**, para um produto só).",
         "Para ajuste pontual de um produto: acesse **Produtos**, encontre o produto, clique em **Editar** e altere o campo **Quantidade Disponível**, depois salve.",
+        "💡 Se você não mexer na **Quantidade Disponível**, salvar o cadastro não altera o estoque, mesmo que alguém tenha vendido o produto nesse meio tempo.",
         "Para ajuste em lote de vários produtos: acesse **Estoque → Inventário / Ajuste** no menu.",
         "Na tela de inventário, localize os produtos e informe a quantidade real contada.",
         "Confirme o ajuste. O sistema registra a diferença como entrada ou saída de estoque.",
-        "⚠️ O estoque é descontado automaticamente ao confirmar uma venda e reposto automaticamente ao registrar uma compra ou devolução."
+        "⚠️ O estoque é descontado automaticamente ao confirmar uma venda e reposto automaticamente ao registrar uma compra ou devolução.",
+        "⚠️ O ajuste em **Inventário / Ajuste** depende da sua permissão de **Movimentação de estoque**. Se aparecer aviso de acesso negado, fale com o administrador."
       ]
     },
     {
@@ -3374,7 +3447,12 @@ export const AJUDA_CONTENT: AjudaContent = {
         "serviço",
         "orçamento de serviço",
         "orçamento de produto",
-        "misturar"
+        "misturar",
+        "estoque",
+        "saldo",
+        "marca",
+        "sem estoque",
+        "disponível"
       ],
       "passos": [
         "Acesse o menu **Vendas › Novo orçamento** e escolha **Orçamento de produto** ou **Orçamento de serviço**.",
@@ -3382,6 +3460,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "💡 Enquanto o orçamento ainda não tem itens, dá para trocar entre **Produto** e **Serviço** no alto da tela. Depois do primeiro item, o tipo fica fixo.",
         "Selecione o **Cliente**. Se ainda não estiver cadastrado, cadastre-o antes.",
         "Clique em **Adicionar Item** para incluir os itens do orçamento. A busca mostra só produtos ou só serviços, conforme o tipo do orçamento.",
+        "💡 Na lista da busca (no **Adicionar Item** e na busca da tabela de itens), cada produto mostra a marca e o **Estoque** com a quantidade que tem: verde quando há saldo e vermelho quando é 0. Assim, quando a mesma peça existe em marcas diferentes, dá para escolher na hora a que tem no estoque.",
         "Para cada item: selecione o produto, informe a quantidade e confirme o preço.",
         "Aplique **desconto** se necessário (por item ou no total).",
         "Clique em **Salvar Orçamento**.",
@@ -3535,7 +3614,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Adicione os produtos clicando em **Adicionar Item**.",
         "Confirme a forma de pagamento e condição.",
         "Clique em **Confirmar Venda**.",
-        "✅ O estoque é descontado e o financeiro é gerado automaticamente."
+        "✅ O estoque é descontado e o financeiro é gerado automaticamente.",
+        "⚠️ Se um produto não tiver estoque suficiente, a venda não é criada e o sistema mostra o produto e o saldo disponível. Serviços e produtos fabricados (com ficha técnica) não são bloqueados."
       ]
     },
     {
@@ -3596,7 +3676,13 @@ export const AJUDA_CONTENT: AjudaContent = {
         "nfe",
         "vencimento",
         "duplicata",
-        "conta a pagar"
+        "conta a pagar",
+        "forma de pagamento",
+        "à vista",
+        "a vista",
+        "pix",
+        "boleto",
+        "dinheiro"
       ],
       "passos": [
         "Acesse o menu **Compras › Importar XML**.",
@@ -3605,7 +3691,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "O sistema lê os dados e exibe os itens da nota para revisão.",
         "Revise e confirme. Os produtos e quantidades são importados automaticamente.",
         "⚠️ Se algum produto não for encontrado no cadastro, o sistema avisa para você vincular ou cadastrar.",
-        "💡 O vencimento da conta a pagar vem das duplicatas da nota. Se a nota não tiver duplicata, a conta vence na **data de emissão** da nota — se o fornecedor deu outro prazo, troque o **Vencimento (1ª parcela)** antes de confirmar."
+        "⚠️ O sistema só aceita nota **autorizada pela SEFAZ** e **destinada à sua empresa**. XML de outra empresa, nota emitida por você mesmo, nota de teste (homologação) ou arquivo sem o protocolo de autorização são recusados com o motivo na tela.",
+        "💡 O vencimento da conta a pagar vem das duplicatas da nota. Se a nota não tiver duplicata, a conta vence na **data de emissão** da nota — se o fornecedor deu outro prazo, troque o **Vencimento (1ª parcela)** antes de confirmar.",
+        "Na última etapa, confira a **Forma de pagamento** (PIX, boleto, dinheiro, cartão...). Ela já vem da nota, mas você pode trocar.",
+        "✅ Mesmo à vista, a conta a pagar nasce **em aberto**, com a forma de pagamento escolhida. Quando pagar, dê a baixa no **Financeiro** — a forma já vem preenchida."
       ]
     },
     {
@@ -3675,9 +3764,9 @@ export const AJUDA_CONTENT: AjudaContent = {
       ],
       "passos": [
         "No menu, clique em **Financeiro → A receber**.",
-        "Você verá a lista de todos os títulos em aberto, organizados por data de vencimento.",
+        "A lista já abre só com as contas a receber do mês atual. Para ver outro mês, use as setas ao lado do período.",
         "Títulos vencidos aparecem destacados em vermelho.",
-        "Use os filtros para buscar por cliente, período ou status (em aberto, recebido, vencido)."
+        "Use a busca para achar um cliente e os botões **Em aberto**, **Recebidos** e **Cancelados** para separar as contas."
       ]
     },
     {
@@ -3689,13 +3778,18 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pago",
         "baixar",
         "quitar",
-        "recebimento"
+        "recebimento",
+        "desconto",
+        "acréscimo",
+        "multa",
+        "juros"
       ],
       "passos": [
         "Acesse **Financeiro → A receber**.",
-        "Encontre o título do cliente.",
-        "Clique em **Quitar** (ou no ícone de check).",
-        "Confirme a data e o valor recebido.",
+        "Encontre o título do cliente e clique na linha para ver as parcelas.",
+        "Na parcela, abra o menu **Ações** e escolha **Informar Recebimento**.",
+        "Confira a data, a conta e a forma de pagamento.",
+        "💡 Se combinou um abatimento, preencha **Desconto R$**. Se cobrou algo a mais, preencha **Acréscimo R$**. O total é recalculado na hora.",
         "✅ O título fica marcado como recebido e sai da lista de pendências."
       ]
     },
@@ -3712,15 +3806,15 @@ export const AJUDA_CONTENT: AjudaContent = {
       ],
       "passos": [
         "No menu, clique em **Financeiro → A pagar**.",
-        "Você verá todos os títulos de pagamento pendentes.",
+        "A lista já abre só com as contas a pagar do mês atual. Para ver outro mês, use as setas ao lado do período.",
         "Títulos vencidos aparecem em destaque.",
-        "Use os filtros para buscar por fornecedor, data ou status."
+        "Use a busca para achar um fornecedor e os botões **Em aberto**, **Pagos** e **Cancelados** para separar as contas."
       ]
     },
     {
       "id": "financeiro-filtrar-abertos-pagos",
       "categoria": "financeiro",
-      "titulo": "Como ver só as contas em aberto ou só as pagas?",
+      "titulo": "Como ver só as contas em aberto, pagas ou canceladas?",
       "tags": [
         "filtro",
         "em aberto",
@@ -3732,13 +3826,16 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pendentes",
         "situação",
         "receber",
-        "pagar"
+        "pagar",
+        "canceladas",
+        "cancelados"
       ],
       "passos": [
         "Abra **Financeiro → A receber** ou **Contas a Pagar**.",
         "Escolha o mês (ou o período) no seletor de datas.",
         "Ao lado das abas **Todos / Receber / Pagar**, clique em **Em aberto** para ver só o que ainda falta pagar ou receber.",
         "Clique em **Pagos** (na aba Receber aparece **Recebidos**) para ver só o que já foi baixado no período.",
+        "Clique em **Cancelados** para ver as contas canceladas no período. Elas não entram nos totais nem no **PDF**.",
         "💡 Um título com parcelas pagas e parcelas em aberto no mesmo período aparece nos dois filtros.",
         "💡 O botão **PDF** gera o relatório já com o filtro escolhido.",
         "✅ O filtro fica guardado: ao voltar para a tela, ele continua do jeito que você deixou."
@@ -3759,12 +3856,17 @@ export const AJUDA_CONTENT: AjudaContent = {
         "prestação",
         "vezes",
         "mensal",
-        "carnê"
+        "carnê",
+        "aluguel",
+        "energia",
+        "fornecedor"
       ],
       "passos": [
         "Acesse o menu **Financeiro › Todos os títulos**.",
         "Em **Financeiro**, clique em **Lançar Despesa** (ou **Lançar Receita**).",
-        "Preencha a descrição, o **Valor** e a categoria.",
+        "Escolha o **Fornecedor** (despesa) ou o **Cliente** (receita): digite o nome, o CNPJ ou o CPF.",
+        "⚠️ Se não aparecer na lista, cadastre primeiro em **Cadastros › Fornecedores** ou **Cadastros › Clientes**. Vale também para aluguel, energia e internet: cadastre quem recebe o pagamento.",
+        "Preencha a **Descrição** (até 50 letras), o **Valor** e a categoria.",
         "Em **Parcelas**, escolha em quantas vezes (de À vista até 48x).",
         "Informe o **Vencimento da 1ª parcela** e o **Intervalo**: todo mês no mesmo dia, a cada 30, 28 ou 15 dias, ou toda semana.",
         "Escolha se o valor digitado é **o total** (o sistema divide entre as parcelas) ou **o valor de cada parcela**.",
@@ -3783,13 +3885,16 @@ export const AJUDA_CONTENT: AjudaContent = {
         "baixar",
         "quitar",
         "pagamento",
-        "fornecedor"
+        "fornecedor",
+        "desconto",
+        "acréscimo"
       ],
       "passos": [
         "Acesse **Financeiro → A pagar**.",
-        "Encontre o título do fornecedor.",
-        "Clique em **Quitar**.",
-        "Confirme a data e o valor pago.",
+        "Encontre o título do fornecedor e clique na linha para ver as parcelas.",
+        "Na parcela, abra o menu **Ações** e escolha **Informar Pagamento**.",
+        "Confira a data, a conta e a forma de pagamento.",
+        "💡 Ganhou desconto do fornecedor? Preencha **Desconto R$**. O total é recalculado na hora.",
         "✅ O título fica marcado como pago."
       ]
     },
@@ -3899,6 +4004,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Para apagar tudo: clique em **Cancelar título** (ao lado de \"Parcelas\"). Para apagar só uma parcela: use o menu de ações da parcela e escolha **Cancelar**.",
         "⚠️ É obrigatório informar o **motivo** (mínimo 10 caracteres). O título/parcela não é apagado do sistema — fica com status **CANCELADO**, registrando quem cancelou, quando e por quê. Esse motivo aparece depois na própria linha do título.",
         "⚠️ Não é possível cancelar um título que já tem parcela recebida (total ou parcial). Nesse caso, estorne a baixa da parcela primeiro.",
+        "⚠️ Se a conta é de uma **venda** (número começando com V), cancelar a conta **não cancela a venda**: a OS ou o orçamento continuam vendidos. Para desfazer a venda, abra a venda e use **Cancelar Venda**. Lá você escolhe se a conta vai junto.",
+        "⚠️ Se a parcela tem **boleto em aberto no banco**, cancele o boleto em **Financeiro › Boletos** antes. Senão o cliente ainda poderia pagar.",
         "💡 Se a conta a receber nasceu de uma NF-e de **remessa** (conserto, comodato, demonstração, bonificação, brinde, amostra), o certo é emitir a nota como **Sem Pagamento** na forma de pagamento — assim o sistema já não gera cobrança nenhuma."
       ]
     },
@@ -3952,12 +4059,14 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **Serviços › Notas fiscais de serviço** e clique em **Nova NFS-e**.",
         "Use essa opção quando o serviço já foi todo controlado fora do sistema (ex: histórico digitado em planilha) e você não quer redigitar tudo como Ordem de Serviço só para poder faturar.",
+        "⚠️ Se o serviço tem OS com venda gerada, **não use a nota avulsa**. Emita pela venda (botão **Emitir NFS-e**). A nota avulsa cria outra conta a receber e o cliente fica cobrado em dobro no Financeiro.",
         "Acesse **Serviços → Notas fiscais de serviço** e clique em **Nova** e escolha **NFS-e Avulsa**.",
         "Busque e selecione o **cliente** (tomador do serviço), descreva o **serviço prestado** e informe o **valor**. Em **Competência (data do serviço)**, informe o dia em que o serviço foi feito — já vem com a data de hoje e não pode ser uma data futura.",
         "Clique em **Criar rascunho**. O sistema já preenche automaticamente os dados do prestador (sua empresa) e do tomador (cliente selecionado) com base no cadastro dele.",
         "💡 Revise os mesmos campos de qualquer NFS-e antes de emitir: **Alíquota ISS**, **Código de Tributação Nacional**, **Local de Prestação** e **Município Incidência ISSQN** — eles vêm com o padrão configurado na empresa, mas confirme com seu contador se esse serviço específico precisa de algo diferente.",
         "Depois de revisar, clique em **Assinar DPS** e depois **Enviar ao SEFIN**, igual ao fluxo normal de NFS-e.",
-        "⚠️ Essa nota não gera Venda nem título financeiro automaticamente (diferente do fluxo por OS) — se o cliente ainda não pagou, lance o título manualmente em **Financeiro**."
+        "✅ Quando a nota é autorizada, a **conta a receber** é criada sozinha no Financeiro, pelo valor líquido. A nota avulsa não cria uma Venda.",
+        "⚠️ Se aparecer o aviso de que a conta não foi criada, confira o cliente em **Cadastros › Clientes** e use **Lançar Receita** em **Financeiro › Todos os títulos**."
       ]
     },
     {
@@ -4137,6 +4246,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "**\"Situação perante o Simples Nacional não confere\"**: o regime tributário da empresa em **Configurações › Minha Empresa** está diferente do cadastro na Receita. Confira com o contador.",
         "**\"Série da DPS inválida\"**: a prefeitura só aceita algumas séries. Confirme com a prefeitura ou com o contador qual série usar e ajuste em **Configurações › Minha Empresa**.",
         "⚠️ Antes de enviar, o próprio sistema já avisa quando falta o **NBS**, o **percentual dos tributos** do Simples ou a **Situação Tributária do PIS/COFINS** com valores retidos — assim a nota nem chega a ser recusada.",
+        "💡 **\"DPS já existe\"** ou envio que caiu sem resposta: a nota pode já ter sido autorizada. Clique em **Consultar status** (ou em emitir de novo): o sistema procura a nota na prefeitura e no sistema nacional e, se achar, ela fica **Autorizada** sozinha, sem gerar uma segunda nota.",
         "✅ Depois de corrigir a configuração da empresa, as próximas notas já saem certas."
       ]
     },
@@ -4211,7 +4321,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Verifique se há algum **alerta** nos itens (ponto vermelho no botão Ações de cada item) — se houver, ajuste o NCM ou os impostos.",
         "Clique em **Transmitir ao SEFAZ**.",
         "Aguarde a resposta. Se autorizada ✅, a nota fica disponível para download do DANFE (PDF) e XML.",
-        "💡 Se a nota for **rejeitada**, o motivo será exibido em detalhes. Corrija o que foi apontado e transmita novamente."
+        "💡 Se a nota for **rejeitada**, o motivo será exibido em detalhes. Corrija o que foi apontado e transmita novamente.",
+        "⚠️ Se aparecer o aviso de que **a conta não foi criada no Financeiro**, a nota vale normalmente. Cadastre o cliente em **Cadastros › Clientes** e lance a conta em **Financeiro › Todos os títulos**, no botão **Lançar Receita**."
       ]
     },
     {
@@ -4275,7 +4386,10 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Informe a justificativa do cancelamento (mínimo 15 caracteres).",
         "Confirme. O sistema envia o pedido de cancelamento ao SEFAZ.",
         "⚠️ O cancelamento só é possível dentro do prazo permitido pelo estado (geralmente até 24 horas após a autorização no estado de GO).",
-        "⚠️ Após o cancelamento, o estoque dos itens é afetado conforme o tipo de nota."
+        "⚠️ Após o cancelamento, o estoque dos itens é afetado conforme o tipo de nota.",
+        "✅ Nota emitida sem venda: a conta dela no Financeiro é cancelada junto. Se a conta já foi recebida ou tem boleto em aberto, ela continua e o sistema avisa.",
+        "💡 Nota de uma venda: a conta continua, porque a venda ainda vale. A próxima nota dessa venda usa a mesma conta.",
+        "⚠️ Se o SEFAZ recusar o cancelamento, o sistema oferece **cancelar apenas no sistema**. Antes ele consulta a nota no SEFAZ: só cancela se a nota não existir lá, se já estiver cancelada lá ou se for de homologação (teste). Nota que vale no SEFAZ não pode ser cancelada só no sistema; fora do prazo, fale com o contador."
       ]
     },
     {
@@ -4322,17 +4436,22 @@ export const AJUDA_CONTENT: AjudaContent = {
         "desconhecimento",
         "operação não realizada",
         "cliente recusou",
-        "reemitir"
+        "reemitir",
+        "aviso vermelho",
+        "marcar como resolvida",
+        "e-mail de recusa"
       ],
       "passos": [
-        "Acesse o menu **Vendas › Notas recusadas**.",
+        "A empresa recebe um **e-mail**, no endereço do cadastro dela, e aparece um **aviso vermelho no topo das telas** para quem acessa Notas Fiscais. Clique em **Ver a nota**, ou acesse o menu **Vendas › Notas recusadas**.",
         "Isso é diferente da nota rejeitada pelo SEFAZ: aqui a nota já foi **autorizada**, mas o cliente, no sistema dele, registrou que recusou ou desconhece a operação.",
-        "Quando isso acontece, a tela de detalhe dessa nota mostra um aviso em **destaque vermelho** com o motivo informado pelo cliente.",
+        "A tela da nota mostra o **motivo** informado pelo cliente e quanto ainda está aberto na conta a receber.",
         "⚠️ Uma nota autorizada não pode ser alterada — mesmo com a recusa do cliente, a solução é sempre emitir uma **nova** NF-e corrigindo o que ele apontou.",
         "Se a nota veio de uma venda do sistema, o aviso mostra o botão **Reemitir NF-e**: ele cria a nova nota já usando a mesma venda, pronta para revisar e emitir.",
         "✅ Como é apenas correção do procedimento (a mercadoria não é uma venda nova), o **Reemitir NF-e** reaproveita o título financeiro já existente — não gera cobrança duplicada no contas a receber.",
-        "Se a nota ainda não tiver sido cancelada, avalie se é o caso de cancelar (dentro do prazo) antes de emitir a nova.",
-        "💡 O aviso de recusa chega sozinho pela sincronização com a SEFAZ, que roda a cada ~1h. Para checar na hora, abra a nota e clique em **Consultar SEFAZ**: se o cliente já registrou a recusa, o aviso aparece na mesma hora."
+        "⚠️ A recusa não cancela a nota nem a conta a receber. Confira com o contador se a nota antiga deve ser cancelada ou se precisa de uma nota de retorno.",
+        "O aviso some sozinho quando a venda ganha uma nota nova autorizada ou quando a nota recusada é cancelada. Só abrir a nota não tira o aviso.",
+        "Resolveu de outro jeito? Na tela da nota, clique em **Marcar como resolvida** e conte o que foi feito. Fica guardado com o seu nome e a data.",
+        "💡 O sistema procura recusas na SEFAZ a cada 1 hora, mais ou menos. Dá para tentar na hora em **Ações › Consultar status no SEFAZ**, mas em alguns estados, como Goiás, essa consulta não traz a resposta do cliente: espere a busca automática."
       ]
     },
     {
@@ -4439,14 +4558,18 @@ export const AJUDA_CONTENT: AjudaContent = {
         "pdf",
         "imprimir",
         "baixar",
-        "nota fiscal"
+        "nota fiscal",
+        "IBS",
+        "CBS",
+        "reforma tributária"
       ],
       "passos": [
         "Acesse o menu **Fiscal › Notas fiscais de produto** e encontre a nota desejada.",
         "Clique na nota para abrir os detalhes.",
         "Clique em **Baixar DANFE** para fazer o download do PDF.",
         "O arquivo pode ser impresso ou enviado por e-mail diretamente para o cliente.",
-        "💡 Você também pode baixar o arquivo XML para envio ao contador — clique em **Baixar XML**."
+        "💡 Você também pode baixar o arquivo XML para envio ao contador — clique em **Baixar XML**.",
+        "💡 Quando a nota tem **IBS/CBS** (Regime Normal desde agosto/2026; Simples Nacional a partir de janeiro/2027), cada item aparece em 4 linhas com ICMS, IBS/CBS, IS e IPI, e entra o quadro **Total do IBS / CBS / IS**. Por isso cabem menos itens por página."
       ]
     },
     {
@@ -4629,6 +4752,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "O sistema calcula automaticamente a diferença (positiva ou negativa).",
         "Confirme o ajuste ao final.",
         "✅ Os saldos são atualizados imediatamente.",
+        "💡 Pode vender com o inventário aberto: o que for vendido depois da contagem é descontado normalmente.",
+        "⚠️ Digite a contagem logo depois de contar. Se o produto for vendido entre contar e digitar, conte de novo.",
+        "⚠️ Excluir um inventário exige a permissão de **excluir**. O administrador libera em **Configurações › Permissões**.",
         "💡 Recomenda-se fazer inventário periodicamente para manter o estoque em dia."
       ]
     },
@@ -4740,6 +4866,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Preencha o **Motivo** com uma descrição livre (ex: 'Vencimento próximo', 'Promoção de aniversário', 'Queima de estoque').",
         "Defina o período de vigência com **Início** e **Fim da Vigência**.",
         "✅ A promoção ficará **Ativa** automaticamente durante o período definido e **Expirada** após o término.",
+        "💡 Marque **Enquanto durar o estoque** para a promoção parar assim que o saldo acabar, mesmo antes da data final. Se o estoque voltar dentro do período, ela volta a valer.",
         "💡 Para criar uma promoção rapidamente para um produto com lote vencendo, acesse **Estoque → Controle de Lotes**, aba **Alertas de Vencimento**, e clique no ícone de etiqueta ao lado do lote.",
         "⚠️ Apenas Gerente, Administrador e Super Admin podem criar ou editar promoções. Vendedores têm acesso somente de leitura."
       ]
@@ -4903,26 +5030,35 @@ export const AJUDA_CONTENT: AjudaContent = {
     {
       "id": "relatorios-dre",
       "categoria": "relatorios",
-      "titulo": "O que é o DRE Gerencial e como interpretar?",
+      "titulo": "O que mostra o Resultado (DRE) e como ler?",
       "tags": [
         "dre",
         "resultado",
+        "lucro",
+        "prejuízo",
         "receita",
+        "custo",
         "cmv",
         "despesa",
-        "lucro",
-        "margem"
+        "margem",
+        "imposto",
+        "investimento",
+        "quanto sobrou",
+        "demonstrativo"
       ],
       "passos": [
-        "Acesse o menu **Relatórios** (ou **Financeiro › Resultado (DRE)**).",
-        "O **DRE Gerencial** mostra o resultado financeiro mês a mês: receitas de vendas, custo da mercadoria vendida (CMV), despesas operacionais e lucro líquido.",
-        "**Receitas** = total das vendas realizadas no período.",
-        "**CMV** = valor total das notas de compra do período (custo das mercadorias).",
-        "**Lucro Bruto** = Receitas − CMV. Indica o ganho antes das despesas.",
-        "**Despesas** = títulos a pagar não vinculados a compras (ex: aluguel, serviços).",
-        "**Lucro Líquido** = Lucro Bruto − Despesas.",
-        "⚠️ O CMV é calculado com base nas notas de compra. Para maior precisão, mantenha as compras atualizadas.",
-        "Use os botões **‹ ›** para navegar entre os anos."
+        "Acesse **Financeiro › Resultado (DRE)**. Escolha **Últimos meses** (6, 12, 24 ou 36) ou **Por ano**.",
+        "**Receita bruta**: vendas do sistema (sem as canceladas, remessas, comodato e bonificação), notas importadas da Conta Azul, notas emitidas sem venda, fretes (CT-e), contratos e receitas lançadas com categoria.",
+        "**Impostos sobre vendas e devoluções**: DAS, ICMS, ISS, PIS e COFINS lançados no Financeiro, mais os descontos dados no recebimento.",
+        "**Custo das mercadorias vendidas**: o custo de cada produto no dia da venda vezes a quantidade (vendas antigas usam o custo médio de hoje). Compra que ficou no estoque não entra aqui.",
+        "**Despesas**: as contas a pagar, separadas em Pessoal, Estrutura, Administrativas, Vendas e marketing, Taxas, Veículos e Outras.",
+        "**Juros e rendimentos**: juros e multas pagos por atraso, juros recebidos de clientes e descontos ganhos de fornecedores.",
+        "**Lucro líquido** é o que a empresa ganhou no período.",
+        "Abaixo do lucro aparece **para onde foi o dinheiro**: investimentos (máquinas, veículos, computadores, reformas), retiradas dos sócios e empréstimos. Eles não mudam o lucro, mas mostram quanto sobrou de fato.",
+        "💡 Clique num grupo (ex.: **Pessoal**) para ver as categorias dele, e num valor para ver os lançamentos que formam aquele número.",
+        "⚠️ Se aparecer o aviso de contas **sem categoria**, clique em **Classificar** e escolha a categoria de cada uma. Sem isso, o DRE fica incompleto.",
+        "⚠️ Se aparecer o aviso de **itens vendidos sem custo**, cadastre o custo nesses produtos. Sem custo, o lucro aparece maior do que é.",
+        "✅ Cada conta entra no mês de referência (data de emissão). Juros, multas e descontos entram no mês do pagamento."
       ]
     },
     {
@@ -4940,7 +5076,7 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Acesse o menu **Relatórios** e expanda a categoria **Análise Financeira**.",
         "Clique em **Análise de inadimplentes**.",
-        "O relatório lista todas as parcelas vencidas ainda em aberto, com o número de dias de atraso.",
+        "O relatório lista todas as parcelas vencidas ainda em aberto ou pagas só em parte (pelo valor que falta receber), com o número de dias de atraso.",
         "O painel **Maiores inadimplentes** mostra os 5 clientes com maior valor em atraso.",
         "Use a barra de pesquisa para filtrar por nome do cliente ou número do documento.",
         "💡 Parcelas com mais de 60 dias são destacadas em vermelho escuro."
@@ -5009,7 +5145,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Escolha **Fluxo de caixa diário** para ver movimentações dia a dia em um período específico.",
         "Os valores são baseados nas **datas de vencimento** dos títulos financeiros (contas a receber e a pagar).",
         "💡 O fluxo diário mostra o **saldo acumulado** ao final de cada dia com movimento.",
-        "⚠️ Títulos sem data de vencimento definida não aparecem no fluxo."
+        "⚠️ Títulos sem data de vencimento definida não aparecem no fluxo.",
+        "✅ Contas canceladas não entram no fluxo de caixa."
       ]
     },
     {
@@ -5052,7 +5189,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Defina o período pelo **Data início** e **Data fim** e clique em **Atualizar**.",
         "Use os botões **Todos / A Receber / A Pagar** para filtrar por tipo.",
         "O campo de busca localiza títulos por nome da pessoa ou número do documento.",
-        "💡 O **Saldo Previsto** mostra a diferença entre recebimentos e pagamentos do período."
+        "💡 O **Saldo Previsto** mostra a diferença entre recebimentos e pagamentos do período.",
+        "✅ Contas canceladas ficam fora da lista e dos totais. Para vê-las, use o filtro **Status → Cancelado** em Recebimentos ou Pagamentos."
       ]
     },
     {
@@ -5232,17 +5370,33 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Cora",
         "emitir boleto",
         "segunda via",
-        "vencimento boleto"
+        "vencimento boleto",
+        "boleto na venda",
+        "boleto sem nota",
+        "boleto da nota",
+        "gerar cobrança",
+        "ver boleto",
+        "boleto pago",
+        "botão sumiu"
       ],
       "passos": [
         "No menu, acesse **Financeiro → Boletos emitidos**.",
         "Os boletos são gerados automaticamente ao faturar uma venda com condição a prazo — se a conta bancária estiver configurada para emissão de boletos.",
         "Para emitir um boleto avulso, clique em **Novo Boleto**, selecione o **Título** (conta a receber) e confirme.",
+        "💡 Dá para emitir o boleto sem passar pelo Financeiro: na tela da **venda** (de produto ou de serviço), clique em **Emitir Boleto** na parcela. Na **NF-e**, use **Ações › Gerar cobrança (boleto)** na parcela. Na **NFS-e**, use **Emitir Boleto** em **Contas a receber**. Serve também para o cliente que não quer nota.",
+        "💡 No Financeiro, a lista abre no mês atual. Se a parcela vence em outro mês, troque o período (ou escolha **Todos**) para encontrá-la.",
+        "⚠️ Se a parcela já tem um boleto **em aberto**, o botão vira **Ver boleto**: ali você baixa o PDF, copia a linha digitável ou cancela. Só depois de cancelar aparece a opção de emitir outro.",
+        "⚠️ Se a parcela já tem um boleto **pago**, não é possível emitir outro. O botão mostra **Boleto pago**, só para baixar o PDF.",
         "💡 O sistema suporta emissão via **Banco Inter**, **Asaas** ou **Sicoob** (API). Configure o **Provedor** e as credenciais na conta bancária em **Configurações → Minha Empresa → Contas Bancárias**.",
         "Para baixar o PDF do boleto, clique no ícone de download na linha do boleto desejado.",
-        "⚠️ Boletos emitidos têm validade. Se o cliente não pagar até o vencimento, será necessário emitir uma segunda via com nova data.",
+        "⚠️ Boletos emitidos têm validade. Para emitir uma segunda via com nova data, primeiro cancele o boleto vencido no **X** e depois emita outro. O sistema não deixa a mesma parcela ter dois boletos valendo.",
+        "⚠️ Se aparecer em vermelho que **o cliente pode ter pago duas vezes**, o boleto foi pago e a parcela já estava recebida. Confira o extrato do banco e combine a devolução ou um crédito com o cliente.",
+        "💡 Boleto com **erro** mostra o motivo que o banco informou. Corrija o dado e emita de novo.",
         "✅ Para boletos emitidos via **Asaas**, a baixa é automática: assim que o cliente paga, o sistema recebe a confirmação direto do banco/emissor e já marca a parcela como paga no Financeiro — sem precisar conferir e dar baixa manualmente.",
-        "✅ Nos boletos do **Banco Inter**, clique em **Atualizar** na tela de boletos: os que o cliente já pagou recebem a baixa na hora, com a **data em que o cliente pagou** e o **valor que o banco recebeu** (com multa e juros, se houver).",
+        "✅ Nos boletos do **Banco Inter**, o sistema confere o banco sozinho a cada 2 horas: o boleto que o cliente pagou recebe a baixa automática, com a **data em que o cliente pagou** e o **valor que o banco recebeu** (com multa e juros, se houver). Para não esperar, clique em **Atualizar** na tela de boletos.",
+        "💡 Ao registrar o recebimento de uma parcela que tem boleto, a **Forma de pagamento** já vem como **Boleto Bancário**. Se o cliente pagou de outro jeito, troque a forma.",
+        "⚠️ O cliente pagou de outro jeito (PIX, dinheiro)? Clique no **X** para cancelar o boleto no banco e só depois informe o recebimento. Se ele pagou o próprio boleto, informe o recebimento com a forma **Boleto Bancário**.",
+        "💡 Boleto vencido também pode ser cancelado.",
         "⚠️ Boletos emitidos direto no site ou no aplicativo do banco, fora do sistema, não estão ligados a um título: dê baixa neles manualmente em **Financeiro → A receber**."
       ]
     },
@@ -5271,6 +5425,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Nessa tela, para cada boleto você escolhe: **Negativar (Serasa)** — registra a dívida nos órgãos de proteção ao crédito — ou **Protestar** — envia o título a protesto em cartório.",
         "⚠️ Negativar e protestar têm custo e consequência real para o cliente, por isso **nunca são automáticos** — sempre exigem a sua confirmação nesta tela.",
         "Se o cliente pagar ou negociar antes, use o **X** para tirar o boleto da fila.",
+        "💡 Parcela já recebida ou cancelada no Financeiro sai da cobrança sozinha.",
+        "⚠️ Cliente sem e-mail no cadastro não recebe o lembrete nem o aviso. Preencha o e-mail em **Cadastros › Clientes**: o sistema tenta de novo no dia seguinte.",
+        "💡 Se a negativação ou o protesto for recusado, o motivo aparece na linha do boleto, que continua na fila.",
         "✅ Negativação e protesto são feitos pelo provedor Asaas — a conta bancária precisa estar com o provedor **Asaas** configurado (o Banco Inter não oferece esse serviço por integração)."
       ]
     },
@@ -5387,7 +5544,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Revise os itens reconhecidos: código, descrição e preço. Corrija eventuais erros de leitura.",
         "Para cada item, o sistema tentará vincular ao produto cadastrado no seu estoque pelo código.",
         "💡 Itens não vinculados podem ser associados manualmente buscando pelo nome ou código interno.",
-        "✅ Clique em **Confirmar** para salvar os preços atualizados nos produtos vinculados."
+        "✅ Clique em **Confirmar** para salvar os preços atualizados nos produtos vinculados.",
+        "⚠️ Se o mesmo código existir em mais de uma marca, o preço só muda no produto vinculado ou na marca informada na cotação."
       ]
     },
     {
@@ -5512,6 +5670,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "O limite vale para tudo junto: preço digitado no item, desconto do item e desconto geral, sempre comparados com o preço de tabela do produto.",
         "Se passar do limite, o sistema não salva e mostra qual item passou e qual é o valor mínimo permitido.",
         "💡 Descontos podem ser aplicados também **por item** — clique no ícone de etiqueta (🏷️) ao lado do item para definir o desconto individual.",
+        "No orçamento de produto, o desconto do item em **R$** vale **por unidade**. Ex: 10 peças de R$ 100,00 com R$ 5,00 de desconto ficam em R$ 950,00.",
+        "⚠️ No orçamento de produto, o item que já tem desconto próprio **não entra no desconto geral**. Se todos os itens já tiverem desconto, o desconto geral não é aplicado.",
+        "No orçamento de serviço, o desconto geral continua valendo para todos os itens.",
         "✅ O desconto aplicado aparece no PDF do orçamento e na nota fiscal gerada."
       ]
     },
@@ -5884,7 +6045,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Clique em **Solicitar Reabertura** e informe a justificativa.",
         "A OS passa para o status **Reabertura Solicitada** — o gerente ou admin receberá para aprovar.",
         "O responsável aprova clicando em **Aprovar Reabertura** na lista de OS.",
-        "✅ A OS volta ao status **Aberta** e pode ser editada novamente."
+        "✅ A OS volta ao status **Aberta** e pode ser editada novamente.",
+        "⚠️ Depois que a nota de serviço (NFS-e) da OS é autorizada, a OS fica **Faturada**: não dá mais para reabrir nem mudar peças, serviços, horários, trechos ou fotos."
       ]
     },
     {
@@ -6961,7 +7123,9 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Acesse o menu **Almoxarifado**.",
         "No menu, clique em **Almoxarifado**. Abre uma tela com os cartões **Painel**, **Requisições de material** e **Solicitações de compra**.",
         "💡 Os cartões mostram quantas requisições estão em aberto, quantos itens estão abaixo do mínimo e quantas compras estão pendentes.",
-        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos."
+        "Para voltar aos cartões, clique em **← Compras** no alto da tela ou no botão **Compras** da faixa de módulos.",
+        "⚠️ A **requisição** só pode ser alterada ou cancelada por quem a fez (enquanto o almoxarifado não atendeu) ou pelo próprio almoxarifado. Depois de atendida, só o almoxarifado cancela.",
+        "💡 Se o almoxarifado separou só parte de um item (ex.: pediu 10, havia 4), na entrega vão as 4 separadas e o que falta segue na **Solicitação de Compra**. Se a requisição for cancelada, o que foi separado volta para o estoque."
       ]
     },
     {
@@ -7588,6 +7752,7 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Em **O que digitar no PGDAS-D** aparecem as atividades que você deve marcar no portal e a receita de cada uma. Clique na linha para ver o valor de cada imposto.",
         "Em **Notas do mês** você confere nota por nota o que entrou na receita e o que ficou de fora (remessas, devoluções de compra, canceladas e notas de homologação).",
         "💡 Se você começou a usar o sistema há menos de 12 meses, informe o faturamento dos meses anteriores em **Receitas anteriores** — o valor de cada mês está no extrato do PGDAS-D. Sem isso, a alíquota calculada fica menor que a real.",
+        "💡 Empresa aberta há menos de 12 meses: preencha **Início de atividade** em **Configuração**, no fim da tela. No primeiro ano, o RBT12 é a média dos meses de atividade vezes 12 (no primeiro mês, a receita do próprio mês vezes 12), como manda a lei.",
         "⚠️ É uma prévia para conferência: nada é enviado à Receita. Confira com o seu contador antes de transmitir a declaração."
       ]
     },
@@ -7837,6 +8002,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "acesso remoto",
         "pedir ajuda",
         "sessão de suporte",
+        "encerrar suporte",
+        "cancelar suporte",
         "chamado"
       ],
       "passos": [
@@ -7845,6 +8012,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "No campo de descrição, conte o que precisa (opcional), por exemplo: configurar a emissão de NF-e.",
         "Clique em **Enviar solicitação**. A situação fica **Aguardando atendimento** até a equipe começar, e muda para **Em andamento** durante o acesso.",
         "⚠️ Ao solicitar, você autoriza a equipe KomTec a acessar a sua conta por um tempo, só para ajudar. Todo acesso fica registrado.",
+        "✅ O acesso termina sozinho 4 horas depois de começar. A tela mostra o horário de término.",
+        "💡 Quer encerrar antes? Clique em **Encerrar sessão agora**. Se mudou de ideia antes do atendimento começar, clique em **Cancelar pedido**.",
         "✅ No fim, você recebe um e-mail com a data, a hora e a duração do acesso, o nome do técnico e um resumo do que foi feito.",
         "💡 As solicitações antigas ficam na aba de histórico da mesma tela."
       ]
@@ -7974,8 +8143,9 @@ export const AJUDA_CONTENT: AjudaContent = {
       "passos": [
         "Clique no ícone de **interrogação (?)** para abrir a **Central de Ajuda**.",
         "Abra a Central de Ajuda (ícone de interrogação) e clique em **Baixar meu Manual do Usuário (PDF)**, no rodapé da lista de artigos.",
-        "O PDF já vem filtrado sozinho: só entram os módulos que o **seu perfil de acesso** realmente usa — um Vendedor recebe o manual de Orçamentos/Vendas, um Técnico recebe o de Ordens de Serviço, e assim por diante.",
-        "💡 Administrador da Empresa e Administrador do Sistema podem baixar o manual de qualquer perfil, não só o próprio — útil pra imprimir ou enviar pra treinar um novo funcionário antes mesmo de criar o usuário dele."
+        "O PDF já vem filtrado sozinho: só entram os módulos que o **seu perfil de acesso** realmente usa. Um Vendedor recebe Orçamentos e Vendas, um Técnico recebe Ordens de Serviço, o RH recebe RH e eSocial, e assim por diante.",
+        "O manual começa pelo capítulo **Primeiros passos** (entrar, menu do topo, cartões do Início, rascunho e onde pedir ajuda). O **sumário** mostra a página de cada capítulo.",
+        "💡 Administrador da Empresa e Administrador do Sistema podem baixar o manual de qualquer perfil, não só o próprio. É útil para imprimir ou enviar para treinar um novo funcionário antes mesmo de criar o usuário dele."
       ]
     },
     {
@@ -8102,7 +8272,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "Com o arquivo do certificado novo em mãos, clique em **Renovar** no quadro do certificado.",
         "Escolha o arquivo novo (**.pfx** ou **.p12**), digite a **Senha do certificado** e clique em **Instalar certificado**.",
         "✅ O certificado novo passa a valer na hora e o antigo é desligado sozinho. Não precisa remover o antigo antes.",
-        "💡 Notas que já foram autorizadas continuam valendo. O certificado só é usado no momento de assinar uma nota nova."
+        "💡 Notas que já foram autorizadas continuam valendo. O certificado só é usado no momento de assinar uma nota nova.",
+        "⚠️ Se você **excluir** o certificado sem instalar outro, o sistema para de assinar: nenhuma nota nova é emitida até instalar o certificado novo."
       ]
     },
     {
@@ -8126,7 +8297,8 @@ export const AJUDA_CONTENT: AjudaContent = {
         "**Certificado não contém chave privada**: o arquivo foi exportado sem a chave. Exporte de novo pelo computador onde o certificado está instalado, marcando a opção **Sim, exportar a chave privada**, e salve como **.pfx**.",
         "**Arquivo PFX inválido**: o arquivo escolhido não é um certificado (por exemplo .cer, .crt ou .zip). Use o arquivo **.pfx** ou **.p12**.",
         "⚠️ Certificado **A3** (cartão ou token USB) não gera arquivo .pfx, por isso não funciona no sistema. É preciso um certificado **A1**.",
-        "💡 Instalou, mas a nota é recusada dizendo que o certificado não confere com o emitente? Veja se o **CNPJ** mostrado no quadro do certificado é o mesmo da empresa."
+        "**Este certificado venceu**: o arquivo escolhido é o antigo. Use o certificado renovado, com a nova validade.",
+        "**Este certificado é de outro CNPJ**: o arquivo é de outra empresa (por exemplo, de um cliente ou do contador). Use o certificado A1 da própria empresa. O certificado de uma filial da mesma empresa é aceito."
       ]
     },
     {
@@ -8271,15 +8443,729 @@ export const AJUDA_CONTENT: AjudaContent = {
         "indRetif"
       ],
       "passos": [
-        "Acesse o menu **RH › eSocial**.",
-        "Se o mês já foi fechado, em **Fechamento do mês (S-1299)** clique em **Abrir o fechamento**, depois em **Reabrir** o mês e confirme em **Sim, gerar o S-1298**.",
-        "⚠️ Se a folha que você vai corrigir já foi informada como paga, o eSocial não deixa retificar direto. Primeiro, em **Pagamentos (S-1210)** › **Abrir os pagamentos**, desmarque o pagamento dessa folha e clique em **Corrigir S-1210**. O sistema avisa quando isso é necessário.",
+        "Acesse o menu **RH › eSocial** e clique no cartão **Folha do mês**.",
+        "Se o mês já foi fechado, no cartão **Fechamento do mês**, depois em **Reabrir** o mês e confirme em **Sim, gerar o S-1298**.",
+        "⚠️ Se a folha que você vai corrigir já foi informada como paga, o eSocial não deixa retificar direto. Primeiro, no cartão **Pagamentos**, desmarque o pagamento dessa folha e clique em **Corrigir S-1210**. O sistema avisa quando isso é necessário.",
         "Corrija no RH o que estava errado (salário, faltas, horas extras, benefícios) em **RH › Movimento do mês** ou na ficha do funcionário.",
-        "Em **Folha do mês (S-1200)** clique em **Abrir a folha do mês**, depois em **Ver e corrigir** no funcionário, confira os valores e clique em **Corrigir S-1200**. O sistema envia a retificação ligada ao recibo do envio original.",
+        "No cartão **Folha do mês**, depois em **Ver e corrigir** no funcionário, confira os valores e clique em **Corrigir S-1200**. O sistema envia a retificação ligada ao recibo do envio original.",
         "Volte em **Pagamentos (S-1210)**, marque de novo o pagamento e clique em **Corrigir S-1210**.",
         "Em **Fechamento do mês (S-1299)**, feche o mês de novo.",
-        "💡 Para o 13º salário, o caminho é o mesmo, pelo botão **Abrir o 13º** e **Corrigir S-1200 do 13º**.",
+        "💡 Para o 13º salário, o caminho é o mesmo, pelo cartão **13º salário** e **Corrigir S-1200 do 13º**.",
         "✅ Cada envio mostra a situação e o recibo. Quando o eSocial aceita, a folha fica corrigida e o mês pode ser fechado."
+      ]
+    },
+    {
+      "id": "financeiro-subcategorias",
+      "categoria": "financeiro",
+      "titulo": "Como separar uma categoria em partes (ex.: combustível de cada veículo)?",
+      "tags": [
+        "subcategoria",
+        "detalhar",
+        "separar",
+        "veículo",
+        "imóvel",
+        "projeto",
+        "categoria própria",
+        "plano de contas"
+      ],
+      "passos": [
+        "Ao lançar uma conta, depois de escolher a **Categoria**, use o campo **Subcategoria (opcional)**.",
+        "Para criar uma nova, escolha **+ Nova subcategoria**, digite o nome (ex.: Caminhão ABC-1234) e clique em **Criar**.",
+        "✅ No Resultado (DRE), a categoria mostra embaixo o valor de cada subcategoria e o que ficou **Sem subcategoria**.",
+        "💡 Em **Financeiro › Subcategorias** você vê todas, renomeia e desativa as que não usa mais.",
+        "⚠️ A subcategoria pertence a uma categoria. Se trocar a categoria da conta, escolha a subcategoria de novo."
+      ]
+    },
+    {
+      "id": "financeiro-centro-custo-lancamento",
+      "categoria": "financeiro",
+      "titulo": "Como ligar uma despesa a um centro de custo?",
+      "tags": [
+        "centro de custo",
+        "setor",
+        "filial",
+        "departamento",
+        "obra",
+        "rateio",
+        "separar despesas"
+      ],
+      "passos": [
+        "Cadastre os centros de custo em **Cadastros › Centros de custo** (se ainda não tiver).",
+        "Ao lançar a conta (ou em **Despesas por mês**), escolha o **Centro de custo**.",
+        "💡 Também dá para mudar depois, pelo Resultado (DRE): clique num valor e troque o centro de custo da conta.",
+        "✅ No **Resultado (DRE)**, escolha o centro de custo no topo para ver só as vendas dos produtos desse centro e as contas lançadas nele."
+      ]
+    },
+    {
+      "id": "relatorios-dre-competencia-caixa",
+      "categoria": "relatorios",
+      "titulo": "Qual a diferença entre ver o DRE por competência e por caixa?",
+      "tags": [
+        "competência",
+        "caixa",
+        "regime",
+        "data do pagamento",
+        "data de emissão",
+        "dre",
+        "entrou e saiu"
+      ],
+      "passos": [
+        "No **Resultado (DRE)**, use a chave **Competência | Caixa** no topo.",
+        "**Competência**: cada conta entra no mês a que ela se refere (data de emissão). As vendas entram no mês da venda e o custo do que foi vendido entra junto. Mostra se a empresa deu lucro no mês.",
+        "**Caixa**: cada conta entra no mês em que foi paga ou recebida. Vendas entram quando o cliente paga e compras quando você paga o fornecedor. Mostra o que realmente entrou e saiu.",
+        "💡 Use competência para saber se o negócio dá lucro e caixa para entender o dinheiro na conta.",
+        "⚠️ No caixa não há estimativas (DAS, folha, taxas) nem custo médio: só o que foi pago e recebido de fato."
+      ]
+    },
+    {
+      "id": "relatorios-dre-excel",
+      "categoria": "relatorios",
+      "titulo": "Como mandar o DRE para o contador em planilha?",
+      "tags": [
+        "excel",
+        "planilha",
+        "exportar",
+        "baixar",
+        "xlsx",
+        "contador",
+        "dre"
+      ],
+      "passos": [
+        "No **Resultado (DRE)**, escolha o período e o regime (competência ou caixa).",
+        "Clique em **Excel**.",
+        "✅ Baixa uma planilha com todas as linhas (grupos, categorias e subcategorias), um mês por coluna, o total e o % da receita.",
+        "💡 O botão **PDF** gera o mesmo relatório para imprimir."
+      ]
+    },
+    {
+      "id": "financeiro-taxas-recebimento",
+      "categoria": "financeiro",
+      "titulo": "Como informar as taxas da maquininha, do Pix e do boleto?",
+      "tags": [
+        "taxa",
+        "maquininha",
+        "cartão",
+        "crédito",
+        "débito",
+        "pix",
+        "boleto",
+        "tarifa",
+        "operadora",
+        "desconto do cartão",
+        "dre"
+      ],
+      "passos": [
+        "Acesse **Financeiro › Taxas de recebimento**.",
+        "Em cada linha (**Cartão de crédito**, **Cartão de débito**, **Pix**, **Boleto**), informe o **Percentual** e/ou o **Valor fixo por recebimento**. Deixe em branco o que não cobra.",
+        "Clique em **Salvar**.",
+        "✅ O Resultado (DRE) passa a estimar as taxas de cada mês: valor recebido com aquela forma de pagamento × taxa.",
+        "💡 Se você lançar as taxas reais (categoria **Taxas de cartão e maquininha** ou **Tarifas de boleto e Pix**), a estimativa do mês diminui ou some.",
+        "⚠️ A forma de pagamento usada é a informada na baixa da conta a receber. Baixa sem forma de pagamento não gera taxa."
+      ]
+    },
+    {
+      "id": "relatorios-dre-estimativas",
+      "categoria": "relatorios",
+      "titulo": "O que são os valores estimados no DRE?",
+      "tags": [
+        "estimado",
+        "estimativa",
+        "das estimado",
+        "folha estimada",
+        "taxas estimadas",
+        "não lançado",
+        "dre"
+      ],
+      "passos": [
+        "Quando uma despesa certa ainda não foi lançada no mês, o DRE coloca uma estimativa para o resultado não ficar maior do que é.",
+        "**DAS estimado**: calculado pela apuração do Simples, nos meses sem guia de DAS lançada.",
+        "**Folha estimada pelo RH**: salários e pró-labore do cadastro de funcionários + 8% de FGTS, menos o que já foi lançado em Salários, Pró-labore, INSS e FGTS.",
+        "**Taxas estimadas**: recebimentos em cartão, Pix e boleto × as taxas de **Financeiro › Taxas de recebimento**.",
+        "💡 Clique na linha para ver como cada estimativa foi calculada.",
+        "✅ Lance a conta real em **Financeiro › Despesas por mês** e a estimativa daquele mês some sozinha.",
+        "⚠️ Estimativa não é conta a pagar: ela não aparece no Financeiro nem no fluxo de caixa."
+      ]
+    },
+    {
+      "id": "relatorios-dre-destino-compra",
+      "categoria": "relatorios",
+      "titulo": "Comprei algo para usar na empresa (não para revender). Como aparece no DRE?",
+      "tags": [
+        "compra",
+        "uso e consumo",
+        "investimento",
+        "imobilizado",
+        "máquina",
+        "equipamento",
+        "material de consumo",
+        "destino da compra",
+        "estoque",
+        "dre"
+      ],
+      "passos": [
+        "Toda nota de compra vai, de início, para o **estoque**: ela só vira custo no DRE quando o produto é vendido.",
+        "Se a compra foi para uso da empresa (material de limpeza, ferramentas pequenas, peças para a própria máquina) ou é um bem (máquina, computador, veículo), marque o destino.",
+        "No **Resultado (DRE)**, no aviso das notas de compra, clique em **Marcar destino**.",
+        "Em cada nota, escolha **Estoque**, **Uso e consumo** ou **Investimento**.",
+        "✅ **Uso e consumo** entra como despesa no mês da nota. **Investimento** aparece abaixo do lucro, em Investimentos.",
+        "💡 Também dá para mudar depois: clique na linha **Compras para uso e consumo** ou **Compras de bens para a empresa** e troque o destino."
+      ]
+    },
+    {
+      "id": "financeiro-categorias-despesas",
+      "categoria": "financeiro",
+      "titulo": "Qual categoria escolher para cada despesa?",
+      "tags": [
+        "categoria",
+        "classificar despesa",
+        "plano de contas",
+        "tipo de despesa",
+        "imposto",
+        "guia",
+        "investimento",
+        "retirada",
+        "pró-labore",
+        "dre"
+      ],
+      "passos": [
+        "Ao lançar uma conta, o campo **Categoria** mostra as opções agrupadas pela linha do resultado (DRE). Embaixo de cada uma há um exemplo do que ela cobre.",
+        "**Impostos sobre vendas**: DAS do Simples, ICMS, ISS, PIS e COFINS.",
+        "**Pessoal**: salários, pró-labore dos sócios, INSS, FGTS, benefícios (vale-transporte, refeição, plano de saúde) e outras (exames, uniformes, EPI).",
+        "**Estrutura**: aluguel, energia, água, internet e telefone, IPTU e taxas da prefeitura.",
+        "**Administrativas**: contabilidade, sistemas, material de escritório e limpeza, serviços de terceiros, manutenção, seguros, certificado digital e licenças.",
+        "**Vendas e marketing**: propaganda, comissões, frete de entrega e tarifas de marketplace.",
+        "**Taxas**: taxas de cartão e maquininha, tarifas de boleto e Pix, tarifas bancárias.",
+        "**Veículos**: combustível, manutenção, IPVA e licenciamento, viagens e pedágio.",
+        "**Investimentos**: compra de máquinas, veículos, computadores, móveis e reformas. Não entram como despesa do mês: aparecem abaixo do lucro.",
+        "**Sócios e empréstimos**: retirada de lucros, dinheiro colocado pelos sócios, empréstimo recebido e parcela de empréstimo paga.",
+        "💡 Pró-labore é despesa (Pessoal). Retirada de lucro não é despesa: fica abaixo do lucro.",
+        "⚠️ No Simples Nacional, IRPJ e CSLL já estão dentro do DAS. Use **IRPJ e CSLL** só se a empresa for do Lucro Presumido ou Real."
+      ]
+    },
+    {
+      "id": "financeiro-lancar-guias-meses",
+      "categoria": "financeiro",
+      "titulo": "Como lançar as guias de impostos (DAS, INSS, FGTS) de vários meses, inclusive os que já passaram?",
+      "tags": [
+        "guia",
+        "das",
+        "inss",
+        "fgts",
+        "imposto",
+        "lançar retroativo",
+        "meses passados",
+        "despesa fixa",
+        "despesa mensal",
+        "aluguel",
+        "contador",
+        "recorrente",
+        "lançamento em lote"
+      ],
+      "passos": [
+        "Acesse **Financeiro › Despesas por mês**.",
+        "Escolha a **Categoria** (ex.: **DAS do Simples Nacional**) e o **Fornecedor** que recebe (ex.: Receita Federal, Caixa para o FGTS).",
+        "💡 Se o órgão não estiver no cadastro, cadastre-o antes como fornecedor.",
+        "Escolha o **ano** nas setinhas e digite o **valor** de cada mês. Mês em branco não é lançado.",
+        "💡 Use **Repetir valor nos meses vazios** quando o valor é igual todo mês (aluguel, contador).",
+        "Para meses já pagos, marque **Já pago?** e confira a data em **Pago em**. O botão **Marcar vencidos como pagos** marca de uma vez todos os meses vencidos.",
+        "Se pagou com atraso, informe **Juros e multa**. Eles entram no DRE em Juros, separados do imposto.",
+        "Clique em **Lançar**. Cada mês vira uma conta a pagar com o mês de referência, que é o mês em que ela aparece no DRE.",
+        "✅ Se você repetir o lançamento, os meses que já existem para a mesma categoria e o mesmo fornecedor são pulados. Nada fica em dobro.",
+        "⚠️ Para os próximos meses, você pode lançar o ano inteiro em aberto e só dar a baixa quando pagar."
+      ]
+    },
+    {
+      "id": "nfse-ligar-nota-a-os",
+      "categoria": "nfse",
+      "titulo": "Emiti a nota avulsa ou fora do sistema, mas ela é de uma OS. Como ligo?",
+      "tags": [
+        "ligar à os",
+        "vincular nota",
+        "nota avulsa",
+        "nota sem os",
+        "conta em dobro",
+        "cobrança duplicada",
+        "dois títulos",
+        "emissor nacional",
+        "nota fora do sistema",
+        "juntar contas"
+      ],
+      "passos": [
+        "Acesse **Serviços › Notas fiscais de serviço** e abra a nota.",
+        "Se a nota está autorizada e sem OS, aparece o aviso com o botão **Ligar à OS**. Clique nele.",
+        "Procure a OS pelo número ou pelo nome do cliente e marque-a.",
+        "Deixe marcada a opção **Usar a conta a receber da venda da OS**: a conta que a nota criou é cancelada e fica valendo a conta da venda, com as parcelas dela.",
+        "Clique em **Ligar à OS**.",
+        "✅ A nota passa a aparecer na OS e na venda, a OS fica como faturada e o Financeiro fica com uma conta só.",
+        "💡 Se a venda da OS tinha a conta cancelada, a conta da nota passa a ser a da venda.",
+        "⚠️ Desmarcando a opção, as duas contas continuam. Aí cancele no **Financeiro** a que não vale, para não cobrar o cliente duas vezes."
+      ]
+    },
+    {
+      "id": "vendas-cancelar-venda-conta-receber",
+      "categoria": "vendas",
+      "titulo": "Como cancelar uma venda?",
+      "tags": [
+        "cancelar venda",
+        "desfazer venda",
+        "excluir venda",
+        "estornar venda",
+        "venda errada",
+        "refazer venda",
+        "conta a receber",
+        "título",
+        "os",
+        "orçamento"
+      ],
+      "passos": [
+        "Abra a venda. Venda de produto fica em **Vendas**; venda de serviço (gerada na OS) fica em **Serviços › Orçamentos de serviço**.",
+        "Clique em **Cancelar Venda**, no rodapé da tela da venda.",
+        "Na janela que abre, escolha o que fazer com a **conta a receber** da venda:",
+        "**Cancelar a conta junto com a venda**: use quando a venda não vai ser refeita. A cobrança some do Financeiro.",
+        "**Manter a conta e passar para a próxima venda**: use quando você vai refazer a venda da mesma OS ou do mesmo orçamento. A cobrança continua no Financeiro e passa sozinha para a nova venda, com o valor e as parcelas novas.",
+        "Clique em **Cancelar venda** para confirmar.",
+        "✅ Pronto: o estoque volta, e a OS ou o orçamento ficam livres para gerar a venda de novo.",
+        "⚠️ Se o cliente já pagou alguma parcela, a conta é sempre mantida. O pagamento passa para a nova venda e nada se perde.",
+        "⚠️ Venda com nota fiscal autorizada (NF-e ou NFS-e) não pode ser cancelada. Cancele a nota primeiro.",
+        "⚠️ Não cancele só a conta no **Financeiro** achando que cancela a venda. A venda continua valendo e a OS não deixa gerar outra."
+      ]
+    },
+    {
+      "id": "os-refazer-venda",
+      "categoria": "ordens-servico",
+      "titulo": "Gerei a venda da OS com erro. Como refaço?",
+      "tags": [
+        "refazer venda",
+        "venda errada",
+        "corrigir venda",
+        "valor errado",
+        "forma de pagamento errada",
+        "cancelar venda da os",
+        "gerar venda de novo",
+        "os"
+      ],
+      "passos": [
+        "Na OS, clique no botão verde **Ver venda nº** para abrir a venda.",
+        "💡 Se o erro for só no valor, no vencimento ou na forma de pagamento, nem precisa cancelar: clique em **Editar** na venda, corrija e salve. A conta a receber acompanha a mudança.",
+        "Para refazer do zero, clique em **Cancelar Venda** e escolha **Manter a conta e passar para a próxima venda**.",
+        "Volte para a OS e clique de novo em **Gerar Venda**.",
+        "✅ A nova venda nasce já com a conta a receber da anterior, atualizada com o valor e as parcelas novas. Nada fica duplicado no Financeiro.",
+        "⚠️ Se a venda já tem nota de serviço autorizada, cancele a nota antes de cancelar a venda."
+      ]
+    },
+    {
+      "id": "os-ja-tem-venda",
+      "categoria": "ordens-servico",
+      "titulo": "Aparece \"Esta OS já tem a venda de serviço\". O que faço?",
+      "tags": [
+        "já existe uma venda",
+        "já tem a venda",
+        "não deixa gerar venda",
+        "gerar venda bloqueado",
+        "os presa",
+        "erro gerar venda",
+        "venda de serviço",
+        "ver venda"
+      ],
+      "passos": [
+        "Essa mensagem quer dizer que a OS já foi vendida. Cada OS tem uma única venda de serviço, para o cliente não ser cobrado duas vezes.",
+        "Na OS, clique no botão verde **Ver venda nº** para abrir a venda.",
+        "Se a venda está certa, use ela mesma: é nela que fica o botão **Emitir NFS-e**.",
+        "Se a venda está errada, clique em **Cancelar Venda** nela. Depois volte para a OS e gere a venda de novo.",
+        "⚠️ Cancelar só a conta no **Financeiro** não libera a OS. É preciso cancelar a **venda**."
+      ]
+    },
+    {
+      "id": "nfse-emitir-da-venda-da-os",
+      "categoria": "nfse",
+      "titulo": "Gerei a venda da OS. Onde emito a nota de serviço?",
+      "tags": [
+        "emitir nfs-e",
+        "emitir nota de serviço",
+        "onde emitir nota",
+        "botão emitir nfs-e",
+        "nota da venda",
+        "nota da os",
+        "não acho o botão",
+        "faturar os",
+        "ver venda"
+      ],
+      "passos": [
+        "A nota de serviço de uma OS é emitida **a partir da venda** dessa OS.",
+        "Abra a OS. Depois que a venda é gerada, aparece na OS o botão verde **Ver venda nº** (com o número da venda). Clique nele.",
+        "Na tela da venda, clique em **Emitir NFS-e**. O sistema cria a nota já preenchida com o cliente, o valor e a descrição da OS.",
+        "Revise, clique em **Assinar DPS** e depois em **Enviar ao SEFIN**.",
+        "✅ A nota fica ligada à venda e à OS, e a conta a receber continua uma só.",
+        "💡 A venda também aparece em **Serviços › Orçamentos de serviço**.",
+        "⚠️ Não use **Nova NFS-e › NFS-e Avulsa** para um serviço que já tem venda. A nota avulsa gera outra conta a receber, e o cliente fica cobrado em dobro no Financeiro.",
+        "💡 Se a nota for rejeitada pela prefeitura, abra a nota pela própria venda (botão **Continuar NFS-e**), corrija o campo indicado e envie de novo. Não precisa criar outra nota."
+      ]
+    },
+    {
+      "id": "rh-esocial-organizacao",
+      "categoria": "rh",
+      "titulo": "Onde fica cada coisa na tela do eSocial?",
+      "tags": [
+        "eSocial",
+        "esocial",
+        "tela",
+        "cartões",
+        "onde fica",
+        "organização",
+        "enviar",
+        "consultar",
+        "primeiros passos",
+        "rejeitado",
+        "eventos",
+        "envios"
+      ],
+      "passos": [
+        "Acesse o menu **RH › eSocial**. A tela abre em cartões, separados em quatro grupos.",
+        "**Cadastro inicial**: **Empresa** (dados do empregador) e **Tabelas e rubricas**. São enviados uma vez e de novo só quando algo da empresa mudar.",
+        "**Pessoas**: **Trabalhadores** (admissão, dados pessoais, alteração e desligamento), **Sócios**, **Afastamentos** e **Exames (ASO)**.",
+        "**Todo mês**: **Folha do mês**, **Pagamentos**, **Fechamento do mês** e **13º salário**, nessa ordem. Aparecem depois da primeira admissão aceita.",
+        "**Acompanhamento**: **Envios e retornos** mostra todos os eventos, o que o eSocial respondeu e os lotes. Use os filtros **Pedem atenção** e **Rejeitados** para achar o que falta.",
+        "💡 Embaixo de cada cartão aparece a situação do momento, por exemplo \"2 a enviar\" ou \"1 rejeitado\". Em branco é o que pede atenção.",
+        "💡 Enquanto a empresa, as tabelas e as admissões não estão todas aceitas, o topo mostra os **Primeiros passos** na ordem certa. Clique no passo destacado para continuar.",
+        "✅ Gerou um evento em qualquer cartão? A barra do topo da mesma tela mostra quantos estão esperando: clique em **Enviar** e, na hora marcada pelo relógio, em **Consultar resultado**. Não precisa voltar ao início."
+      ]
+    },
+    {
+      "id": "fiscal-reforma-o-que-muda",
+      "categoria": "nfe",
+      "titulo": "O que muda nas minhas notas com a Reforma Tributária?",
+      "tags": [
+        "reforma tributária",
+        "IBS",
+        "CBS",
+        "o que muda",
+        "nota fiscal",
+        "CST",
+        "classificação",
+        "Simples Nacional",
+        "imposto novo",
+        "2027"
+      ],
+      "passos": [
+        "A Reforma troca, aos poucos, PIS, COFINS, ICMS e ISS por dois impostos novos: a **CBS** (federal) e o **IBS** (estados e municípios).",
+        "Cada produto da nota passa a levar uma **situação** (CST, ex.: 000 = tributação normal) e uma **classificação** de 6 números (ex.: 000001 = tributado integralmente), além do valor do IBS e da CBS.",
+        "O sistema faz a conta sozinho. Você só precisa dizer, uma vez, como cada tipo de produto é tributado: em **Fiscal › Classificação da reforma**.",
+        "Depois confira como a nota vai sair em **Fiscal › Conferência da reforma** — dá para simular qualquer nota numa data, sem gravar nada.",
+        "✅ Empresa do Simples Nacional: o IBS e a CBS da nota **não são imposto a mais**. São a parte do próprio DAS que vai para esses impostos; a nota só passa a mostrar.",
+        "💡 A data em que a sua empresa começa aparece no aviso azul da tela **Classificação da reforma**.",
+        "✅ O cálculo usa a calculadora oficial da Receita Federal, instalada junto com o sistema. Se ela estiver fora do ar, o sistema faz a mesma conta e avisa."
+      ]
+    },
+    {
+      "id": "fiscal-reforma-perguntas",
+      "categoria": "nfe",
+      "titulo": "Dúvidas comuns sobre IBS e CBS na nota fiscal",
+      "tags": [
+        "reforma tributária",
+        "IBS",
+        "CBS",
+        "dúvidas",
+        "perguntas",
+        "vou pagar mais",
+        "devolução",
+        "serviço",
+        "NFS-e",
+        "classificação errada"
+      ],
+      "passos": [
+        "**Vou pagar mais imposto?** No Simples, não: o valor mostrado já está dentro do DAS. No Lucro Presumido e Real, a CBS substitui o PIS e a COFINS — converse com o seu contador sobre o efeito no preço.",
+        "**Errei uma classificação. E agora?** Troque em **Fiscal › Classificação da reforma** a qualquer momento. Vale para as próximas notas; as já autorizadas não mudam.",
+        "**Um produto é diferente dos outros do mesmo NCM.** No cadastro do produto, em **Dados fiscais**, preencha **Classificação da reforma**. Vale só para ele.",
+        "**Produto sem classificação trava a nota?** Não. Sem classificação ele sai como tributação normal (000 / 000001).",
+        "**Preciso classificar os serviços?** Não nesta tela. A nota de serviço (NFS-e) tem os campos de IBS e CBS na própria nota.",
+        "**E a nota de devolução?** Por enquanto segue o cálculo anterior. A lei pede que a devolução repita a nota original; isso ficará automático numa próxima etapa.",
+        "**De onde vem a alíquota do Simples na nota?** Do faturamento dos últimos 12 meses (RBT12): o sistema acha a faixa, calcula a alíquota efetiva e separa a parte da CBS e a do IBS. Veja e ajuste em **Fiscal › Conferência da reforma**.",
+        "⚠️ Se faltar faturamento de algum mês no sistema, a alíquota fica menor que a do PGDAS-D. Informe em **Fiscal › Apuração do Simples › Receitas anteriores**."
+      ]
+    },
+    {
+      "id": "fiscal-conferencia-reforma",
+      "categoria": "nfe",
+      "titulo": "Como vejo o IBS e a CBS que vão sair na minha nota fiscal?",
+      "tags": [
+        "reforma tributária",
+        "IBS",
+        "CBS",
+        "Simples Nacional",
+        "alíquota efetiva",
+        "pCBSSN",
+        "pIBSSN",
+        "conferência",
+        "calculadora oficial",
+        "Receita Federal",
+        "2027",
+        "nota fiscal"
+      ],
+      "passos": [
+        "No menu, clique em **Fiscal** e abra o cartão **Conferência da reforma**.",
+        "No alto aparecem as **alíquotas do Simples para IBS e CBS** do mês escolhido: o sistema pega o faturamento dos últimos 12 meses (RBT12), acha a faixa do Anexo I, calcula a alíquota efetiva e aplica a parte que vai para a CBS e para o IBS.",
+        "Se o seu contador passar outro valor, clique em **Ajustar à mão**, digite as duas alíquotas e uma observação. Vale para todas as notas daquele mês. Para desfazer, clique em **Voltar ao cálculo**.",
+        "Em **Simular uma nota**, escolha uma nota já emitida e a data **Como se fosse emitida em** e clique em **Conferir**. Aparece item por item a classificação, a base, o IBS e a CBS novos e, para comparar, o cálculo antigo.",
+        "💡 A simulação não grava nada nem envia nada à SEFAZ. O selo verde **XML dentro do leiaute oficial** confirma que a nota passaria na validação do formato.",
+        "⚠️ Se a nota for de um mês sem faturamento lançado (meses sem notas no sistema), a alíquota fica menor que a do PGDAS-D. Informe a receita em **Receitas anteriores** na apuração do Simples.",
+        "✅ Os valores são calculados pela calculadora oficial da Receita Federal, instalada junto com o sistema. Se ela estiver fora do ar, o sistema faz a mesma conta sozinho e avisa."
+      ]
+    },
+    {
+      "id": "fiscal-classificacao-reforma",
+      "categoria": "nfe",
+      "titulo": "Como classifico meus produtos para a Reforma Tributária (IBS e CBS)?",
+      "tags": [
+        "reforma tributária",
+        "reforma",
+        "IBS",
+        "CBS",
+        "CST",
+        "cClassTrib",
+        "classificação tributária",
+        "classificação da reforma",
+        "NCM",
+        "alíquota reduzida",
+        "anexo",
+        "LC 214",
+        "calculadora",
+        "Receita Federal"
+      ],
+      "passos": [
+        "No menu, clique em **Fiscal** e abra o cartão **Classificação da reforma**. Aparece uma linha para cada NCM dos seus produtos ativos, com quantos produtos usam o NCM e quanto foi vendido nos últimos 12 meses.",
+        "Cada linha tem uma situação: **Sugestão pronta** (o sistema já sabe o que sugerir), **Conferir** (precisa da sua decisão) ou **Classificado** (já definido).",
+        "Para as sugestões prontas, marque as linhas (ou a caixa do cabeçalho para marcar todas) e clique em **Aceitar sugestões marcadas**. A sugestão vem do que o seu fornecedor usou na nota de compra ou, se o NCM não aparece em nenhum anexo de redução da lei, da **tributação integral** (CST 000, classificação 000001).",
+        "Nas linhas **Conferir**, clique na linha para abrir. O NCM aparece num anexo da lei com redução, mas só para um produto específico (ex.: o NCM de filtros aparece só para filtro hospitalar). Leia o texto em **Vale só para** e clique em **Usar esta** apenas se o seu produto for exatamente aquilo; senão, clique em **Usar integral**.",
+        "Para escolher outra classificação, abra a linha, busque em **Outra classificação** pelo código ou por uma palavra (ex.: alimentos, saúde, agro) e clique em **Salvar**.",
+        "Se um produto for diferente dos outros do mesmo NCM, abra o cadastro do produto e preencha **Classificação da reforma** em **Dados fiscais**. Deixe vazio para seguir a do NCM.",
+        "⚠️ Produto sem NCM não aparece nessa tela. O NCM costuma entrar sozinho quando você importa a nota de compra; o aviso no alto mostra só os produtos sem NCM que já foram vendidos nos últimos 12 meses.",
+        "💡 O aviso azul do alto da tela mostra a partir de que data a classificação vai nas notas da sua empresa. Antes dessa data as notas saem como hoje, mas vale a pena já deixar tudo classificado.",
+        "✅ A tabela de classificações usada é a oficial da Receita Federal; a versão aparece no aviso azul do alto da tela.",
+        "💡 Exemplo: o NCM de filtros (8421.29.90) aparece na lei com desconto só para filtro hospitalar. Filtro de máquina, com o mesmo NCM, é tributado normalmente — escolha **Usar integral**."
+      ]
+    },
+    {
+      "id": "produtos-como-calcula-preco",
+      "categoria": "produtos",
+      "titulo": "Como o sistema calcula o preço de venda?",
+      "tags": [
+        "preço de venda",
+        "margem",
+        "lucro",
+        "ipi",
+        "frete",
+        "custo",
+        "recalcular preços",
+        "cálculo"
+      ],
+      "passos": [
+        "O sistema começa pelo **Preço de Custo** e soma o **IPI (%)** e o **Custo adicional**.",
+        "Sobre esse valor, soma o **Frete (%)**.",
+        "Por fim, multiplica pela **Margem de lucro**.",
+        "Exemplo: custo de R$ 100,00 com IPI de 5,20% dá R$ 105,20. Com frete de 10%, dá R$ 115,72. Com margem 1,7, o preço fica em R$ 196,72.",
+        "💡 Se o **Frete** ou a **Margem de lucro** do produto estiver em branco, o sistema usa o valor de **Configurações › Minha Empresa**.",
+        "✅ A entrada de uma compra usa essa mesma conta para atualizar o preço.",
+        "⚠️ O botão **Recalcular preços** aplica a margem e o frete da empresa a todos os produtos ativos, mesmo aos que têm valores próprios. Serviços não mudam."
+      ]
+    },
+    {
+      "id": "produtos-historico",
+      "categoria": "produtos",
+      "titulo": "Como ver tudo o que entrou e saiu de um produto?",
+      "tags": [
+        "histórico",
+        "movimento",
+        "entrada",
+        "saída",
+        "ajuste",
+        "inventário",
+        "quem alterou o estoque"
+      ],
+      "passos": [
+        "Acesse o menu **Cadastros › Produtos** e encontre o produto.",
+        "Clique em **Histórico**.",
+        "A lista mostra vendas, compras, devoluções, ajustes, inventários, produção, requisições e rotas.",
+        "💡 Nos ajustes e inventários aparecem também o motivo e quem fez.",
+        "⚠️ Produção e rotas aparecem somente a partir desta atualização. O que foi feito antes não entra na lista."
+      ]
+    },
+    {
+      "id": "clientes-bloquear-inativar-excluir",
+      "categoria": "clientes",
+      "titulo": "Qual a diferença entre bloquear, inativar e excluir um cliente?",
+      "tags": [
+        "bloquear cliente",
+        "inativar",
+        "excluir cliente",
+        "apagar cliente",
+        "cliente bloqueado",
+        "desbloquear",
+        "reativar",
+        "fornecedor"
+      ],
+      "passos": [
+        "Acesse o menu **Cadastros › Clientes** e abra as ações do cliente.",
+        "**Bloquear**: o cliente continua aparecendo nas buscas, mas o sistema não deixa fazer venda, NF-e nem NFS-e para ele. Informe o motivo: ele aparece na mensagem para quem tentar vender.",
+        "**Inativar**: o cliente some das buscas de venda, orçamento, ordem de serviço e notas. O histórico continua guardado.",
+        "**Excluir**: só funciona para cadastro sem nenhum movimento. Se houver venda, conta, nota ou OS, o sistema mostra o que está ligado; nesse caso use **Inativar**.",
+        "💡 Para voltar a vender, use **Ativar** no cadastro.",
+        "⚠️ Bloquear, inativar e reativar ficam com o administrador, ou com quem a empresa liberar em Permissões."
+      ]
+    },
+    {
+      "id": "compras-editar-excluir-financeiro",
+      "categoria": "compras",
+      "titulo": "O que acontece com a conta a pagar quando edito ou excluo uma compra?",
+      "tags": [
+        "editar compra",
+        "excluir compra",
+        "apagar compra",
+        "conta a pagar",
+        "trocar fornecedor",
+        "mudar vencimento",
+        "mudar parcelas"
+      ],
+      "passos": [
+        "Acesse o menu **Compras › Notas de compra** e abra a compra.",
+        "Ao trocar o **Fornecedor** ou o número da nota, a conta a pagar acompanha e as parcelas continuam como estão.",
+        "Ao mudar o **Nº de Parcelas** ou o **1º Vencimento**, as parcelas da conta são refeitas.",
+        "⚠️ Se alguma parcela já foi paga, não dá mais para mudar parcelas e vencimento, nem excluir a compra. Se o pagamento foi lançado por engano, estorne a baixa primeiro.",
+        "⚠️ Itens, quantidades e preços não mudam depois que a compra entrou no estoque: na edição eles aparecem só para leitura. Para corrigir, exclua a compra e lance de novo, ou faça uma **devolução**.",
+        "💡 Valor já abatido por **devolução** continua abatido depois da edição.",
+        "Ao excluir, o estoque dos produtos volta e o custo e o preço voltam aos da compra anterior do mesmo produto. Se parte da mercadoria já foi vendida e o estoque ficar negativo, o sistema avisa para você conferir o saldo."
+      ]
+    },
+    {
+      "id": "relatorios-dre-sem-categoria",
+      "categoria": "relatorios",
+      "titulo": "O DRE mostra contas sem categoria. Como arrumo?",
+      "tags": [
+        "sem categoria",
+        "classificar",
+        "dre incompleto",
+        "despesas sem categoria",
+        "aviso dre",
+        "reclassificar",
+        "trocar categoria"
+      ],
+      "passos": [
+        "No **Resultado (DRE)**, no aviso amarelo, clique em **Classificar**.",
+        "Abre a lista das contas sem categoria. Em cada uma, escolha a categoria certa no campo logo abaixo dela.",
+        "✅ A categoria é salva na hora. Ao fechar a lista, o DRE é recalculado.",
+        "💡 Você pode trocar a categoria de qualquer conta: clique num valor do DRE para abrir os lançamentos e escolha outra categoria.",
+        "⚠️ Contas a receber avulsas sem categoria ficam fora do DRE. Se forem venda, serviço ou outra receita, classifique para entrarem na receita."
+      ]
+    },
+    {
+      "id": "clientes-importar-planilha",
+      "categoria": "clientes",
+      "titulo": "Como trago os clientes do meu sistema antigo de uma vez?",
+      "tags": [
+        "importar",
+        "importação",
+        "planilha",
+        "excel",
+        "xlsx",
+        "lista de clientes",
+        "sistema antigo",
+        "migrar",
+        "migração",
+        "trazer clientes",
+        "cadastro em massa",
+        "carga inicial"
+      ],
+      "passos": [
+        "Acesse o menu **Cadastros › Clientes** e clique em **Importar planilha**.",
+        "Exporte a lista de clientes do sistema antigo em Excel (.xlsx ou .xls). A 1ª linha precisa ter os títulos das colunas, como **Nome**, **CPF**, **CNPJ**, **Endereço**, **Número**, **Bairro**, **Cidade**, **Estado** e **CEP**.",
+        "Clique em **Escolher planilha**. O sistema lê o arquivo e mostra cada cliente com a situação: **Será importado**, **Já cadastrado**, **Repetido**, **Sem CPF/CNPJ**, **CPF/CNPJ inválido** ou **Sem CEP**.",
+        "Clique nas etiquetas no alto da lista para ver só um grupo. A coluna **Observação** explica o motivo de cada um.",
+        "Confira e clique em **Importar**. Só os marcados como **Será importado** entram no cadastro.",
+        "✅ No fim aparece quantos clientes foram importados. Se algum der problema, o motivo aparece na linha dele, e os outros são gravados normalmente.",
+        "💡 Clientes sem CPF/CNPJ ou sem CEP não entram. Cadastre esses pelo botão **Novo**, porque o CPF/CNPJ e o CEP são obrigatórios para emitir nota.",
+        "💡 A **IE** e o **Indicador da IE** (contribuinte, isento ou não contribuinte) vêm como estão na planilha.",
+        "⚠️ Clientes que já estão no cadastro não são alterados pela importação."
+      ]
+    },
+    {
+      "id": "clientes-indicador-ie-nao-contribuinte",
+      "categoria": "clientes",
+      "titulo": "Meu cliente tem Inscrição Estadual mas não é contribuinte. Como cadastro?",
+      "tags": [
+        "inscrição estadual",
+        "IE",
+        "indicador da IE",
+        "não contribuinte",
+        "contribuinte isento",
+        "isento",
+        "contribuinte do ICMS",
+        "construtora",
+        "prestador de serviço",
+        "consumidor final",
+        "rejeição 805",
+        "indIEDest"
+      ],
+      "passos": [
+        "Acesse o menu **Cadastros › Clientes** e abra o cliente em **Editar**.",
+        "Em **Inscrição Estadual**, deixe o número da IE do cliente.",
+        "Em **Indicador da IE**, escolha **Não contribuinte**. Use **Contribuinte do ICMS** só para quem compra para revender ou industrializar e tem IE.",
+        "Clique em **Salvar**.",
+        "✅ Na nota fiscal, o cliente sai como não contribuinte e consumidor final, sem a IE, mesmo com ela no cadastro.",
+        "💡 Isso é comum em construtoras e prestadores de serviço, que têm IE mas compram só para uso próprio.",
+        "💡 **Contribuinte isento** vale para quem é dispensado de ter IE. Em Goiás, São Paulo, Minas e outros estados a nota não aceita esse código, então o sistema manda como não contribuinte.",
+        "⚠️ Para **Contribuinte do ICMS**, a IE é obrigatória."
+      ]
+    },
+    {
+      "id": "nfe-inutilizar-numeracao",
+      "categoria": "nfe",
+      "titulo": "Ficou número de nota sem usar. Como inutilizo?",
+      "tags": [
+        "inutilizar",
+        "inutilização",
+        "numeração",
+        "número pulado",
+        "buraco na numeração",
+        "nota rejeitada",
+        "nota descartada",
+        "sequência",
+        "SEFAZ",
+        "numero sem nota"
+      ],
+      "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e clique em **Numeração**.",
+        "Em **Números sem nota**, aparecem os números que ficaram sem nota autorizada.",
+        "⚠️ Antes de inutilizar, confira no portal da SEFAZ se nenhum desses números foi autorizado. A inutilização é definitiva.",
+        "Clique na faixa que quer inutilizar. Os campos **Número inicial** e **Número final** se preenchem sozinhos.",
+        "Escreva o **Motivo**, com pelo menos 15 caracteres. Exemplo: numeração não utilizada por falha na emissão.",
+        "Clique em **Inutilizar na SEFAZ**.",
+        "✅ Aceita a inutilização, o protocolo aparece em **Inutilizações feitas** e a faixa sai da lista.",
+        "💡 A regra da NF-e manda inutilizar o número sem uso até o dia 10 do mês seguinte.",
+        "💡 Nota rejeitada que você descarta deixa o número sem uso. Ele aparece nesta tela para inutilizar."
+      ]
+    },
+    {
+      "id": "nfe-venda-internet-marketplace",
+      "categoria": "nfe",
+      "titulo": "Como emito a nota de uma venda pela internet ou pelo Mercado Livre?",
+      "tags": [
+        "internet",
+        "site",
+        "marketplace",
+        "Mercado Livre",
+        "intermediador",
+        "presença do comprador",
+        "venda online",
+        "loja virtual",
+        "plataforma"
+      ],
+      "passos": [
+        "Acesse o menu **Fiscal › Notas fiscais de produto** e abra a nota em edição.",
+        "Na seção **Dados da Venda — Indicador de Presença**, em **Indicador de presença**, escolha **Operação não presencial, pela Internet**.",
+        "Em **Como a operação ocorreu**, escolha se a venda foi no seu próprio site ou em site ou plataforma de terceiros (marketplace).",
+        "Se foi em marketplace, preencha o **CNPJ do site ou plataforma** e a **Identificação da sua loja na plataforma**.",
+        "Salve e transmita a nota.",
+        "⚠️ Sem o CNPJ e a identificação da loja, a venda em marketplace não é transmitida.",
+        "💡 Venda presencial não leva marketplace na nota."
       ]
     }
   ]
