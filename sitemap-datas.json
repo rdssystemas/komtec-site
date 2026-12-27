@@ -27,6 +27,18 @@
   "hash": "0236ab10d321b746",
   "data": "2026-12-15"
  },
+ "/informacoes/retificacao-esocial-gera-multa": {
+  "hash": "188df28b4feff00f",
+  "data": "2026-12-27"
+ },
+ "/informacoes/como-reabrir-folha-pagamento-esocial-s1298": {
+  "hash": "885086b6f9134942",
+  "data": "2026-12-27"
+ },
+ "/informacoes/como-informar-remuneracao-esocial-manualmente": {
+  "hash": "dab69f6a08b17b9f",
+  "data": "2026-12-27"
+ },
  "/informacoes/como-classificar-produtos-reforma-tributaria-ibs-cbs": {
   "hash": "d50fc1422d970ca1",
   "data": "2026-12-27"
@@ -1536,11 +1548,11 @@
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-excluir-evento": {
-  "hash": "c10372c6a72d1cca",
+  "hash": "0fbdd79e2c3eb141",
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-folha-mes": {
-  "hash": "17b1210ec42a2ca2",
+  "hash": "659c330386884e1a",
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-pagamentos": {
@@ -1548,7 +1560,7 @@
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-fechamento": {
-  "hash": "a74c2bf190d9fa4b",
+  "hash": "f10400ac82027328",
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-codigo-cbo": {

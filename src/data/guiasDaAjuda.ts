@@ -9,8 +9,9 @@ const MAPA: Record<string, string> = {
   'fiscal-conferencia-reforma': 'ibs-cbs-simples-nacional-nota-fiscal-2027',
   'nfe-configurar-ibs-cbs-reforma-tributaria': 'cst-cclasstrib-ibs-cbs-o-que-e',
   'rh-esocial-retificar-folha': 'como-retificar-folha-pagamento-esocial-s1200',
-  'rh-esocial-folha-mes': 'como-retificar-folha-pagamento-esocial-s1200',
-  'rh-esocial-fechamento': 'como-retificar-folha-pagamento-esocial-s1200',
+  'rh-esocial-folha-mes': 'como-informar-remuneracao-esocial-manualmente',
+  'rh-esocial-fechamento': 'como-reabrir-folha-pagamento-esocial-s1298',
+  'rh-esocial-excluir-evento': 'retificacao-esocial-gera-multa',
 };
 
 export function guiaDaAjuda(artigoId: string): { slug: string; titulo: string } | null {

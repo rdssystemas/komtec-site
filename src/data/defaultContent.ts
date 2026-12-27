@@ -291,6 +291,179 @@ export interface InformacoesContent {
 export const DEFAULT_INFORMACOES: InformacoesContent = {
   items: [
     {
+      slug: "retificacao-esocial-gera-multa",
+      titulo: "Retificação no eSocial gera multa? Quando há penalidade e como evitar",
+      resumo: "Corrigir um evento no eSocial não gera multa por si só. Veja de onde vêm as multas de verdade (atraso, omissão e imposto pago a menor), quanto custam e como corrigir sem prejuízo.",
+      categoria: "RH",
+      data: "Dezembro de 2026",
+      tempoLeitura: "6 min de leitura",
+      imagem: "/guia-esocial-multa-retificacao.webp",
+      conteudo: `## Resposta curta: retificar não dá multa
+
+Retificar um evento no eSocial é o caminho previsto para corrigir uma informação enviada errada. O simples envio da retificação não gera multa. Pelo contrário: corrigir rápido, antes de uma fiscalização, é a melhor forma de evitar penalidade.
+
+O que pode gerar multa é outra coisa: o atraso no envio, a falta de envio (omissão) ou a diferença de imposto que aparece depois da correção.
+
+## De onde vêm as multas de verdade
+
+- Admissão informada fora do prazo: o registro do empregado é exigido pela CLT. A falta de registro tem multa prevista no art. 47 da CLT (R$ 3.000,00 por empregado, ou R$ 800,00 para microempresa e empresa de pequeno porte).
+- Dados do empregado não informados: o art. 47-A da CLT prevê multa de R$ 600,00 por empregado prejudicado.
+- Eventos de saúde e segurança do trabalho fora do prazo: por exemplo, a comunicação de acidente de trabalho (CAT, evento S-2210) tem prazo curto e multa prevista na legislação previdenciária.
+- Folha que aumenta o imposto depois do vencimento: quando a retificação aumenta as contribuições de um mês já vencido, a diferença precisa ser paga com juros e multa de mora.
+- DCTFWeb entregue fora do prazo: a declaração que nasce do fechamento da folha tem multa por atraso na entrega.
+
+Repare que em todos os casos a multa vem do atraso, da omissão ou do imposto pago a menor, e não do ato de retificar.
+
+## Quando a retificação mexe no imposto
+
+Se a correção muda o valor das contribuições (INSS, por exemplo), depois do fechamento do mês o sistema gera de novo as informações que alimentam a DCTFWeb. Aí existem dois cenários:
+
+- Correção antes do vencimento da guia: transmita a DCTFWeb de novo e pague a guia correta, sem acréscimos.
+- Correção depois do vencimento: a diferença a pagar vai com juros e multa de mora. Se a correção diminui o imposto, o valor pago a mais pode ser compensado ou restituído, conforme orientação do seu contador.
+
+## Como corrigir sem prejuízo
+
+- Corrija assim que perceber o erro. Quanto antes, menor a chance de atraso e de acréscimos.
+- Retifique o evento certo (por exemplo, o S-1200 para a folha) em vez de excluir e mandar de novo.
+- Se o mês já foi fechado, reabra (S-1298), corrija e feche de novo (S-1299).
+- Confira se a DCTFWeb precisa ser transmitida de novo e se há guia complementar.
+- Guarde o motivo da correção. Ele ajuda numa eventual fiscalização.
+
+## Como fazer no ERP KomTec Pro
+
+No ERP KomTec Pro, as correções do eSocial ficam no módulo RH › eSocial. O sistema monta a retificação ligada ao recibo do envio original, avisa quando é preciso reabrir o mês ou ajustar o pagamento (S-1210) e mostra o que mudou antes de enviar. Assim a correção sai no evento certo e na hora certa.`,
+      perguntas: [
+        { pergunta: "Retificar um evento no eSocial gera multa?", resposta: "Não. A retificação é o caminho previsto para corrigir uma informação. As multas vêm do atraso, da omissão ou do imposto pago a menor, e não do ato de corrigir." },
+        { pergunta: "Qual a multa por não registrar o empregado no eSocial?", resposta: "O art. 47 da CLT prevê R$ 3.000,00 por empregado não registrado, ou R$ 800,00 para microempresa e empresa de pequeno porte." },
+        { pergunta: "Corrigi a folha depois do vencimento da guia. O que acontece?", resposta: "Se a correção aumentou as contribuições, a diferença deve ser paga com juros e multa de mora, depois de transmitir a DCTFWeb de novo." },
+        { pergunta: "É melhor excluir o evento e mandar de novo?", resposta: "Na maioria dos casos, não. Retificar mantém o vínculo com o recibo original. A exclusão (S-3000) é para o evento que não deveria ter sido enviado." },
+      ],
+      fontes: [
+        { label: "Consolidação das Leis do Trabalho, arts. 47 e 47-A (Planalto)", url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm" },
+        { label: "Manual de Orientação do eSocial (gov.br)", url: "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais" },
+        { label: "DCTFWeb (Receita Federal)", url: "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/dctfweb" },
+      ],
+      aviso: "Este guia tem caráter informativo e não substitui a orientação do seu contador. Os valores de multa citados seguem a CLT vigente em dezembro de 2026.",
+      publicado: true,
+    },
+    {
+      slug: "como-reabrir-folha-pagamento-esocial-s1298",
+      titulo: "Como reabrir a folha de pagamento no eSocial (S-1298): passo a passo",
+      resumo: "O mês já foi fechado e você precisa corrigir a folha? Veja quando usar o evento S-1298 (reabertura), o que muda na DCTFWeb e como fechar de novo com o S-1299.",
+      categoria: "RH",
+      data: "Dezembro de 2026",
+      tempoLeitura: "5 min de leitura",
+      imagem: "/guia-esocial-reabrir-folha.webp",
+      conteudo: `## Por que a folha precisa ser reaberta
+
+Quando a folha do mês é fechada no eSocial, com o evento S-1299, os eventos periódicos daquele período ficam travados: remuneração (S-1200), pagamentos (S-1210) e outros. É esse fechamento que gera as informações da DCTFWeb e a guia de recolhimento.
+
+Se depois disso você descobre um erro, não dá para mandar a correção direto. Primeiro é preciso reabrir o período com o evento S-1298.
+
+## Quando usar o S-1298
+
+- Para retificar a remuneração (S-1200) de um mês já fechado.
+- Para incluir um trabalhador que ficou fora da folha.
+- Para corrigir pagamentos (S-1210) já fechados.
+- Para ajustar outras informações periódicas daquele mês.
+
+## Passo a passo
+
+- Envie o S-1298 informando o período que será reaberto. Para a folha mensal, informe o mês e o ano; para o 13º salário, o ano.
+- Aguarde o retorno de sucesso do eSocial.
+- Faça as correções: retificações do S-1200, do S-1210 ou inclusão de eventos que faltavam.
+- Envie o S-1299 para fechar o período de novo.
+- Confira a DCTFWeb gerada pelo novo fechamento e transmita, se for o caso.
+
+## O que muda na DCTFWeb
+
+O novo fechamento gera de novo as informações das contribuições do mês. A DCTFWeb daquele período precisa ser transmitida outra vez. Se o valor aumentou e a guia já venceu, a diferença vai com juros e multa de mora. Se diminuiu, converse com o seu contador sobre compensação ou restituição.
+
+## Cuidados
+
+- Reabrir não apaga nada. Os eventos enviados continuam lá, até você retificar.
+- Não esqueça de fechar de novo. Período reaberto e não fechado deixa a DCTFWeb pendente.
+- Reabra só o período que precisa de correção.
+- Se o erro está no cadastro do trabalhador (salário, função, dados pessoais), corrija também o evento de cadastro. Senão, o erro volta no mês seguinte.
+
+## Como fazer no ERP KomTec Pro
+
+No ERP KomTec Pro, a reabertura fica no cartão Fechamento do mês, dentro de RH › eSocial. Clique em Reabrir o mês e o sistema envia o S-1298. Depois das correções, o mesmo cartão fecha o período de novo com o S-1299. O sistema avisa quando um pagamento já informado precisa de ajuste antes da retificação.`,
+      perguntas: [
+        { pergunta: "O que é o evento S-1298 do eSocial?", resposta: "É a reabertura dos eventos periódicos de um período já fechado. Ele permite corrigir a folha (S-1200), os pagamentos (S-1210) e outras informações daquele mês." },
+        { pergunta: "Preciso reabrir a folha para retificar o S-1200?", resposta: "Sim, se o mês já foi fechado com o S-1299. Com o mês aberto, a retificação pode ser enviada direto." },
+        { pergunta: "Depois de reabrir, o que preciso fazer?", resposta: "Fazer as correções e fechar o período de novo com o S-1299. O novo fechamento gera de novo as informações da DCTFWeb, que precisa ser transmitida outra vez." },
+        { pergunta: "Reabrir a folha gera multa?", resposta: "Não. A reabertura é só o caminho para corrigir. Multa pode haver se a correção aumentar o imposto depois do vencimento (juros e multa de mora sobre a diferença)." },
+      ],
+      fontes: [
+        { label: "Manual de Orientação do eSocial (gov.br)", url: "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais" },
+        { label: "Documentação técnica do eSocial (gov.br)", url: "https://www.gov.br/esocial/pt-br/documentacao-tecnica" },
+      ],
+      aviso: "Este guia tem caráter informativo e não substitui a orientação do seu contador. Os procedimentos seguem o leiaute S-1.3 do eSocial.",
+      publicado: true,
+    },
+    {
+      slug: "como-informar-remuneracao-esocial-manualmente",
+      titulo: "Como informar a remuneração no eSocial manualmente (S-1200): passo a passo",
+      resumo: "Sem sistema de folha? Veja como informar a remuneração do trabalhador direto no portal do eSocial: rubricas, folha do mês, pagamentos e fechamento — e quando vale a pena automatizar.",
+      categoria: "RH",
+      data: "Dezembro de 2026",
+      tempoLeitura: "6 min de leitura",
+      imagem: "/guia-esocial-remuneracao-manual.webp",
+      conteudo: `## Dá para fazer sem sistema?
+
+Dá. O próprio eSocial tem um portal na internet (o módulo web) em que o empregador informa os dados da folha sem precisar de um sistema próprio. É uma opção comum para empresas com poucos empregados. Mas tudo é digitado à mão, trabalhador por trabalhador, todo mês.
+
+## Antes de começar
+
+- Acesse o portal do eSocial com certificado digital ou com a conta gov.br, conforme o tipo de empregador.
+- Tenha a tabela de rubricas cadastrada (evento S-1010). Rubrica é cada tipo de valor da folha: salário, hora extra, adicional, desconto de INSS, vale-transporte. Cada rubrica diz se incide INSS, FGTS e imposto de renda.
+- Os trabalhadores precisam estar admitidos no eSocial (evento S-2200).
+
+## Passo 1: informe a remuneração do mês (S-1200)
+
+No portal, vá até a área de folha de pagamento, escolha o mês (período de apuração) e o trabalhador. Inclua a remuneração informando cada rubrica e o valor. Confira as bases de cálculo que o portal mostra e salve.
+
+Repita para cada trabalhador. Um trabalhador que recebeu no mês e ficou sem remuneração informada fica de fora das contribuições.
+
+## Passo 2: informe os pagamentos (S-1210)
+
+Informe a data e o valor efetivamente pagos a cada trabalhador. O pagamento fica ligado à remuneração do mês e é usado, por exemplo, para o imposto de renda retido.
+
+## Passo 3: feche a folha (S-1299)
+
+Depois de informar todos os trabalhadores, feche a folha do mês. O fechamento consolida as contribuições e gera as informações da DCTFWeb, de onde sai a guia de recolhimento (DARF).
+
+## Erros comuns no preenchimento manual
+
+- Rubrica cadastrada com incidência errada: o INSS ou o FGTS saem errados em todos os meses.
+- Esquecer um trabalhador ou um valor do mês, como hora extra ou adicional.
+- Informar o pagamento numa data diferente da real.
+- Fechar a folha antes de conferir as bases de cálculo.
+
+Se precisar corrigir depois do fechamento, reabra o período (S-1298), retifique e feche de novo.
+
+## Quando vale a pena automatizar
+
+O preenchimento manual funciona, mas cada mês exige digitar tudo de novo, e o risco de erro cresce com o número de trabalhadores. Um sistema de folha calcula as rubricas, gera os eventos com os valores certos e mantém o histórico para retificações.
+
+## Como fazer no ERP KomTec Pro
+
+No ERP KomTec Pro, o módulo RH calcula a folha do mês a partir do cadastro dos funcionários e do movimento do mês (horas extras, faltas, benefícios). Em RH › eSocial, o cartão Folha do mês envia o S-1200 de cada funcionário; o cartão Pagamentos envia o S-1210; e o Fechamento do mês envia o S-1299. Nada é digitado duas vezes, e as correções saem como retificação ligada ao envio original.`,
+      perguntas: [
+        { pergunta: "Posso informar a folha no eSocial sem sistema?", resposta: "Sim. O eSocial tem um portal na internet em que o empregador informa remuneração, pagamentos e fecha a folha, digitando os dados de cada trabalhador." },
+        { pergunta: "O que preciso ter antes de informar a remuneração?", resposta: "A tabela de rubricas cadastrada (S-1010) e os trabalhadores admitidos no eSocial (S-2200)." },
+        { pergunta: "Qual a diferença entre S-1200 e S-1210?", resposta: "O S-1200 informa a remuneração do mês, rubrica por rubrica. O S-1210 informa a data e o valor efetivamente pagos ao trabalhador." },
+        { pergunta: "Depois de informar a remuneração, o que falta?", resposta: "Informar os pagamentos (S-1210) e fechar a folha (S-1299), que gera as informações da DCTFWeb e a guia de recolhimento." },
+      ],
+      fontes: [
+        { label: "Portal do eSocial (gov.br)", url: "https://www.gov.br/esocial/pt-br" },
+        { label: "Manual de Orientação do eSocial (gov.br)", url: "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais" },
+      ],
+      aviso: "Este guia tem caráter informativo e não substitui a orientação do seu contador. Os nomes dos menus do portal do eSocial podem mudar; os eventos seguem o leiaute S-1.3.",
+      publicado: true,
+    },
+    {
       slug: "como-classificar-produtos-reforma-tributaria-ibs-cbs",
       titulo: "Como classificar produtos na Reforma Tributária (IBS e CBS): guia prático para 2027",
       resumo: "Passo a passo para definir o CST e a classificação tributária (cClassTrib) de cada produto na Reforma Tributária: por onde começar, como usar o NCM, quando o produto tem redução e os erros mais comuns.",
