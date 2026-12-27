@@ -68,6 +68,22 @@ export function InformacaoDetalhe({ content, slug }: Props) {
           <article className="max-w-2xl">
             <ConteudoMarkdown texto={artigo.conteudo} />
 
+            {artigo.perguntas && artigo.perguntas.length > 0 && (
+              <section className="mt-12">
+                <h2 className="text-2xl font-bold text-gray-900 mb-5">Perguntas frequentes</h2>
+                <div className="space-y-3">
+                  {artigo.perguntas.map((q, i) => (
+                    <details key={i} className="group border border-gray-200 rounded-lg p-4 open:bg-orange-50/40">
+                      <summary className="cursor-pointer font-semibold text-gray-900 list-none flex justify-between gap-4">
+                        {q.pergunta}<span className="text-orange-600 group-open:rotate-45 transition-transform">+</span>
+                      </summary>
+                      <p className="mt-3 text-gray-700 leading-relaxed">{q.resposta}</p>
+                    </details>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {artigo.aviso && (
               <div className="mt-10 border border-amber-200 bg-amber-50 rounded-lg p-4 text-sm text-amber-800">
                 {artigo.aviso}

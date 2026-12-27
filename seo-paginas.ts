@@ -12,6 +12,7 @@ import { DEFAULT_INFORMACOES } from './src/data/defaultContent';
 import { DEFAULT_DICAS } from './src/data/dicasContent';
 import { AJUDA_CONTENT } from './src/data/ajudaContent';
 import { artigosRelacionados } from './src/data/ajudaRelacionados';
+import { guiaDaAjuda } from './src/data/guiasDaAjuda';
 
 const SITE = 'https://erpkomtec.com.br';
 
@@ -90,11 +91,14 @@ function paginas(): Pagina[] {
     const cam: [string, string][] = [['Início', '/'], ['Central de Informações', '/informacoes'], [a.titulo, `/informacoes/${a.slug}`]];
     lista.push({ rota: `/informacoes/${a.slug}`, titulo: `${a.titulo} — ERP KomTec Pro`, descricao: textoCurto(a.resumo), imagem: a.imagem, artigo: true,
       corpo: `<main>${migalhas(cam)}<article><h1>${esc(a.titulo)}</h1><p>${inline(a.resumo)}</p>${mdHtml(a.conteudo)}`
+        + (a.perguntas?.length ? `<h2>Perguntas frequentes</h2>${a.perguntas.map(q => `<h3>${esc(q.pergunta)}</h3><p>${inline(q.resposta)}</p>`).join('')}` : '')
         + (a.fontes?.length ? `<h2>Fontes</h2><ul>${a.fontes.map(f => `<li><a href="${attr(f.url)}">${esc(f.label)}</a></li>`).join('')}</ul>` : '')
         + `</article></main>`,
       jsonLd: [{ '@context': 'https://schema.org', '@type': 'Article', headline: a.titulo, description: textoCurto(a.resumo, 300),
         datePublished: dataIso(a.data), author: { '@type': 'Organization', name: 'KomTec' }, publisher: { '@type': 'Organization', name: 'KomTec' },
-        mainEntityOfPage: SITE + `/informacoes/${a.slug}` }, breadcrumbLd(cam)] });
+        mainEntityOfPage: SITE + `/informacoes/${a.slug}` }, breadcrumbLd(cam),
+        ...(a.perguntas?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage',
+          mainEntity: a.perguntas.map(q => ({ '@type': 'Question', name: q.pergunta, acceptedAnswer: { '@type': 'Answer', text: q.resposta } })) }] : [])] });
   }
 
   for (const m of DEFAULT_DICAS.modulos) {
@@ -132,6 +136,7 @@ function paginas(): Pagina[] {
         + relacionados.map(r => `<li><a href="/ajuda/${r.categoria}/${r.id}">${esc(r.titulo)}</a></li>`).join('') + `</ul></section>`;
       lista.push({ rota: `/ajuda/${c.id}/${a.id}`, titulo: `${a.titulo} — Ajuda ERP KomTec Pro`, descricao: textoCurto(a.passos.join(' ')), artigo: true,
         corpo: `<main>${migalhas(cam)}<article><h1>${esc(a.titulo)}</h1><ol>${passos.map(x => `<li>${x.html}</li>`).join('')}</ol>`
+          + ((g => g ? `<p><strong>Guia completo:</strong> <a href="/informacoes/${g.slug}">${esc(g.titulo)}</a></p>` : '')(guiaDaAjuda(a.id)))
           + `<p>Passo a passo do ERP KomTec Pro, sistema de gestão online com ${esc(c.label.toLowerCase())}. <a href="/">Conheça o sistema</a>.</p></article>${vejaTambem}</main>`,
         jsonLd: [{ '@context': 'https://schema.org', '@type': 'HowTo', name: a.titulo, inLanguage: 'pt-BR',
           step: passos.map((x, i) => ({ '@type': 'HowToStep', position: i + 1, text: x.texto })) }, breadcrumbLd(cam)] });

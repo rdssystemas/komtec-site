@@ -27,6 +27,22 @@
   "hash": "0236ab10d321b746",
   "data": "2026-12-15"
  },
+ "/informacoes/como-classificar-produtos-reforma-tributaria-ibs-cbs": {
+  "hash": "d50fc1422d970ca1",
+  "data": "2026-12-27"
+ },
+ "/informacoes/cst-cclasstrib-ibs-cbs-o-que-e": {
+  "hash": "4e4073460debcb2a",
+  "data": "2026-12-27"
+ },
+ "/informacoes/ibs-cbs-simples-nacional-nota-fiscal-2027": {
+  "hash": "2131e4daefbeca31",
+  "data": "2026-12-27"
+ },
+ "/informacoes/como-retificar-folha-pagamento-esocial-s1200": {
+  "hash": "13e706d3d6096e25",
+  "data": "2026-12-27"
+ },
  "/informacoes/juros-multa-atraso-nota-de-debito": {
   "hash": "473680d5023b344a",
   "data": "2026-12-15"
@@ -912,23 +928,23 @@
   "data": "2026-12-27"
  },
  "/ajuda/nfe/nfe-configurar-ibs-cbs-reforma-tributaria": {
-  "hash": "25b80a36b7e24211",
+  "hash": "3146901f28878ac3",
   "data": "2026-12-27"
  },
  "/ajuda/nfe/fiscal-reforma-o-que-muda": {
-  "hash": "b4ff3bc23d16c7a9",
+  "hash": "056b2f14762213c8",
   "data": "2026-12-27"
  },
  "/ajuda/nfe/fiscal-reforma-perguntas": {
-  "hash": "0d0b58aa428e56fb",
+  "hash": "a5466455c61dcdfb",
   "data": "2026-12-27"
  },
  "/ajuda/nfe/fiscal-conferencia-reforma": {
-  "hash": "319712bb24b59c38",
+  "hash": "616a92306536616c",
   "data": "2026-12-27"
  },
  "/ajuda/nfe/fiscal-classificacao-reforma": {
-  "hash": "67e009a17389abeb",
+  "hash": "343a88dc6ef7ca15",
   "data": "2026-12-27"
  },
  "/ajuda/nfe/nfe-inutilizar-numeracao": {
@@ -1520,7 +1536,7 @@
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-folha-mes": {
-  "hash": "f0a655651294747d",
+  "hash": "17b1210ec42a2ca2",
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-pagamentos": {
@@ -1528,7 +1544,7 @@
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-fechamento": {
-  "hash": "e4f164a420485d1b",
+  "hash": "a74c2bf190d9fa4b",
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-codigo-cbo": {
@@ -1648,7 +1664,7 @@
   "data": "2026-12-15"
  },
  "/ajuda/rh/rh-esocial-retificar-folha": {
-  "hash": "8b9e50696dadbd5f",
+  "hash": "296ce1db3b878c5f",
   "data": "2026-12-27"
  },
  "/ajuda/rh/rh-esocial-organizacao": {

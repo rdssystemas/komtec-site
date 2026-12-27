@@ -5,6 +5,7 @@ import { BackToTop } from '../components/BackToTop';
 import { ArrowRight } from 'lucide-react';
 import { AJUDA_CONTENT } from '../data/ajudaContent';
 import { artigosRelacionados } from '../data/ajudaRelacionados';
+import { guiaDaAjuda } from '../data/guiasDaAjuda';
 
 interface Props {
   categoriaId: string;
@@ -113,6 +114,17 @@ export function AjudaArtigo({ categoriaId, artigoId }: Props) {
             );
           })}
         </ol>
+
+        {(() => {
+          const guia = guiaDaAjuda(artigo.id);
+          return guia && (
+            <a href={`/informacoes/${guia.slug}`}
+              className="mt-10 block rounded-xl border border-orange-200 bg-orange-50 p-5 hover:bg-orange-100 transition-colors">
+              <span className="block text-xs font-semibold text-orange-700 uppercase tracking-wide mb-1">Guia completo</span>
+              <span className="block font-semibold text-gray-900">{guia.titulo} →</span>
+            </a>
+          );
+        })()}
 
         {outrosDoModulo.length > 0 && (
           <div className="mt-16 pt-10 border-t border-gray-100">

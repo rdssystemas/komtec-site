@@ -279,6 +279,8 @@ export interface InformacaoArtigo {
   conteudo: string;
   fontes: FonteArtigo[];
   aviso?: string;
+  // 27/12/2026: perguntas frequentes no fim do guia (viram dados estruturados FAQPage para o Google)
+  perguntas?: { pergunta: string; resposta: string }[];
   publicado: boolean;
 }
 
@@ -288,6 +290,313 @@ export interface InformacoesContent {
 
 export const DEFAULT_INFORMACOES: InformacoesContent = {
   items: [
+    {
+      slug: "como-classificar-produtos-reforma-tributaria-ibs-cbs",
+      titulo: "Como classificar produtos na Reforma Tributária (IBS e CBS): guia prático para 2027",
+      resumo: "Passo a passo para definir o CST e a classificação tributária (cClassTrib) de cada produto na Reforma Tributária: por onde começar, como usar o NCM, quando o produto tem redução e os erros mais comuns.",
+      categoria: "Fiscal",
+      data: "Dezembro de 2026",
+      tempoLeitura: "9 min de leitura",
+      imagem: "/guia-classificacao-reforma.webp",
+      conteudo: `## O que é "classificar" um produto na Reforma Tributária
+
+Com a Reforma Tributária, o PIS, a COFINS, o ICMS e o ISS estão sendo substituídos, aos poucos, por dois tributos novos: a CBS (federal) e o IBS (estados e municípios). Para calcular esses tributos, cada item da nota fiscal passa a levar duas informações novas:
+
+- CST do IBS/CBS: um código de 3 números que diz a situação do item. O mais comum é 000, tributação integral.
+- Classificação tributária (cClassTrib): um código de 6 números que detalha essa situação. O mais comum é 000001, situações tributadas integralmente pelo IBS e pela CBS.
+
+Classificar um produto é escolher esse par de códigos. Ele decide se o item paga a alíquota cheia, tem redução (por exemplo, 60% ou 100%), é isento, imune ou tem outro tratamento previsto na Lei Complementar nº 214/2025.
+
+## Por que isso importa agora
+
+Os códigos já existem nas notas desde 2026, o ano de teste. A partir de 2027 eles passam a valer de verdade: a CBS entra no lugar do PIS e da COFINS, e as empresas do Simples Nacional passam a informar o IBS e a CBS na nota. Um produto classificado errado sai com imposto a mais ou a menos, o cliente pode recusar a nota e o erro aparece no cruzamento de dados do Fisco.
+
+## Passo 1: comece pela tributação integral
+
+A regra geral é simples: se o produto não está em nenhum dos anexos de benefício da LC 214/2025, ele é tributado integralmente. O par é CST 000 com classificação 000001.
+
+Para a maior parte das empresas de comércio e indústria (peças, máquinas, materiais de construção, ferramentas, eletrônicos, vestuário comum), isso cobre quase todos os itens. Por isso, o caminho mais rápido é classificar tudo como integral e depois revisar só os produtos que podem ter benefício.
+
+## Passo 2: use o NCM para achar quem pode ter benefício
+
+Os benefícios da reforma são ligados ao NCM do produto. A lei tem anexos com listas de NCM que podem ter redução, por exemplo:
+
+- Anexo I: cesta básica nacional (redução de 100%).
+- Anexo IV: dispositivos médicos (redução de 60%).
+- Anexo V: dispositivos de acessibilidade para pessoas com deficiência (redução de 60%).
+- Anexo IX: insumos agropecuários (redução de 60%).
+
+Cuidado com a armadilha mais comum: o NCM aparecer no anexo NÃO significa que o seu produto tem direito. O anexo descreve um produto específico. Exemplo real: o NCM 8421.29.90 (aparelhos para filtrar líquidos) aparece no Anexo IV, mas só para filtros de linha arterial e venosa, de uso hospitalar. Um filtro hidráulico de máquina, com o mesmo NCM, é tributado integralmente.
+
+A regra é: se o NCM aparece num anexo, leia o texto do item da lei e confira se o seu produto é exatamente aquilo. Se for, use a classificação do anexo. Se não for, fica a integral.
+
+## Passo 3: veja o que o seu fornecedor está usando
+
+Desde 2026, muitos fornecedores já emitem notas com o CST e a classificação do IBS/CBS preenchidos. A nota de compra é uma ótima pista: se o fabricante classificou o produto com redução, vale entender o motivo. Não é uma garantia (o fornecedor também pode errar, e o tratamento pode depender de quem compra), mas ajuda a revisar.
+
+## Passo 4: trate as exceções produto a produto
+
+Às vezes, dois produtos com o mesmo NCM têm tratamentos diferentes: um é dispositivo médico e outro não, um é insumo agropecuário e outro é de uso industrial. Nesses casos, a classificação precisa ser definida no cadastro do produto, e não só no NCM.
+
+Uma forma organizada de trabalhar é:
+
+- Definir a classificação por NCM, que vale para todos os produtos daquele NCM.
+- Abrir exceção no cadastro do produto quando ele for diferente dos outros do mesmo NCM.
+- Deixar a integral (000 / 000001) como padrão para o que ainda não foi revisado.
+
+## Erros mais comuns
+
+- Usar a classificação do anexo só porque o NCM aparece nele, sem ler a descrição do item.
+- Copiar a classificação de outro produto parecido sem conferir o NCM.
+- Esquecer que o tratamento pode mudar conforme quem compra (por exemplo, venda para órgão público ou para produtor rural).
+- Classificar serviços pela NCM. Serviço usa a NBS (Nomenclatura Brasileira de Serviços), e a classificação vai na nota de serviço (NFS-e).
+- Deixar para a última hora. A revisão é feita uma vez e depois só é mantida, mas leva tempo quando o cadastro é grande.
+
+## De onde vêm os códigos oficiais
+
+As tabelas de CST e de classificação tributária são publicadas pela Receita Federal e pelo Comitê Gestor do IBS no Portal da Nota Fiscal Eletrônica. A Receita também disponibiliza uma calculadora oficial da Reforma Tributária que usa essas mesmas tabelas e confere se a combinação de códigos é aceita em cada tipo de nota.
+
+## Como fazer no ERP KomTec Pro
+
+No ERP KomTec Pro essa revisão é feita numa tela só, em Fiscal › Classificação da reforma. O sistema lista os NCM dos seus produtos, com quanto cada um vendeu nos últimos 12 meses, e já traz sugestões: a integral quando o NCM não aparece em nenhum anexo, a classificação usada pelo fornecedor nas notas de compra e, quando o NCM aparece num anexo, o texto da lei para você conferir antes de aceitar. As sugestões simples podem ser aceitas de uma vez, e um produto diferente dos outros do mesmo NCM ganha classificação própria no cadastro.
+
+Depois, em Fiscal › Conferência da reforma, você simula qualquer nota numa data futura e vê, item a item, como o IBS e a CBS vão sair, calculados pela calculadora oficial da Receita.`,
+      perguntas: [
+        { pergunta: "Todo produto precisa ter CST e cClassTrib?", resposta: "Sim. Na nota fiscal com IBS e CBS, cada item leva os dois códigos. Quando o produto não tem nenhum benefício, usa-se CST 000 com a classificação 000001 (tributação integral)." },
+        { pergunta: "O NCM do meu produto aparece num anexo da LC 214/2025. Ele tem redução?", resposta: "Não necessariamente. O anexo descreve um produto específico. É preciso ler a descrição do item da lei e conferir se o seu produto é exatamente aquilo. Se não for, a tributação é integral." },
+        { pergunta: "Posso usar a mesma classificação que o meu fornecedor usou?", resposta: "Ajuda como pista, mas não é garantia. O fornecedor também pode errar, e o tratamento pode depender de quem compra. Use como ponto de partida e confira o NCM e o texto da lei." },
+        { pergunta: "Serviço também tem classificação?", resposta: "Tem, mas pela NBS (Nomenclatura Brasileira de Serviços) e não pelo NCM. A classificação do serviço vai na nota fiscal de serviço (NFS-e)." },
+        { pergunta: "Errei a classificação. O que acontece?", resposta: "A nota pode sair com IBS e CBS errados. Corrija a classificação para as próximas notas e converse com o seu contador sobre as notas já emitidas, que podem precisar de ajuste." },
+      ],
+      fontes: [
+        { label: "Lei Complementar nº 214/2025 (Planalto)", url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" },
+        { label: "Portal da Nota Fiscal Eletrônica — documentos da Reforma Tributária", url: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" },
+        { label: "Calculadora da Reforma Tributária (Receita Federal)", url: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/julho/receita-federal-libera-ferramenta-oficial-de-calculo-da-reforma-tributaria-sobre-o-consumo" },
+      ],
+      aviso: "Este guia tem caráter informativo e não substitui a orientação do seu contador. A classificação de cada produto deve ser conferida com um profissional de contabilidade, considerando a operação e o cliente.",
+      publicado: true,
+    },
+    {
+      slug: "cst-cclasstrib-ibs-cbs-o-que-e",
+      titulo: "CST e cClassTrib do IBS e da CBS: o que são e como escolher o código certo",
+      resumo: "Entenda o que significam o CST e o cClassTrib da Reforma Tributária, os códigos mais usados (000, 200, 410, 550…), como eles aparecem na nota fiscal e como escolher o certo para cada item.",
+      categoria: "Fiscal",
+      data: "Dezembro de 2026",
+      tempoLeitura: "7 min de leitura",
+      imagem: "/guia-cst-cclasstrib.webp",
+      conteudo: `## Dois códigos novos em cada item da nota
+
+Na nota fiscal da Reforma Tributária, cada item ganha um grupo chamado IBSCBS. Dentro dele vêm dois códigos que dizem como o item é tributado:
+
+- CST (Código de Situação Tributária) do IBS/CBS: 3 números, a situação geral do item.
+- cClassTrib (Código de Classificação Tributária): 6 números, o detalhe dentro daquela situação. Os 3 primeiros números do cClassTrib são o próprio CST.
+
+Pense no CST como a família e no cClassTrib como o caso específico. Exemplo: o CST 200 é "alíquota reduzida"; o cClassTrib 200003 é "venda de produtos destinados à alimentação humana (Anexo I)", com redução de 100%.
+
+## Os CST mais usados
+
+- 000 — Tributação integral: a regra geral, alíquota cheia.
+- 010 e 011 — Tributação com alíquotas uniformes (setores específicos).
+- 200 — Alíquota reduzida: cesta básica, saúde, educação, insumos agropecuários e outros dos anexos da lei.
+- 220 e 221 — Alíquota fixa (casos como combustíveis em regime específico).
+- 400 — Isenção.
+- 410 — Imunidade e não incidência (exportação, produtor rural não contribuinte, entre outros).
+- 510 e 515 — Diferimento.
+- 550 — Suspensão.
+- 620 — Tributação monofásica (combustíveis).
+- 800 e seguintes — Transferência de crédito e ajustes.
+
+## Os cClassTrib mais comuns no comércio
+
+- 000001 — Situações tributadas integralmente pelo IBS e pela CBS. É o código da maioria dos produtos.
+- 200003 — Alimentos da cesta básica (Anexo I), redução de 100%.
+- 200030 — Venda de dispositivos médicos (Anexo IV), redução de 60%.
+- 200031 — Dispositivos de acessibilidade (Anexo V), redução de 60%.
+- 410014 — Fornecimento de produtor rural não contribuinte.
+
+A tabela completa tem mais de 150 classificações e é atualizada de tempos em tempos. Cada classificação diz em quais documentos pode ser usada (NF-e, NFC-e, NFS-e, CT-e) e qual a redução de cada tributo.
+
+## Como o código aparece no XML da NF-e
+
+No item da nota, o grupo fica assim, de forma simplificada: o CST (por exemplo, 000), o cClassTrib (por exemplo, 000001) e, quando o CST exige, os valores: base de cálculo, alíquota e valor do IBS estadual, do IBS municipal e da CBS. Quando há redução, aparece também o percentual de redução e a alíquota efetiva.
+
+Para as empresas do Simples Nacional o grupo é diferente: em vez das alíquotas cheias, vai a alíquota efetiva do Simples para o IBS e para a CBS (veja o guia sobre IBS e CBS no Simples).
+
+## Como escolher o código certo
+
+- Comece pelo integral (000 / 000001) para todo produto sem benefício.
+- Para produtos que podem ter benefício, procure o NCM nos anexos da LC 214/2025 e leia o texto do item.
+- Confira se a classificação vale para o tipo de documento que você emite.
+- Atenção às situações que dependem do comprador, como vendas para órgão público ou para produtor rural.
+- Na dúvida, fique com o integral e confirme com o seu contador. É mais seguro pagar a alíquota cheia do que aplicar uma redução sem direito.
+
+## Os códigos mudam?
+
+Mudam. A Receita Federal e o Comitê Gestor do IBS publicam versões novas da tabela de classificações. Por isso, é importante usar um sistema que acompanhe as atualizações e avise quando um código deixar de existir.
+
+## Como fazer no ERP KomTec Pro
+
+O ERP KomTec Pro traz a tabela oficial de classificações da Receita. Em Fiscal › Classificação da reforma você busca por código ou por uma palavra (por exemplo, alimentos, saúde, agro), vê a redução de cada classificação e define o código por NCM, com exceção por produto quando precisar. O sistema só aceita classificações válidas para a nota de produto e usa a calculadora oficial da Receita para montar o grupo IBSCBS da nota.`,
+      perguntas: [
+        { pergunta: "Qual a diferença entre CST e cClassTrib?", resposta: "O CST (3 números) é a situação geral do item, como tributação integral ou alíquota reduzida. O cClassTrib (6 números) é o detalhe dentro dessa situação. Os 3 primeiros números do cClassTrib são o próprio CST." },
+        { pergunta: "Qual o código para produto sem benefício nenhum?", resposta: "CST 000 com cClassTrib 000001: situações tributadas integralmente pelo IBS e pela CBS." },
+        { pergunta: "Onde encontro a tabela oficial de cClassTrib?", resposta: "No Portal da Nota Fiscal Eletrônica, na área de documentos da Reforma Tributária. A calculadora oficial da Receita Federal usa a mesma tabela." },
+        { pergunta: "O CST do IBS/CBS substitui o CST do ICMS e do PIS/COFINS?", resposta: "Não durante a transição. Até os tributos antigos acabarem, a nota leva os dois: os códigos do ICMS e do PIS/COFINS e, no grupo IBSCBS, o CST e o cClassTrib da reforma." },
+      ],
+      fontes: [
+        { label: "Lei Complementar nº 214/2025 (Planalto)", url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" },
+        { label: "Portal da Nota Fiscal Eletrônica — documentos da Reforma Tributária", url: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" },
+      ],
+      aviso: "Este guia tem caráter informativo e não substitui a orientação do seu contador. Confira sempre a versão mais recente da tabela oficial de classificações.",
+      publicado: true,
+    },
+    {
+      slug: "ibs-cbs-simples-nacional-nota-fiscal-2027",
+      titulo: "IBS e CBS na nota fiscal do Simples Nacional em 2027: o que muda e como calcular",
+      resumo: "O que a NT 2026.005 muda na NF-e das empresas do Simples Nacional: o código de atividade (cAtivSN), o grupo gTribSN, como calcular a alíquota efetiva de IBS e CBS e as rejeições que você precisa evitar.",
+      categoria: "Fiscal",
+      data: "Dezembro de 2026",
+      tempoLeitura: "8 min de leitura",
+      imagem: "/guia-simples-ibs-cbs.webp",
+      conteudo: `## O Simples também passa a mostrar IBS e CBS na nota
+
+A Nota Técnica 2026.005 trouxe as regras da Reforma Tributária para as empresas do Simples Nacional na NF-e e na NFC-e. A ideia é que o Fisco consiga calcular, item a item, a receita bruta do Simples e a parte do IBS e da CBS de cada venda.
+
+O mais importante para o empresário: o IBS e a CBS que aparecem na nota do Simples não são um imposto a mais. São a parte do próprio DAS que vai para esses tributos. A nota só passa a mostrar isso de forma separada.
+
+## O que muda em cada item da nota
+
+Para a empresa do Simples que não optou pelo regime regular do IBS e da CBS (CRT 1), cada item passa a levar:
+
+- O código de atividade do Simples (cAtivSN), no grupo do produto. Por exemplo: 01 para revenda de mercadorias ou venda de mercadorias industrializadas pelo contribuinte (Anexo I); 02 para demais bens materiais sem ICMS; 90 para operações não tributáveis.
+- No grupo IBSCBS: o CST e o cClassTrib do item e o grupo gTribSN, com a alíquota efetiva e o valor do IBS (pIBSSN e vIBSSN) e da CBS (pCBSSN e vCBSSN).
+- Não vai o grupo de alíquotas cheias (gIBSCBS), que é para o regime regular.
+
+No total da nota, o grupo IBSCBSTot passa a ter o gTribSN com a soma do IBS e da CBS do Simples.
+
+## Como calcular a alíquota efetiva de IBS e CBS
+
+O cálculo segue a mesma lógica do DAS:
+
+- Some a receita bruta dos últimos 12 meses (RBT12) para descobrir a faixa do Simples.
+- Calcule a alíquota efetiva: (RBT12 × alíquota nominal da faixa − parcela a deduzir) ÷ RBT12.
+- Multiplique a alíquota efetiva pelo percentual de repartição da CBS e do IBS daquela faixa.
+
+Para o comércio (Anexo I) em 2027 e 2028, a LC 214/2025 (Anexo XVIII) prevê 15,33% de repartição para a CBS e 0,17% para o IBS nas faixas 1 a 5.
+
+Exemplo: uma empresa de comércio com RBT12 de R$ 1.200.000,00 está na 4ª faixa (alíquota nominal de 10,7% e parcela a deduzir de R$ 22.500,00). A alíquota efetiva é 8,825%. A CBS na nota fica em 8,825% × 15,33% = 1,3529%, e o IBS em 8,825% × 0,17% = 0,0150%. Num item de R$ 6.000,00, isso dá R$ 81,17 de CBS e R$ 0,90 de IBS.
+
+## Rejeições que você precisa evitar
+
+A NT criou regras de validação para os totais:
+
+- 1275: algum item tem o grupo gTribSN, mas o total não foi informado.
+- 1276: o total foi informado, mas nenhum item tem o grupo.
+- 1277: o total do IBS do Simples é diferente da soma dos itens.
+- 1284: o total da CBS do Simples é diferente da soma dos itens.
+
+Por isso, o valor de cada item deve ser arredondado uma vez só e o total deve ser exatamente a soma dos itens.
+
+## Casos especiais
+
+- Devolução e retorno por recusa: o grupo IBSCBS do item repete o da nota original.
+- Venda para a União (compra governamental) em 2027 e 2028: o IBS vai zerado e a CBS recebe a soma das duas alíquotas efetivas.
+- Combustíveis com tributação monofásica (CST 620): usam o grupo de monofasia e não o gTribSN.
+- MEI: não informa o grupo IBSCBS.
+- Empresa que optou pelo regime regular do IBS e da CBS (o chamado Simples Híbrido): informa o grupo de alíquotas cheias, como as empresas do regime normal.
+
+## Quando começa
+
+Os campos novos já foram liberados em produção nas SEFAZ. Acompanhe o cronograma oficial de obrigatoriedade no Portal da Nota Fiscal Eletrônica e com o seu contador, porque as datas da reforma já foram ajustadas algumas vezes.
+
+## Como fazer no ERP KomTec Pro
+
+No ERP KomTec Pro, a nota do Simples já sai com o código de atividade em cada item e com o grupo do Simples calculado. A tela Fiscal › Conferência da reforma mostra, para cada mês, o RBT12, a faixa, a alíquota efetiva e os percentuais de CBS e IBS que vão na nota, com opção de ajuste manual se o contador indicar outro valor. Os valores de cada item são conferidos pela calculadora oficial da Receita Federal, e o total sai sempre igual à soma dos itens.`,
+      perguntas: [
+        { pergunta: "O IBS e a CBS na nota do Simples aumentam o imposto?", resposta: "Não. Os valores mostrados são a parte do próprio DAS que vai para o IBS e a CBS. A nota só passa a mostrar isso separado." },
+        { pergunta: "O que é o cAtivSN?", resposta: "É o código de atividade do Simples Nacional informado em cada item da nota. Para venda de mercadorias (Anexo I) usa-se 01; para operações que não são receita, como remessas, usa-se 90." },
+        { pergunta: "Como calculo a alíquota de CBS e IBS do Simples?", resposta: "Calcule a alíquota efetiva do Simples pelo RBT12 e multiplique pelo percentual de repartição da CBS e do IBS da faixa. No comércio, em 2027 e 2028, a repartição é de 15,33% para a CBS e 0,17% para o IBS nas faixas 1 a 5." },
+        { pergunta: "O que significa a rejeição 1277 ou 1284?", resposta: "Que o total do IBS (1277) ou da CBS (1284) do Simples na nota é diferente da soma dos valores dos itens. O total precisa ser exatamente a soma dos itens." },
+        { pergunta: "MEI precisa informar IBS e CBS na nota?", resposta: "Não. Pela NT 2026.005, o MEI não informa o grupo IBSCBS." },
+      ],
+      fontes: [
+        { label: "Lei Complementar nº 214/2025 (Planalto)", url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" },
+        { label: "Portal da Nota Fiscal Eletrônica — Notas Técnicas", url: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=" },
+      ],
+      aviso: "Este guia tem caráter informativo e não substitui a orientação do seu contador. Os percentuais e as datas citados seguem a legislação e as notas técnicas publicadas até dezembro de 2026.",
+      publicado: true,
+    },
+    {
+      slug: "como-retificar-folha-pagamento-esocial-s1200",
+      titulo: "Como retificar a folha de pagamento no eSocial (S-1200): passo a passo",
+      resumo: "Errou um valor na folha já enviada ao eSocial? Veja quando retificar ou excluir, como reabrir o mês fechado (S-1298), retificar o S-1200, cuidar do S-1210 e fechar de novo (S-1299).",
+      categoria: "RH",
+      data: "Dezembro de 2026",
+      tempoLeitura: "7 min de leitura",
+      imagem: "/guia-retificar-folha-esocial.webp",
+      conteudo: `## Retificar ou excluir?
+
+No eSocial, um evento já aceito não é apagado: ele é corrigido. Existem dois caminhos:
+
+- Retificar: enviar o mesmo evento de novo, marcado como retificação e ligado ao número do recibo do envio original. Use quando o evento está certo na essência, mas tem algum valor ou dado errado (salário, horas extras, faltas, rubrica).
+- Excluir (evento S-3000): use quando o evento não deveria ter sido enviado, por exemplo uma folha mandada para o trabalhador errado ou no mês errado.
+
+Na maioria dos casos de folha, o caminho é retificar o S-1200 (remuneração do trabalhador).
+
+## Os eventos envolvidos
+
+- S-1200: remuneração do trabalhador no mês.
+- S-1210: pagamentos de rendimentos do trabalho (a data e o valor efetivamente pagos).
+- S-1298: reabertura dos eventos periódicos do mês.
+- S-1299: fechamento dos eventos periódicos do mês.
+
+## Passo 1: veja se o mês já foi fechado
+
+Se o mês ainda está aberto (o S-1299 não foi enviado), você pode retificar o S-1200 direto.
+
+Se o mês já foi fechado, envie primeiro o S-1298 (reabertura) para aquele período. Sem isso, o eSocial recusa a retificação dos eventos periódicos.
+
+## Passo 2: confira o pagamento (S-1210)
+
+Se o pagamento daquela folha já foi informado no S-1210, pode ser preciso ajustar o S-1210 antes, principalmente quando a correção muda o valor líquido. O S-1210 informa o que foi pago e está ligado ao demonstrativo do S-1200, então os dois precisam ficar coerentes.
+
+## Passo 3: corrija a informação na origem
+
+Antes de reenviar, corrija o dado que estava errado no cadastro ou na folha (salário, faltas, horas extras, benefícios). Retificar o evento sem corrigir a origem faz o erro voltar no mês seguinte.
+
+## Passo 4: envie o S-1200 retificador
+
+O S-1200 de retificação leva o indicador de retificação e o número do recibo do evento original. Ele substitui as informações daquele trabalhador naquele mês, então precisa vir completo, com todas as rubricas, e não só com a que mudou.
+
+## Passo 5: feche o mês de novo (S-1299)
+
+Depois das correções, envie o S-1299 para fechar novamente o período. O fechamento recalcula as contribuições e gera de novo as informações que alimentam a DCTFWeb. Se a guia daquele mês já tinha sido emitida, confira com o seu contador se é preciso retransmitir a DCTFWeb e emitir uma guia complementar.
+
+## Erros comuns
+
+- Mandar o S-1200 retificador só com a rubrica corrigida: ele substitui o anterior inteiro.
+- Esquecer de reabrir o mês (S-1298) antes de retificar.
+- Retificar o S-1200 e não ajustar o S-1210, deixando o pagamento incoerente com a folha.
+- Excluir (S-3000) quando o certo era retificar, e perder o vínculo com o recibo original.
+- Esquecer de fechar o mês de novo (S-1299).
+
+## Como fazer no ERP KomTec Pro
+
+No ERP KomTec Pro o caminho fica todo no módulo RH › eSocial. No cartão Fechamento do mês você reabre o período (o sistema envia o S-1298). Se o pagamento já foi informado, o sistema avisa e mostra como corrigir o S-1210 no cartão Pagamentos. Depois de corrigir o funcionário no RH, no cartão Folha do mês você confere os valores e clica em Corrigir S-1200: o sistema monta a retificação completa, ligada ao recibo do envio original. Por fim, fecha o mês de novo com o S-1299.`,
+      perguntas: [
+        { pergunta: "É ratificar ou retificar a folha no eSocial?", resposta: "O termo certo é retificar, que quer dizer corrigir. No eSocial, retificar é enviar o evento de novo, marcado como retificação e ligado ao recibo do envio original." },
+        { pergunta: "Posso retificar o S-1200 com o mês fechado?", resposta: "Não diretamente. Primeiro é preciso reabrir o período com o S-1298. Depois das correções, o mês é fechado de novo com o S-1299." },
+        { pergunta: "Qual a diferença entre retificar e excluir um evento?", resposta: "Retificar corrige um evento que estava certo na essência, mas com algum dado errado. Excluir (S-3000) é para o evento que não deveria ter sido enviado." },
+        { pergunta: "O S-1200 retificador pode levar só a rubrica corrigida?", resposta: "Não. Ele substitui todas as informações daquele trabalhador naquele mês, então precisa ir completo." },
+        { pergunta: "Depois de retificar a folha preciso mexer na DCTFWeb?", resposta: "Ao fechar o mês de novo (S-1299), as informações da DCTFWeb são geradas outra vez. Se a guia já tinha sido emitida, confira com o seu contador a retransmissão e a guia complementar." },
+      ],
+      fontes: [
+        { label: "Manual de Orientação do eSocial (gov.br)", url: "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais" },
+        { label: "Documentação técnica do eSocial (gov.br)", url: "https://www.gov.br/esocial/pt-br/documentacao-tecnica" },
+      ],
+      aviso: "Este guia tem caráter informativo e não substitui a orientação do seu contador. Os procedimentos seguem o leiaute S-1.3 do eSocial.",
+      publicado: true,
+    },
     {
       slug: 'juros-multa-atraso-nota-de-debito',
       titulo: 'Cliente pagou o boleto com atraso: os juros e a multa vão precisar de nota?',
